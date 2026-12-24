@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.5.0",
-  "channel": "BETA",
+  "version": "3.6.1",
+  "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29454502,
-  "sha256": "cdaafa2cc936fc0077d4cc32344ed0795bf0d0ef8732df222ed01b3959fdfa56",
-  "notes": "Ezo 3.5.0 BETA: reversible performance/FPS tweaks with backup and restore, translation fixes in all 20 languages."
+  "size_bytes": 29369001,
+  "sha256": "24a66a73223bace87245a85df65fd673fb3132285e050fdde110bdcde83a95e6",
+  "notes": "Ezo 3.6.1: startup fix (opens in a normal window on the main display, fullscreen after login) and a new icon."
 }
