@@ -17,7 +17,8 @@ Ezo helps you keep your Windows PC fast and clean:
 - **20 languages**, English by default, Hebrew and Arabic RTL
 - **Automatic update check** — Ezo checks this repository and offers new versions in the app
 
-## Download
+#ezo.42web.io
+# Download
 Download `Ezo-Setup.exe` from the latest release on this page. It installs per-user (no admin required) with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install.
 
 > Ezo is free. It is not antivirus software, and results vary by PC. Back up important files before cleanup.
