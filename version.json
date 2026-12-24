@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.7.1",
+  "version": "3.7.2",
   "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29374803,
-  "sha256": "7de0ff7a26648f7306256a981b2dc6cc3a4f23442b4a833a86c998ce3a535d87",
-  "notes": "Ezo 3.7.1: automatic update flow \u2014 the app checks GitHub, shows the new version, and updates in one click while keeping your account signed in."
+  "size_bytes": 29575160,
+  "sha256": "4ed360130785db18b0bccb9077c17707ed7924c1606019eca9fe80e6e1a810f2",
+  "notes": "Ezo 3.7.2: launch fix so the desktop shortcut opens the app after installing, clear error reporting, and a new rounded-square icon with no white sides."
 }
