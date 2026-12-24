@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.9.8",
+  "version": "3.9.9",
   "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29669934,
-  "sha256": "7b1960d3c6b6d50e549dbc59f9533d93707aaed62dbd6555328ccae4dd49188c",
-  "notes": "Ezo 3.9.8."
+  "size_bytes": 29680897,
+  "sha256": "956d8de2366ab898e88fb2aca706bb84c8c9f4990c380d63f1db99b23cff4d31",
+  "notes": "Ezo 3.9.9."
 }
