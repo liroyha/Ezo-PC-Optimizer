@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "channel": "BETA",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29415847,
-  "sha256": "e8a0e322da41f56fe4f3057b41d545ae5b1ed36c3cfe5fb352beab8a9d76db91",
-  "notes": "Ezo 3.4.0 BETA: clean redesign, drawn icons, accounts preserved across updates."
+  "size_bytes": 29454502,
+  "sha256": "cdaafa2cc936fc0077d4cc32344ed0795bf0d0ef8732df222ed01b3959fdfa56",
+  "notes": "Ezo 3.5.0 BETA: reversible performance/FPS tweaks with backup and restore, translation fixes in all 20 languages."
 }
