@@ -1,8 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.2.0",
+  "version": "3.3.0",
+  "channel": "BETA",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29057037,
-  "sha256": "5c04bf0faa0dcbefc1cb194c2fdd1a1cce52e50927d01fca4814bf1f4e708e80",
-  "notes": "Ezo 3.2.0: automatic update check from GitHub with in-app update banner, 20 languages, secure local account."
+  "size_bytes": 29406233,
+  "sha256": "82a48f997a5bd1459936f16f330f8db6042f0db9a30313cbe566b1b7866058bd",
+  "notes": "Ezo 3.3.0 BETA: clear visual selection with counters, exclusive logo, human copy, automatic update check."
 }
