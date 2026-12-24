@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "channel": "BETA",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29406233,
-  "sha256": "82a48f997a5bd1459936f16f330f8db6042f0db9a30313cbe566b1b7866058bd",
-  "notes": "Ezo 3.3.0 BETA: clear visual selection with counters, exclusive logo, human copy, automatic update check."
+  "size_bytes": 29415847,
+  "sha256": "e8a0e322da41f56fe4f3057b41d545ae5b1ed36c3cfe5fb352beab8a9d76db91",
+  "notes": "Ezo 3.4.0 BETA: clean redesign, drawn icons, accounts preserved across updates."
 }
