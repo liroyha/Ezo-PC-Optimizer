@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.7.2",
+  "version": "3.7.3",
   "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29575160,
-  "sha256": "4ed360130785db18b0bccb9077c17707ed7924c1606019eca9fe80e6e1a810f2",
-  "notes": "Ezo 3.7.2: launch fix so the desktop shortcut opens the app after installing, clear error reporting, and a new rounded-square icon with no white sides."
+  "size_bytes": 29581967,
+  "sha256": "20c560e8aca9785bb8c09f3b530789e4388fedf1e701e786f1394115338c218a",
+  "notes": "Ezo 3.7.3: reopening Setup detects an existing install and offers Repair/update (keeping settings and account) or Uninstall; site-account texts fully translated in all 20 app languages."
 }
