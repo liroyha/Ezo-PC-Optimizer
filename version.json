@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.7.5",
+  "version": "3.7.6",
   "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29607001,
-  "sha256": "68f998fbc2157ae5fb658a1dc83e8802a4ae054290061ab25bfc0cf34a7afc86",
-  "notes": "Ezo 3.7.5: clearer update notice, plainer wording, and the app opens fullscreen."
+  "size_bytes": 29608509,
+  "sha256": "0766f598b4b1d250aac4a338144ae09ab408f48e3c1ce40ee3ccfd49fc40f340",
+  "notes": "Ezo 3.7.6."
 }
