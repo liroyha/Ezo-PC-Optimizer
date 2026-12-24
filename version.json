@@ -1,9 +1,9 @@
 {
   "name": "Ezo",
-  "version": "3.7.3",
+  "version": "3.7.4",
   "channel": "stable",
   "download": "Ezo-Setup.exe",
-  "size_bytes": 29581967,
-  "sha256": "20c560e8aca9785bb8c09f3b530789e4388fedf1e701e786f1394115338c218a",
-  "notes": "Ezo 3.7.3: reopening Setup detects an existing install and offers Repair/update (keeping settings and account) or Uninstall; site-account texts fully translated in all 20 app languages."
+  "size_bytes": 29613406,
+  "sha256": "d7d7fb4901e1a136e0cef538e227edcb38d141b270b54f2a3133e86212174041",
+  "notes": "Ezo 3.7.4: security audit fixes for the app and website, account and update hardening."
 }
