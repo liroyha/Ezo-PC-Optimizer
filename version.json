@@ -1,12 +1,18 @@
 {
-  "version": "56.0.0",
+  "version": "57.0.0",
   "released_at": "2026-12-25",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v56.0.0/Ezo-Setup.exe",
-  "size_bytes": 29779127,
-  "sha256": "bd9da2ca6c8973b3360dcf72b820d1bafc9430fe2b6c37d5789252925d036668",
-  "notes_en": "Official Ezo 56.0.0 release.",
-  "notes_he": "גרסה רשמית של Ezo 56.0.0.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v57.0.0/Ezo-Setup.exe",
+  "size_bytes": 29780807,
+  "sha256": "036f72d236dcfc27be21293a8c50db0aac577607b77be6e0df29c5d14c5a94d9",
+  "notes_en": "Fixed the login dialog crash, added GitHub and Google icons beside the sign-in buttons, improved OAuth loopback sign-in robustness, native-app design pass (no web look), corrected transparency and privacy text, and fixed installer metadata.",
+  "notes_he": "תוקנה קריסת דיאלוג ההתחברות, נוספו אייקוני GitHub ו-Google לצד כפתורי ההתחברות, שופרה עמידות ההתחברות באמצעות OAuth דרך loopback, שופר עיצוב האפליקציה המקורית (בלי מראה של אתר), תוקן טקסט השקיפות והפרטיות, ותוקנו פרטי המתקין.",
   "changelog": [
+    {
+      "version": "57.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Fixed the login dialog crash, added GitHub and Google icons beside the sign-in buttons, improved OAuth loopback sign-in robustness, native-app design pass (no web look), corrected transparency and privacy text, and fixed installer metadata.",
+      "notes_he": "תוקנה קריסת דיאלוג ההתחברות, נוספו אייקוני GitHub ו-Google לצד כפתורי ההתחברות, שופרה עמידות ההתחברות באמצעות OAuth דרך loopback, שופר עיצוב האפליקציה המקורית (בלי מראה של אתר), תוקן טקסט השקיפות והפרטיות, ותוקנו פרטי המתקין."
+    },
     {
         "version": "56.0.0",
       "date": "2026-12-25",
