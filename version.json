@@ -1,12 +1,18 @@
 {
-  "version": "57.0.0",
+  "version": "58.0.0",
   "released_at": "2026-12-25",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v57.0.0/Ezo-Setup.exe",
-  "size_bytes": 29780807,
-  "sha256": "036f72d236dcfc27be21293a8c50db0aac577607b77be6e0df29c5d14c5a94d9",
-  "notes_en": "Fixed the login dialog crash, added GitHub and Google icons beside the sign-in buttons, improved OAuth loopback sign-in robustness, native-app design pass (no web look), corrected transparency and privacy text, and fixed installer metadata.",
-  "notes_he": "תוקנה קריסת דיאלוג ההתחברות, נוספו אייקוני GitHub ו-Google לצד כפתורי ההתחברות, שופרה עמידות ההתחברות באמצעות OAuth דרך loopback, שופר עיצוב האפליקציה המקורית (בלי מראה של אתר), תוקן טקסט השקיפות והפרטיות, ותוקנו פרטי המתקין.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v58.0.0/Ezo-Setup.exe",
+  "size_bytes": 29783964,
+  "sha256": "5bb941da69d73a71a46385055c77a97d9e537047a7b2dcc109e45bbd817da567",
+  "notes_en": "Professional native-app design pass: category icons no longer hide text in Hebrew/RTL, dark native refresh-rate selector (no white web background), dark dropdowns and scrollbars, consistent selection/hover/focus states, compact centered layout, and safer confirm dialogs.",
+  "notes_he": "מעבר עיצוב מקצועי בסגנון אפליקציה מקורית: סמלי הקטגוריות אינם מסתירים עוד טקסט בעברית / RTL, בורר קצב רענון מקורי וכהה (ללא רקע אינטרנט לבן), תפריטים נפתחים ופסי גלילה כהים, מצבי בחירה/מעבר עכבר/מוקד עקביים, פריסה קומפקטית וממורכזת ודיאלוגי אישור בטוחים יותר.",
   "changelog": [
+    {
+      "version": "58.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Professional native-app design pass: category icons no longer hide text in Hebrew/RTL, dark native refresh-rate selector (no white web background), dark dropdowns and scrollbars, consistent selection/hover/focus states, compact centered layout, and safer confirm dialogs.",
+      "notes_he": "מעבר עיצוב מקצועי בסגנון אפליקציה מקורית: סמלי הקטגוריות אינם מסתירים עוד טקסט בעברית / RTL, בורר קצב רענון מקורי וכהה (ללא רקע אינטרנט לבן), תפריטים נפתחים ופסי גלילה כהים, מצבי בחירה/מעבר עכבר/מוקד עקביים, פריסה קומפקטית וממורכזת ודיאלוגי אישור בטוחים יותר."
+    },
     {
       "version": "57.0.0",
       "date": "2026-12-25",
