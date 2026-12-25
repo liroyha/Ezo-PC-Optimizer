@@ -1,12 +1,18 @@
 {
-  "version": "50.0.0",
+  "version": "56.0.0",
   "released_at": "2026-12-25",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v50.0.0/Ezo-Setup.exe",
-  "size_bytes": 29771864,
-  "sha256": "ef2af6fd662e99f8ac1b55159f2e58c649b9f603f1be280b1b67be2c24f8602a",
-  "notes_en": "Deeper security: passwords, keys and reset links do not leak into logs or reports, even when disguised; disguised file names, broken links and a swapped backup cannot redirect cleanup or an update; site and app sign-in tokens are no longer interchangeable, and your account stays signed in.",
-  "notes_he": "אבטחה עמוקה יותר: סיסמאות, מפתחות וקישורי איפוס לא דולפים ללוגים ולדוחות, גם כשהם מוסווים; שמות קבצים מוסווים, קישורים שבורים וגיבוי שהוחלף לא יכולים להפנות ניקוי או עדכון למקום אחר; טוקן של האתר לא עובד באפליקציה ולהפך, והחשבון נשאר מחובר.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v56.0.0/Ezo-Setup.exe",
+  "size_bytes": 29779127,
+  "sha256": "bd9da2ca6c8973b3360dcf72b820d1bafc9430fe2b6c37d5789252925d036668",
+  "notes_en": "Official Ezo 56.0.0 release.",
+  "notes_he": "גרסה רשמית של Ezo 56.0.0.",
   "changelog": [
+    {
+        "version": "56.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Official Ezo 56.0.0 release.",
+      "notes_he": "גרסה רשמית של Ezo 56.0.0."
+    },
     {
       "version": "50.0.0",
       "date": "2026-12-25",
