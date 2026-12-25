@@ -1,12 +1,12 @@
 {
-  "version": "58.0.0",
+  "version": "59.0.0",
   "released_at": "2026-12-25",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v58.0.0/Ezo-Setup.exe",
-  "size_bytes": 29783964,
-  "sha256": "5bb941da69d73a71a46385055c77a97d9e537047a7b2dcc109e45bbd817da567",
-  "notes_en": "Professional native-app design pass: category icons no longer hide text in Hebrew/RTL, dark native refresh-rate selector (no white web background), dark dropdowns and scrollbars, consistent selection/hover/focus states, compact centered layout, and safer confirm dialogs.",
-  "notes_he": "מעבר עיצוב מקצועי בסגנון אפליקציה מקורית: סמלי הקטגוריות אינם מסתירים עוד טקסט בעברית / RTL, בורר קצב רענון מקורי וכהה (ללא רקע אינטרנט לבן), תפריטים נפתחים ופסי גלילה כהים, מצבי בחירה/מעבר עכבר/מוקד עקביים, פריסה קומפקטית וממורכזת ודיאלוגי אישור בטוחים יותר.",
-  "changelog": [
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v59.0.0/Ezo-Setup.exe",
+  "size_bytes": 29790870,
+  "sha256": "48fe4febd109e1c7654ec1c48d01e800a8c6c6594e5d27c2b399e6fb8b57574b",
+  "notes_en": "Every tool really works now: findings, savings, duplicates and ping (also on Hebrew Windows) compute real results. New one-click profiles (Gaming / Work / Saving) with restore, startup delay, network repair and full reset, RAM free-up with before/after, safe service switch-off with restore, and read-only disk scan.",
+  "notes_he": "כל הכלים עובדים באמת: ממצאים, חיסכון, כפולים ופינג (גם ב-Windows בעברית) מחשבים תוצאות אמיתיות. חדש: פרופילים בלחיצה (גיימינג/עבודה/חיסכון) עם שחזור, השהיית תוכניות הפעלה, תיקון ואיפוס רשת, פינוי RAM עם מדידה לפני ואחרי, כיבוי שירותים מיותרים בבטחה עם שחזור וסריקת דיסק.",
+  "changelog": [     {       "version": "59.0.0",       "date": "2026-12-25",       "notes_en": "Every tool really works now. New one-click profiles, startup delay, network repair, RAM free-up, safe service switch-off and disk scan.",       "notes_he": "כל הכלים עובדים באמת. חדש: פרופילים בלחיצה, השהיית הפעלה, תיקון רשת, פינוי RAM, כיבוי שירותים בטוח וסריקת דיסק."     },
     {
       "version": "58.0.0",
       "date": "2026-12-25",
