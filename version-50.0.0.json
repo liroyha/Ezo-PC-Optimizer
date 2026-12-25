@@ -1,0 +1,169 @@
+{
+  "version": "50.0.0",
+  "released_at": "2026-12-25",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v50.0.0/Ezo-Setup.exe",
+  "size_bytes": 29771864,
+  "sha256": "ef2af6fd662e99f8ac1b55159f2e58c649b9f603f1be280b1b67be2c24f8602a",
+  "notes_en": "Deeper security: passwords, keys and reset links do not leak into logs or reports, even when disguised; disguised file names, broken links and a swapped backup cannot redirect cleanup or an update; site and app sign-in tokens are no longer interchangeable, and your account stays signed in.",
+  "notes_he": "אבטחה עמוקה יותר: סיסמאות, מפתחות וקישורי איפוס לא דולפים ללוגים ולדוחות, גם כשהם מוסווים; שמות קבצים מוסווים, קישורים שבורים וגיבוי שהוחלף לא יכולים להפנות ניקוי או עדכון למקום אחר; טוקן של האתר לא עובד באפליקציה ולהפך, והחשבון נשאר מחובר.",
+  "changelog": [
+    {
+      "version": "50.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Deeper security: passwords, keys and reset links do not leak into logs or reports, even when disguised; disguised file names, broken links and a swapped backup cannot redirect cleanup or an update; site and app sign-in tokens are no longer interchangeable, and your account stays signed in.",
+      "notes_he": "אבטחה עמוקה יותר: סיסמאות, מפתחות וקישורי איפוס לא דולפים ללוגים ולדוחות, גם כשהם מוסווים; שמות קבצים מוסווים, קישורים שבורים וגיבוי שהוחלף לא יכולים להפנות ניקוי או עדכון למקום אחר; טוקן של האתר לא עובד באפליקציה ולהפך, והחשבון נשאר מחובר."
+    },
+    {
+      "version": "49.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Much stronger security: updates are fully verified before running, no downgrade to an old version and no file swapped mid-download; cleanup cannot be redirected by hidden links; passwords and tokens do not leak into logs or reports.",
+      "notes_he": "אבטחה חזקה יותר: עדכון נבדק עד הסוף לפני הרצה, בלי הורדת גרסה ישנה ובלי קובץ שהוחלף באמצע; ניקוי בטוח יותר מקישורים מוסוות; סיסמאות וטוקנים לא דולפים ללוגים ולדוחות, והחשבון נשאר מחובר."
+    },
+    {
+      "version": "48.0.0",
+      "date": "2026-12-25",
+      "notes_en": "What takes the most space, in Tools: the five biggest cleanup categories with size and share, plus buttons to the Cleanup and Disk pages.",
+      "notes_he": "מה תופס הכי הרבה מקום בכלים: חמש קטגוריות הניקוי הגדולות ביותר עם גודל ואחוז, וכפתורים לעמודי הניקוי והדיסק."
+    },
+    {
+      "version": "47.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Change journal in Tools: the latest actions that were done and what can be undone from each, in plain words, from your real history.",
+      "notes_he": "יומן שינויים בכלים: הפעולות האחרונות שבוצעו ומה אפשר לבטל מכל אחת, בשפה פשוטה ומההיסטוריה האמיתית."
+    },
+    {
+      "version": "46.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Transparency in Settings: what Ezo does not do — no ads, no tracking or selling data, no background service, no registry cleaning — and what does leave your PC.",
+      "notes_he": "שקיפות בהגדרות: מה Ezo לא עושה — בלי פרסומות, בלי מעקב ומכירת נתונים, בלי שירות רקע ובלי ניקוי רג'יסטרי — ומה כן יוצא מהמחשב."
+    },
+    {
+      "version": "45.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Last cleanup summary in Tools: how much space the last cleanup freed, from your real history — or a plain note if no cleanup was done yet.",
+      "notes_he": "סיכום ניקוי אחרון בכלים: כמה מקום שוחרר בפעולת הניקוי האחרונה מההיסטוריה האמיתית — או הודעה פשוטה אם עוד לא בוצע ניקוי."
+    },
+    {
+      "version": "44.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Safer update check: a missing, corrupt or invalid update file shows a simple message — no crash and no fake update.",
+      "notes_he": "בדיקת עדכון בטוחה יותר: קובץ עדכון חסר, פגום או עם גרסה לא תקינה מציג הודעה פשוטה — בלי קריסה ובלי עדכון מזויף."
+    },
+    {
+      "version": "43.0.0",
+      "date": "2026-12-25",
+      "notes_en": "Keyboard shortcuts, updated: Ctrl+K quick search, Ctrl+1 to Ctrl+9 page switching, Ctrl+O, and F11/Esc for fullscreen — only what really works.",
+      "notes_he": "קיצורי מקלדת מעודכנים: Ctrl+K לחיפוש מהיר, Ctrl+1 עד Ctrl+9 למעבר עמודים, Ctrl+O, ו-F11/Esc למסך מלא — רק מה שבאמת עובד."
+    }
+  ],
+  "features": [
+    {
+      "icon": "gauge",
+      "title_en": "Live dashboard",
+      "title_he": "לוח בקרה חי",
+      "desc_en": "Exact CPU, memory, disk and network numbers.",
+      "desc_he": "מספרי מעבד, זיכרון, דיסק ורשת מדויקים."
+    },
+    {
+      "icon": "scan",
+      "title_en": "Smart scan",
+      "title_he": "סריקה חכמה",
+      "desc_en": "Finds problems and explains them in plain words.",
+      "desc_he": "מוצאת בעיות ומסבירה אותן בשפה פשוטה."
+    },
+    {
+      "icon": "trash",
+      "title_en": "Deep cleanup",
+      "title_he": "ניקוי עמוק",
+      "desc_en": "Frees space from caches and junk, safely.",
+      "desc_he": "מפנה מקום ממטמונים וזבל, בבטחה."
+    },
+    {
+      "icon": "gamepad",
+      "title_en": "Gaming mode",
+      "title_he": "מצב גיימינג",
+      "desc_en": "Frees memory for your game, then restores all.",
+      "desc_he": "מפנה זיכרון למשחק ומחזיר הכול בסוף."
+    },
+    {
+      "icon": "shield",
+      "title_en": "Account stays signed in",
+      "title_he": "החשבון נשאר מחובר",
+      "desc_en": "One account for the site and the app, always on.",
+      "desc_he": "חשבון אחד לאתר ולאפליקציה, תמיד מחובר."
+    },
+    {
+      "icon": "wrench",
+      "title_en": "20 tools",
+      "title_he": "20 כלים",
+      "desc_en": "Health score, ping, disk forecast and more.",
+      "desc_he": "ציון בריאות, פינג, תחזית דיסק ועוד."
+    }
+  ],
+  "tools": [
+    {
+      "en": "Dashboard",
+      "he": "לוח בקרה"
+    },
+    {
+      "en": "Smart scan",
+      "he": "סריקה חכמה"
+    },
+    {
+      "en": "Deep cleanup",
+      "he": "ניקוי עמוק"
+    },
+    {
+      "en": "Performance and gaming",
+      "he": "ביצועים וגיימינג"
+    },
+    {
+      "en": "Startup programs",
+      "he": "תוכניות בהפעלה"
+    },
+    {
+      "en": "Processes",
+      "he": "תהליכים"
+    },
+    {
+      "en": "Drivers",
+      "he": "דרייברים"
+    },
+    {
+      "en": "System updates",
+      "he": "עדכוני מערכת"
+    },
+    {
+      "en": "Disk",
+      "he": "דיסק"
+    },
+    {
+      "en": "Network",
+      "he": "רשת"
+    },
+    {
+      "en": "Services and tasks",
+      "he": "שירותים ומשימות"
+    },
+    {
+      "en": "Benchmark",
+      "he": "מבחן מהירות"
+    },
+    {
+      "en": "Tools",
+      "he": "כלים"
+    },
+    {
+      "en": "Security and account",
+      "he": "אבטחה וחשבון"
+    },
+    {
+      "en": "History",
+      "he": "היסטוריית פעולות"
+    },
+    {
+      "en": "Settings",
+      "he": "הגדרות"
+    }
+  ]
+}
