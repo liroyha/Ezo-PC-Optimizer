@@ -1,12 +1,18 @@
 {
-  "version": "82.0.0",
+  "version": "83.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v82.0.0/Ezo-Setup.exe",
-  "size_bytes": 29831717,
-  "sha256": "3e03a4f7723a3610cd4c460362a7c93d7ae84e1b25e073d42e345cdb63f4a8b2",
-  "notes_en": "Dashboard now adapts to your real PC: every drive gets its own gauge — if you have C: and E:, both show with free space, not just the system disk. Drive detection uses several methods at once, so a second disk still appears even if one Windows method fails.",
-  "notes_he": "לוח הבקרה מתאים את עצמו למחשב האמיתי שלך: לכל כונן מד משלו — אם יש לך C וגם E, שניהם מופיעים עם מקום פנוי, לא רק דיסק המערכת. זיהוי הכוננים בכמה שיטות במקביל, כך שדיסק שני מופיע גם אם שיטה אחת של Windows נכשלת.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v83.0.0/Ezo-Setup.exe",
+  "size_bytes": 29838556,
+  "sha256": "f1b353e41979e0f9e114506959ed6e5e2d115eba2d64f20edd50021dfb5d7618",
+  "notes_en": "Game Booster is much stronger: finds more of your games (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, game folders on every drive and desktop shortcuts), a card for each game with icon, size and last played, search, and a Play + boost button. Per-game profiles — Quiet, Balanced or Ultimate performance — with safe background closing and memory freeing before you play, detailed recommended settings for your hardware, and one-click restore. The app is also cleaner: confusing and duplicate tools were removed and technical names replaced with plain words.",
+  "notes_he": "Game Booster חזק בהרבה: מזהה יותר משחקים (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, תיקיות משחקים בכל דיסק וקיצורי דרך), כרטיס לכל משחק עם סמל, גודל ומתי שוחק לאחרונה, חיפוש וכפתור שחק + שפר. פרופיל לכל משחק — שקט, מאוזן או ביצועים מרביים — עם סגירת רקע בטוחה ופינוי זיכרון לפני המשחק, הגדרות מומלצות מפורטות לחומרה שלך ושחזור בלחיצה. האפליקציה גם נקייה יותר: כלים מבלבלים וכפולים הוסרו ושמות טכניים הוחלפו בשפה פשוטה.",
   "changelog": [
+    {
+      "version": "83.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Game Booster is much stronger: finds more of your games (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, game folders on every drive and desktop shortcuts), a card for each game with icon, size and last played, search, and a Play + boost button. Per-game profiles — Quiet, Balanced or Ultimate performance — with safe background closing and memory freeing before you play, detailed recommended settings for your hardware, and one-click restore. The app is also cleaner: confusing and duplicate tools were removed and technical names replaced with plain words.",
+      "notes_he": "Game Booster חזק בהרבה: מזהה יותר משחקים (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, תיקיות משחקים בכל דיסק וקיצורי דרך), כרטיס לכל משחק עם סמל, גודל ומתי שוחק לאחרונה, חיפוש וכפתור שחק + שפר. פרופיל לכל משחק — שקט, מאוזן או ביצועים מרביים — עם סגירת רקע בטוחה ופינוי זיכרון לפני המשחק, הגדרות מומלצות מפורטות לחומרה שלך ושחזור בלחיצה. האפליקציה גם נקייה יותר: כלים מבלבלים וכפולים הוסרו ושמות טכניים הוחלפו בשפה פשוטה."
+    },
     {
       "version": "82.0.0",
       "date": "2026-12-26",
@@ -450,16 +456,16 @@
       "he": "ניקוי עמוק"
     },
     {
-      "en": "Performance and gaming",
-      "he": "ביצועים וגיימינג"
+      "en": "Performance",
+      "he": "ביצועים"
     },
     {
       "en": "Startup programs",
       "he": "תוכניות בהפעלה"
     },
     {
-      "en": "Processes",
-      "he": "תהליכים"
+      "en": "Apps running now",
+      "he": "אפליקציות שרצות עכשיו"
     },
     {
       "en": "Drivers",
@@ -478,8 +484,8 @@
       "he": "רשת"
     },
     {
-      "en": "Services and tasks",
-      "he": "שירותים ומשימות"
+      "en": "Things that run by themselves",
+      "he": "דברים שרצים לבד"
     },
     {
       "en": "Benchmark",
