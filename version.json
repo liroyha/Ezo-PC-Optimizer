@@ -1,12 +1,18 @@
 {
-  "version": "86.0.0",
+  "version": "87.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v86.0.0/Ezo-Setup.exe",
-  "size_bytes": 29839926,
-  "sha256": "176737162e3aa2fcf7e080c6e4e54a3c81305bfcb81537e177abf1ac53ef52c3",
-  "notes_en": "Fits every screen now: laptops (1366x768), 125% and 150% Windows scaling, portrait monitors and small windows — nothing squeezed, clipped or overlapping. The sidebar shrinks on narrow screens, scrolls when height is tight, and becomes icons-only in a small window. Cards and gauges wrap into rows by screen width, tables shrink to the visible width, and all 17 pages were checked in Hebrew and English at every size with no horizontal scrolling. (502 tests)",
-  "notes_he": "מתאים עכשיו לכל מסך: מחשב נייד (1366x768), הגדלת תצוגה 125% ו-150%, מסך דיוקן וחלון קטן — שום דבר לא מחובר, נחתך או חופף. התפריט הצדדי מתכווץ במסך צר, מתגלגל כשאין מקום לגובה, ובחלון קטן הופך לאייקונים בלבד. כרטיסים ומדדים נשברים לשורות לפי רוחב המסך, טבלאות מתכווצות לרוחב הנראה, וכל 17 העמודים נבדקו בעברית ובאנגלית בכל הגדלים בלי גלילה אופקית. (502 טסטים)",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v87.0.0/Ezo-Setup.exe",
+  "size_bytes": 29841160,
+  "sha256": "325d092884a7f82f2404a722caf9252fc8e7812b3b4914521d1b7e043468f55a",
+  "notes_en": "Deep-QA fixes: the login screen now scrolls instead of pushing its buttons off a small or 150%-scaled screen, the update banner icon is no longer cut or overlapped in Hebrew, tool and button names are never clipped (tools page, settings, sidebar, 130% text size), long confirmation texts open in a scrollable window that fits the screen, and all 17 pages were re-checked at every screen size in Hebrew and English. (510 tests)",
+  "notes_he": "תיקוני QA עמוק: מסך הכניסה מתגלגל במקום לדחוף את הכפתורים מחוץ למסך קטן או מוגדל 150%, סמל באנר העדכון כבר לא חתוך או חופף בעברית, שמות כלים וכפתורים לא נחתכים (עמוד כלים, הגדרות, תפריט צדדי, טקסט מוגדל 130%), אישור עם טקסט ארוך נפתח בחלון מתגלגל שמתאים למסך, וכל 17 העמודים נבדקו שוב בכל גודל מסך בעברית ובאנגלית. (510 טסטים)",
   "changelog": [
+    {
+      "version": "87.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Deep-QA fixes: the login screen now scrolls instead of pushing its buttons off a small or 150%-scaled screen, the update banner icon is no longer cut or overlapped in Hebrew, tool and button names are never clipped (tools page, settings, sidebar, 130% text size), long confirmation texts open in a scrollable window that fits the screen, and all 17 pages were re-checked at every screen size in Hebrew and English. (510 tests)",
+      "notes_he": "תיקוני QA עמוק: מסך הכניסה מתגלגל במקום לדחוף את הכפתורים מחוץ למסך קטן או מוגדל 150%, סמל באנר העדכון כבר לא חתוך או חופף בעברית, שמות כלים וכפתורים לא נחתכים (עמוד כלים, הגדרות, תפריט צדדי, טקסט מוגדל 130%), אישור עם טקסט ארוך נפתח בחלון מתגלגל שמתאים למסך, וכל 17 העמודים נבדקו שוב בכל גודל מסך בעברית ובאנגלית. (510 טסטים)"
+    },
     {
       "version": "86.0.0",
       "date": "2026-12-26",
