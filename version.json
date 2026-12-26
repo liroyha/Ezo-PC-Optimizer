@@ -1,12 +1,18 @@
 {
-  "version": "85.0.0",
+  "version": "86.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v85.0.0/Ezo-Setup.exe",
-  "size_bytes": 29841329,
-  "sha256": "138fb5487f0f5d5cabb1711c11d4b597f43873953876814378da44ea03a6114f",
-  "notes_en": "Sign-in fixed: the site was up, but the free host answered the app with a browser check page instead of the API, so every sign-in method (password, Google and GitHub) said the site was unavailable. The app now passes that check the way a browser does, and sign-in works again. Sign-in is also more patient with the sometimes-slow free host before giving up. (496 tests)",
-  "notes_he": "תוקנה ההתחברות: האתר היה תקין, אבל שרת האחסון החינמי החזיר לאפליקציה דף בדיקה של דפדפן במקום תשובה, ולכן כל דרך התחברות (סיסמה, Google ו-GitHub) אמרה שהאתר לא זמין. עכשיו האפליקציה עוברת את הבדיקה כמו דפדפן וההתחברות עובדת שוב. ההתחברות גם סבלנית יותר מול האתר החינמי שלפעמים איטי. (496 טסטים)",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v86.0.0/Ezo-Setup.exe",
+  "size_bytes": 29839926,
+  "sha256": "176737162e3aa2fcf7e080c6e4e54a3c81305bfcb81537e177abf1ac53ef52c3",
+  "notes_en": "Fits every screen now: laptops (1366x768), 125% and 150% Windows scaling, portrait monitors and small windows — nothing squeezed, clipped or overlapping. The sidebar shrinks on narrow screens, scrolls when height is tight, and becomes icons-only in a small window. Cards and gauges wrap into rows by screen width, tables shrink to the visible width, and all 17 pages were checked in Hebrew and English at every size with no horizontal scrolling. (502 tests)",
+  "notes_he": "מתאים עכשיו לכל מסך: מחשב נייד (1366x768), הגדלת תצוגה 125% ו-150%, מסך דיוקן וחלון קטן — שום דבר לא מחובר, נחתך או חופף. התפריט הצדדי מתכווץ במסך צר, מתגלגל כשאין מקום לגובה, ובחלון קטן הופך לאייקונים בלבד. כרטיסים ומדדים נשברים לשורות לפי רוחב המסך, טבלאות מתכווצות לרוחב הנראה, וכל 17 העמודים נבדקו בעברית ובאנגלית בכל הגדלים בלי גלילה אופקית. (502 טסטים)",
   "changelog": [
+    {
+      "version": "86.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Fits every screen now: laptops (1366x768), 125% and 150% Windows scaling, portrait monitors and small windows — nothing squeezed, clipped or overlapping. The sidebar shrinks on narrow screens, scrolls when height is tight, and becomes icons-only in a small window. Cards and gauges wrap into rows by screen width, tables shrink to the visible width, and all 17 pages were checked in Hebrew and English at every size with no horizontal scrolling. (502 tests)",
+      "notes_he": "מתאים עכשיו לכל מסך: מחשב נייד (1366x768), הגדלת תצוגה 125% ו-150%, מסך דיוקן וחלון קטן — שום דבר לא מחובר, נחתך או חופף. התפריט הצדדי מתכווץ במסך צר, מתגלגל כשאין מקום לגובה, ובחלון קטן הופך לאייקונים בלבד. כרטיסים ומדדים נשברים לשורות לפי רוחב המסך, טבלאות מתכווצות לרוחב הנראה, וכל 17 העמודים נבדקו בעברית ובאנגלית בכל הגדלים בלי גלילה אופקית. (502 טסטים)"
+    },
     {
       "version": "85.0.0",
       "date": "2026-12-26",
