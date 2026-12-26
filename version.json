@@ -1,12 +1,18 @@
 {
-  "version": "80.0.0",
+  "version": "81.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v80.0.0/Ezo-Setup.exe",
-  "size_bytes": 29827355,
-  "sha256": "0ade2ea360b4e4404bc278825f0c80e4868606544ba2e5264e483f3d0b519059",
-  "notes_en": "New tool: how long your PC has been on and when it last started, in plain words — with a clear note if a week passed without a restart. Includes the latest QA and security fixes (466 tests). Versions 71-79 added display refresh rate, largest files, microphone/camera access, memory in plain words, icon-cache rebuild, restart-needed reason, adapter link speeds, strong focus outline and HTML report export.",
-  "notes_he": "כלי חדש: כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה — עם הסבר ברור אם עבר שבוע בלי הפעלה מחדש. כולל תיקוני QA ואבטחה אחרונים (466 טסטים). בגרסאות 71–79 נוספו קצב רענון מסך, קבצים גדולים, גישת מיקרופון ומצלמה, זיכרון בשפה פשוטה, בניית מטמון סמלים, סיבת הפעלה מחדש, מהירות מתאמי רשת, מסגרת מיקוד חזקה וייצוא דוח HTML.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v81.0.0/Ezo-Setup.exe",
+  "size_bytes": 29829212,
+  "sha256": "e1b9cc9888bd44d16baef81f3e51cffbf3db8aa4e7986e8ca7aab0472e456b1c",
+  "notes_en": "Game Booster: new page with all your installed games (Steam, Epic and game folders), recommended settings for your hardware and a one-click reversible boost. Fixed a dashboard loop where the area under the health score grew forever on every refresh. All disks are shown now — with two or more disks, every drive appears on the dashboard and Disk page. Your real CPU name shows under the CPU gauge. Plus fixes for dead buttons, shared spinners and deleted-widget crashes.",
+  "notes_he": "Game Booster: עמוד חדש עם כל המשחקים המותקנים (Steam, Epic ותיקיות משחקים), הגדרות מומלצות לחומרה שלך ושיפור בלחיצה אחת שניתן לשחזר. תוקנה לולאה בלוח הבקרה: האזור מתחת לציון הבריאות גדל בלי סוף בכל רענון. כל הדיסקים מוצגים עכשיו — עם שני דיסקים או יותר, כל כונן מופיע בלוח הבקרה ובעמוד הדיסק. שם המעבד האמיתי מוצג מתחת למד ה-CPU. ועוד תיקונים לכפתורים מתים, ספינרים וקריסות.",
   "changelog": [
+    {
+      "version": "81.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Game Booster: new page with all your installed games (Steam, Epic and game folders), recommended settings for your hardware and a one-click reversible boost. Fixed a dashboard loop where the area under the health score grew forever on every refresh. All disks are shown now — with two or more disks, every drive appears on the dashboard and Disk page. Your real CPU name shows under the CPU gauge. Plus fixes for dead buttons, shared spinners and deleted-widget crashes.",
+      "notes_he": "Game Booster: עמוד חדש עם כל המשחקים המותקנים (Steam, Epic ותיקיות משחקים), הגדרות מומלצות לחומרה שלך ושיפור בלחיצה אחת שניתן לשחזר. תוקנה לולאה בלוח הבקרה: האזור מתחת לציון הבריאות גדל בלי סוף בכל רענון. כל הדיסקים מוצגים עכשיו — עם שני דיסקים או יותר, כל כונן מופיע בלוח הבקרה ובעמוד הדיסק. שם המעבד האמיתי מוצג מתחת למד ה-CPU. ועוד תיקונים לכפתורים מתים, ספינרים וקריסות."
+    },
     {
       "version": "80.0.0",
       "date": "2026-12-26",
@@ -415,6 +421,13 @@
       "desc_en": "See how long your PC has been on and when it last started, in plain words. If a week passed without a restart, Ezo explains why restarting helps.",
       "title_he": "כמה זמן המחשב דולק",
       "desc_he": "ראה כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה. אם עבר שבוע בלי הפעלה מחדש, Ezo מסבירה למה הפעלה מחדש עוזרת."
+    },
+    {
+      "icon": "gamepad",
+      "title_en": "Game Booster",
+      "desc_en": "All your installed games from Steam, Epic and game folders in one page, recommended settings for your real hardware (resolution, quality, DLSS/FSR, refresh rate), and a one-click reversible boost. No FPS promises.",
+      "title_he": "Game Booster",
+      "desc_he": "כל המשחקים המותקנים מ-Steam, Epic ותיקיות משחקים בעמוד אחד, הגדרות מומלצות לחומרה האמיתית שלך (רזולוציה, איכות, DLSS/FSR, קצב רענון), ושיפור בלחיצה אחת שניתן לשחזר. בלי הבטחות FPS."
     }
   ],
   "tools": [
@@ -517,6 +530,10 @@
     {
       "en": "How long the PC has been on",
       "he": "כמה זמן המחשב דולק"
+    },
+    {
+      "en": "Game Booster",
+      "he": "Game Booster"
     }
   ]
 }
