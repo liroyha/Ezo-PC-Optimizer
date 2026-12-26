@@ -1,12 +1,18 @@
 {
-  "version": "84.0.0",
+  "version": "85.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v84.0.0/Ezo-Setup.exe",
-  "size_bytes": 29840143,
-  "sha256": "55cbfbf1e046898237a7c5fbf06a9f821320014d3fcad72adf129f9ddefb5c2c",
-  "notes_en": "Full QA fixes: the privacy text in Settings now translates fully in English and other languages (it showed Hebrew mixed in), and the Game Booster 'High' recommendation is translated too. Refreshing disks, searching games, smart scan and cleanup no longer leave duplicate old cards on screen. On the dashboard, when another drive appears (for example E: next to C:) all gauges resize together instead of clipping. Game Booster is safer and more accurate: Play + boost is only enabled when the game's file really exists inside the game folder, and the close-background / free-memory choices are saved immediately.",
-  "notes_he": "תיקוני QA מלא: טקסט הפרטיות בהגדרות מתורגם עכשיו במלואו באנגלית ובשפות אחרות (הופיע מעורבב עם עברית), וגם המלצת 'גבוה' ב-Game Booster מתורגמת. רענון דיסקים, חיפוש משחקים, סריקה חכמה וניקוי כבר לא משאירים כרטיסים ישנים כפולים על המסך. בלוח הבקרה, כשדיסק נוסף מופיע (למשל E בנוסף ל-C) כל המדדים מתכווננים יחד ולא נחתכים. Game Booster בטוח ומדויק יותר: 'שחק + שפר' פעיל רק כשקובץ המשחק באמת קיים בתיקיית המשחק, והבחירות 'סגור רקע' ו'פנה זיכרון' נשמרות מיד.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v85.0.0/Ezo-Setup.exe",
+  "size_bytes": 29841329,
+  "sha256": "138fb5487f0f5d5cabb1711c11d4b597f43873953876814378da44ea03a6114f",
+  "notes_en": "Sign-in fixed: the site was up, but the free host answered the app with a browser check page instead of the API, so every sign-in method (password, Google and GitHub) said the site was unavailable. The app now passes that check the way a browser does, and sign-in works again. Sign-in is also more patient with the sometimes-slow free host before giving up. (496 tests)",
+  "notes_he": "תוקנה ההתחברות: האתר היה תקין, אבל שרת האחסון החינמי החזיר לאפליקציה דף בדיקה של דפדפן במקום תשובה, ולכן כל דרך התחברות (סיסמה, Google ו-GitHub) אמרה שהאתר לא זמין. עכשיו האפליקציה עוברת את הבדיקה כמו דפדפן וההתחברות עובדת שוב. ההתחברות גם סבלנית יותר מול האתר החינמי שלפעמים איטי. (496 טסטים)",
   "changelog": [
+    {
+      "version": "85.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Sign-in fixed: the site was up, but the free host answered the app with a browser check page instead of the API, so every sign-in method (password, Google and GitHub) said the site was unavailable. The app now passes that check the way a browser does, and sign-in works again. Sign-in is also more patient with the sometimes-slow free host before giving up. (496 tests)",
+      "notes_he": "תוקנה ההתחברות: האתר היה תקין, אבל שרת האחסון החינמי החזיר לאפליקציה דף בדיקה של דפדפן במקום תשובה, ולכן כל דרך התחברות (סיסמה, Google ו-GitHub) אמרה שהאתר לא זמין. עכשיו האפליקציה עוברת את הבדיקה כמו דפדפן וההתחברות עובדת שוב. ההתחברות גם סבלנית יותר מול האתר החינמי שלפעמים איטי. (496 טסטים)"
+    },
     {
       "version": "84.0.0",
       "date": "2026-12-26",
