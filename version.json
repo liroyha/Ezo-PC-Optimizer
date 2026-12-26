@@ -1,12 +1,18 @@
 {
-  "version": "81.0.0",
+  "version": "82.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v81.0.0/Ezo-Setup.exe",
-  "size_bytes": 29829212,
-  "sha256": "e1b9cc9888bd44d16baef81f3e51cffbf3db8aa4e7986e8ca7aab0472e456b1c",
-  "notes_en": "Game Booster: new page with all your installed games (Steam, Epic and game folders), recommended settings for your hardware and a one-click reversible boost. Fixed a dashboard loop where the area under the health score grew forever on every refresh. All disks are shown now — with two or more disks, every drive appears on the dashboard and Disk page. Your real CPU name shows under the CPU gauge. Plus fixes for dead buttons, shared spinners and deleted-widget crashes.",
-  "notes_he": "Game Booster: עמוד חדש עם כל המשחקים המותקנים (Steam, Epic ותיקיות משחקים), הגדרות מומלצות לחומרה שלך ושיפור בלחיצה אחת שניתן לשחזר. תוקנה לולאה בלוח הבקרה: האזור מתחת לציון הבריאות גדל בלי סוף בכל רענון. כל הדיסקים מוצגים עכשיו — עם שני דיסקים או יותר, כל כונן מופיע בלוח הבקרה ובעמוד הדיסק. שם המעבד האמיתי מוצג מתחת למד ה-CPU. ועוד תיקונים לכפתורים מתים, ספינרים וקריסות.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v82.0.0/Ezo-Setup.exe",
+  "size_bytes": 29831717,
+  "sha256": "3e03a4f7723a3610cd4c460362a7c93d7ae84e1b25e073d42e345cdb63f4a8b2",
+  "notes_en": "Dashboard now adapts to your real PC: every drive gets its own gauge — if you have C: and E:, both show with free space, not just the system disk. Drive detection uses several methods at once, so a second disk still appears even if one Windows method fails.",
+  "notes_he": "לוח הבקרה מתאים את עצמו למחשב האמיתי שלך: לכל כונן מד משלו — אם יש לך C וגם E, שניהם מופיעים עם מקום פנוי, לא רק דיסק המערכת. זיהוי הכוננים בכמה שיטות במקביל, כך שדיסק שני מופיע גם אם שיטה אחת של Windows נכשלת.",
   "changelog": [
+    {
+      "version": "82.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Dashboard now adapts to your real PC: every drive gets its own gauge — if you have C: and E:, both show with free space, not just the system disk. Drive detection uses several methods at once, so a second disk still appears even if one Windows method fails.",
+      "notes_he": "לוח הבקרה מתאים את עצמו למחשב האמיתי שלך: לכל כונן מד משלו — אם יש לך C וגם E, שניהם מופיעים עם מקום פנוי, לא רק דיסק המערכת. זיהוי הכוננים בכמה שיטות במקביל, כך שדיסק שני מופיע גם אם שיטה אחת של Windows נכשלת."
+    },
     {
       "version": "81.0.0",
       "date": "2026-12-26",
