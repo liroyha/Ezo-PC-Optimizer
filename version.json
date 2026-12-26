@@ -1,575 +1,581 @@
 {
-  "version": "87.0.0",
-  "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v87.0.0/Ezo-Setup.exe",
-  "size_bytes": 29841160,
-  "sha256": "325d092884a7f82f2404a722caf9252fc8e7812b3b4914521d1b7e043468f55a",
-  "notes_en": "Deep-QA fixes: the login screen now scrolls instead of pushing its buttons off a small or 150%-scaled screen, the update banner icon is no longer cut or overlapped in Hebrew, tool and button names are never clipped (tools page, settings, sidebar, 130% text size), long confirmation texts open in a scrollable window that fits the screen, and all 17 pages were re-checked at every screen size in Hebrew and English. (510 tests)",
-  "notes_he": "תיקוני QA עמוק: מסך הכניסה מתגלגל במקום לדחוף את הכפתורים מחוץ למסך קטן או מוגדל 150%, סמל באנר העדכון כבר לא חתוך או חופף בעברית, שמות כלים וכפתורים לא נחתכים (עמוד כלים, הגדרות, תפריט צדדי, טקסט מוגדל 130%), אישור עם טקסט ארוך נפתח בחלון מתגלגל שמתאים למסך, וכל 17 העמודים נבדקו שוב בכל גודל מסך בעברית ובאנגלית. (510 טסטים)",
-  "changelog": [
-    {
-      "version": "87.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Deep-QA fixes: the login screen now scrolls instead of pushing its buttons off a small or 150%-scaled screen, the update banner icon is no longer cut or overlapped in Hebrew, tool and button names are never clipped (tools page, settings, sidebar, 130% text size), long confirmation texts open in a scrollable window that fits the screen, and all 17 pages were re-checked at every screen size in Hebrew and English. (510 tests)",
-      "notes_he": "תיקוני QA עמוק: מסך הכניסה מתגלגל במקום לדחוף את הכפתורים מחוץ למסך קטן או מוגדל 150%, סמל באנר העדכון כבר לא חתוך או חופף בעברית, שמות כלים וכפתורים לא נחתכים (עמוד כלים, הגדרות, תפריט צדדי, טקסט מוגדל 130%), אישור עם טקסט ארוך נפתח בחלון מתגלגל שמתאים למסך, וכל 17 העמודים נבדקו שוב בכל גודל מסך בעברית ובאנגלית. (510 טסטים)"
-    },
-    {
-      "version": "86.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Fits every screen now: laptops (1366x768), 125% and 150% Windows scaling, portrait monitors and small windows — nothing squeezed, clipped or overlapping. The sidebar shrinks on narrow screens, scrolls when height is tight, and becomes icons-only in a small window. Cards and gauges wrap into rows by screen width, tables shrink to the visible width, and all 17 pages were checked in Hebrew and English at every size with no horizontal scrolling. (502 tests)",
-      "notes_he": "מתאים עכשיו לכל מסך: מחשב נייד (1366x768), הגדלת תצוגה 125% ו-150%, מסך דיוקן וחלון קטן — שום דבר לא מחובר, נחתך או חופף. התפריט הצדדי מתכווץ במסך צר, מתגלגל כשאין מקום לגובה, ובחלון קטן הופך לאייקונים בלבד. כרטיסים ומדדים נשברים לשורות לפי רוחב המסך, טבלאות מתכווצות לרוחב הנראה, וכל 17 העמודים נבדקו בעברית ובאנגלית בכל הגדלים בלי גלילה אופקית. (502 טסטים)"
-    },
-    {
-      "version": "85.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Sign-in fixed: the site was up, but the free host answered the app with a browser check page instead of the API, so every sign-in method (password, Google and GitHub) said the site was unavailable. The app now passes that check the way a browser does, and sign-in works again. Sign-in is also more patient with the sometimes-slow free host before giving up. (496 tests)",
-      "notes_he": "תוקנה ההתחברות: האתר היה תקין, אבל שרת האחסון החינמי החזיר לאפליקציה דף בדיקה של דפדפן במקום תשובה, ולכן כל דרך התחברות (סיסמה, Google ו-GitHub) אמרה שהאתר לא זמין. עכשיו האפליקציה עוברת את הבדיקה כמו דפדפן וההתחברות עובדת שוב. ההתחברות גם סבלנית יותר מול האתר החינמי שלפעמים איטי. (496 טסטים)"
-    },
-    {
-      "version": "84.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Full QA fixes: the privacy text in Settings now translates fully in English and other languages (it showed Hebrew mixed in), and the Game Booster 'High' recommendation is translated too. Refreshing disks, searching games, smart scan and cleanup no longer leave duplicate old cards on screen. On the dashboard, when another drive appears (for example E: next to C:) all gauges resize together instead of clipping. Game Booster is safer and more accurate: Play + boost is only enabled when the game's file really exists inside the game folder, and the close-background / free-memory choices are saved immediately.",
-      "notes_he": "תיקוני QA מלא: טקסט הפרטיות בהגדרות מתורגם עכשיו במלואו באנגלית ובשפות אחרות (הופיע מעורבב עם עברית), וגם המלצת 'גבוה' ב-Game Booster מתורגמת. רענון דיסקים, חיפוש משחקים, סריקה חכמה וניקוי כבר לא משאירים כרטיסים ישנים כפולים על המסך. בלוח הבקרה, כשדיסק נוסף מופיע (למשל E בנוסף ל-C) כל המדדים מתכווננים יחד ולא נחתכים. Game Booster בטוח ומדויק יותר: 'שחק + שפר' פעיל רק כשקובץ המשחק באמת קיים בתיקיית המשחק, והבחירות 'סגור רקע' ו'פנה זיכרון' נשמרות מיד."
-    },
-    {
-      "version": "83.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Game Booster is much stronger: finds more of your games (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, game folders on every drive and desktop shortcuts), a card for each game with icon, size and last played, search, and a Play + boost button. Per-game profiles — Quiet, Balanced or Ultimate performance — with safe background closing and memory freeing before you play, detailed recommended settings for your hardware, and one-click restore. The app is also cleaner: confusing and duplicate tools were removed and technical names replaced with plain words.",
-      "notes_he": "Game Booster חזק בהרבה: מזהה יותר משחקים (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, תיקיות משחקים בכל דיסק וקיצורי דרך), כרטיס לכל משחק עם סמל, גודל ומתי שוחק לאחרונה, חיפוש וכפתור שחק + שפר. פרופיל לכל משחק — שקט, מאוזן או ביצועים מרביים — עם סגירת רקע בטוחה ופינוי זיכרון לפני המשחק, הגדרות מומלצות מפורטות לחומרה שלך ושחזור בלחיצה. האפליקציה גם נקייה יותר: כלים מבלבלים וכפולים הוסרו ושמות טכניים הוחלפו בשפה פשוטה."
-    },
-    {
-      "version": "82.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Dashboard now adapts to your real PC: every drive gets its own gauge — if you have C: and E:, both show with free space, not just the system disk. Drive detection uses several methods at once, so a second disk still appears even if one Windows method fails.",
-      "notes_he": "לוח הבקרה מתאים את עצמו למחשב האמיתי שלך: לכל כונן מד משלו — אם יש לך C וגם E, שניהם מופיעים עם מקום פנוי, לא רק דיסק המערכת. זיהוי הכוננים בכמה שיטות במקביל, כך שדיסק שני מופיע גם אם שיטה אחת של Windows נכשלת."
-    },
-    {
-      "version": "81.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Game Booster: new page with all your installed games (Steam, Epic and game folders), recommended settings for your hardware and a one-click reversible boost. Fixed a dashboard loop where the area under the health score grew forever on every refresh. All disks are shown now — with two or more disks, every drive appears on the dashboard and Disk page. Your real CPU name shows under the CPU gauge. Plus fixes for dead buttons, shared spinners and deleted-widget crashes.",
-      "notes_he": "Game Booster: עמוד חדש עם כל המשחקים המותקנים (Steam, Epic ותיקיות משחקים), הגדרות מומלצות לחומרה שלך ושיפור בלחיצה אחת שניתן לשחזר. תוקנה לולאה בלוח הבקרה: האזור מתחת לציון הבריאות גדל בלי סוף בכל רענון. כל הדיסקים מוצגים עכשיו — עם שני דיסקים או יותר, כל כונן מופיע בלוח הבקרה ובעמוד הדיסק. שם המעבד האמיתי מוצג מתחת למד ה-CPU. ועוד תיקונים לכפתורים מתים, ספינרים וקריסות."
-    },
-    {
-      "version": "80.0.0",
-      "date": "2026-12-26",
-      "notes_en": "New tool: how long your PC has been on and when it last started, in plain words — with a clear note if a week passed without a restart. Includes the latest QA and security fixes (466 tests). Versions 71-79 added display refresh rate, largest files, microphone/camera access, memory in plain words, icon-cache rebuild, restart-needed reason, adapter link speeds, strong focus outline and HTML report export.",
-      "notes_he": "כלי חדש: כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה — עם הסבר ברור אם עבר שבוע בלי הפעלה מחדש. כולל תיקוני QA ואבטחה אחרונים (466 טסטים). בגרסאות 71–79 נוספו קצב רענון מסך, קבצים גדולים, גישת מיקרופון ומצלמה, זיכרון בשפה פשוטה, בניית מטמון סמלים, סיבת הפעלה מחדש, מהירות מתאמי רשת, מסגרת מיקוד חזקה וייצוא דוח HTML."
-    },
-    {
-      "version": "79.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Tools: export the tools report as an HTML file — opens in a browser, works offline, in Hebrew or English matching the app language, with no passwords or account details.",
-      "notes_he": "כלים: ייצוא דוח כלים כקובץ HTML — נפתח בדפדפן, עובד בלי אינטרנט, בעברית או באנגלית לפי שפת האפליקציה, ובלי סיסמאות או פרטי חשבון."
-    },
-    {
-      "version": "78.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Accessibility: a 'Strong focus outline' setting in Settings — a thick, clear yellow outline around the keyboard selection for high-contrast needs, and your choice is saved.",
-      "notes_he": "נגישות: הגדרת 'מסגרת מיקוד חזקה' בהגדרות — מסגרת צהובה עבה ובולטת סביב מה שנבחר במקלדת, למי שצריך ניגודיות גבוהה, והבחירה נשמרת."
-    },
-    {
-      "version": "77.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Network: link speed of every network adapter in Tools — who is connected, how many Mbps and a plain grade, with why a cable shows 100 instead of 1000. (Wi-Fi signal quality already existed on the Network page, so this replaces that plan item.)",
-      "notes_he": "רשת: מהירות החיבור של כל מתאם רשת בכלים — מי מחובר, כמה Mbps וציון בשפה פשוטה, עם הסבר למה כבל מראה 100 במקום 1000. (איכות אות Wi-Fi כבר הייתה בעמוד הרשת, אז זה במקום.)"
-    },
-    {
-      "version": "76.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Updates: is a restart needed and why — a card on the System updates page and a tool in Tools, with the reason in plain words (pending update, files to replace).",
-      "notes_he": "עדכונים: האם צריך הפעלה מחדש ולמה — כרטיס בעמוד עדכוני מערכת וכלי בכלים, עם הסיבה בשפה פשוטה (עדכון ממתין, קבצים להחלפה)."
-    },
-    {
-      "version": "75.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Cleanup: rebuild the thumbnail and icon cache in Tools — fixes wrong icons and stale thumbnails, Windows regenerates it by itself, with a confirmation first and an honest freed-space report.",
-      "notes_he": "ניקוי: בנייה מחדש של מטמון התמונות והסמלים בכלים — מתקן סמלים שגויים ותמונות קטנות שלא מתעדכנות, Windows מייצר מחדש לבד, עם אישור לפני ודיווח אמיתי כמה שוחרר."
-    },
-    {
-      "version": "74.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Performance: memory compression and pagefile in plain words in Tools — what is on, how big and in use, and whether Windows manages the size itself, check only.",
-      "notes_he": "ביצועים: דחיסת זיכרון וקובץ החלפה בשפה פשוטה בכלים — מה מופעל, כמה תופס ובשימוש, והאם Windows מנהל את הגודל לבד, רק בדיקה."
-    },
-    {
-      "version": "73.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Privacy: who can use the microphone and camera — a per-app list in Tools, who is allowed and who is blocked, check only and nothing is changed.",
-      "notes_he": "פרטיות: מי יכול להשתמש במיקרופון ובמצלמה — רשימה לפי אפליקציה בכלים, מי מורשה ומי חסום, רק בדיקה בלי לשנות כלום."
-    },
-    {
-      "version": "72.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Disk: the largest files in your folders (Downloads, Documents, Desktop, Pictures, Videos, Music) in Tools — with size and folder, check only and nothing is deleted.",
-      "notes_he": "דיסק: הקבצים הגדולים ביותר בתיקיות שלך (הורדות, מסמכים, שולחן עבודה, תמונות, סרטונים, מוזיקה) בכלים — עם גודל ותיקייה, רק בדיקה בלי למחוק כלום."
-    },
-    {
-      "version": "71.0.0",
-      "date": "2026-12-26",
-      "notes_en": "Gaming: display resolution and refresh rate in plain words — on the Performance and gaming page and in Tools, with a button to Windows display settings if your display supports more than 60Hz.",
-      "notes_he": "גיימינג: רזולוציה וקצב רענון של המסך בשפה פשוטה — בעמוד ביצועים וגיימינג ובכלים, עם כפתור להגדרות התצוגה של Windows אם המסך תומך ביותר מ-60Hz."
-    },
-    {
-      "version": "70.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Full quality check: all 16 pages in Hebrew and English, every tool and the whole test suite (424 tests) were checked. Fixed the English changelog showing an old version's notes under the new number. Versions 61-69 added old installers in Downloads, battery health, plain disk health, missing startup files, current DNS with restore, safer end task, Windows Update leftovers, reduce motion and firewall status.",
-      "notes_he": "בדיקת איכות מלאה: כל 16 העמודים בעברית ובאנגלית, כל הכלים וכל הטסטים (424) נבדקו. תוקן יומן השינויים באנגלית שהציג הערות של גרסה ישנה תחת מספר חדש. בגרסאות 61–69 נוספו מתקינים ישנים בהורדות, בריאות סוללה, תקינות דיסק פשוטה, קובץ חסר בהפעלה, DNS נוכחי ושחזור, סגירת תהליך בטוחה, שאריות Windows Update, הפחתת תנועה ומצב חומת האש."
-    },
-    {
-      "version": "69.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Security: firewall status in plain words — on or off for every network type (home, outside, work), on the Security page and in Tools, check only with nothing changed.",
-      "notes_he": "אבטחה: מצב חומת האש בשפה פשוטה — מופעלת או כבויה בכל סוג רשת (בית, בחוץ, ארגונית), בעמוד האבטחה ובכלים, רק בדיקה בלי לשנות כלום."
-    },
-    {
-      "version": "68.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Accessibility: a 'Reduce motion' setting in Settings — loading signs stand still instead of spinning, and your choice is saved for next time.",
-      "notes_he": "נגישות: הגדרת 'הפחת תנועה' בהגדרות — סימני הטעינה עומדים במקום להסתובב, והבחירה נשמרת לפעם הבאה."
-    },
-    {
-      "version": "67.0.0",
-      "date": "2026-12-25",
-      "notes_en": "New in Tools: Windows Update leftovers — how much space each part takes (downloads, sharing cache, Windows.old and more), check only with nothing deleted, and where to clean what.",
-      "notes_he": "חדש בכלים: שאריות Windows Update — פירוט כמה מקום תופס כל חלק (הורדות, מטמון שיתוף, Windows.old ועוד), רק בדיקה בלי למחוק, עם הסבר מה מנקים איפה."
-    },
-    {
-      "version": "66.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Processes: before closing there is a clear warning about unsaved work and Windows system processes, Ezo itself cannot be closed from here, and the success message shows only when it really closed.",
-      "notes_he": "תהליכים: לפני סגירה יש אזהרה ברורה על עבודה שלא נשמרה ועל תהליכי מערכת של Windows, את Ezo עצמה אי אפשר לסגור מכאן, והודעת ההצלחה מוצגת רק כשבאמת נסגר."
-    },
-    {
-      "version": "65.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Network: see the current DNS on every adapter and whose it is (Cloudflare, Google or your provider), with a clear button back to automatic DNS — the restore if something stops working.",
-      "notes_he": "רשת: רואים מה ה-DNS הנוכחי בכל מתאם ובשם מי (Cloudflare, Google או הספק), ויש כפתור ברור לחזרה ל-DNS אוטומטי — השחזור אם משהו לא עובד."
-    },
-    {
-      "version": "64.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Startup programs: a program whose file no longer exists is flagged 'file missing' in the table, and a tool lists them all — leftovers from deleted programs are easy to find and disable.",
-      "notes_he": "תוכניות בהפעלה: תוכנית שהקובץ שלה כבר לא קיים מסומנת 'הקובץ חסר' בטבלה, ויש כלי שמרכז את כולן — שאריות של תוכנות שנמחקו קל למצוא ולבטל."
-    },
-    {
-      "version": "63.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Disk health in plain words: healthy, warning or problem, with temperature, power-on hours and errors when Windows exposes them — on the Disk page and in Tools, no raw English output.",
-      "notes_he": "תקינות הדיסק בשפה פשוטה: תקין, אזהרה או בעיה, עם טמפרטורה, שעות עבודה ושגיאות כש-Windows חושף אותם — גם בעמוד הדיסק וגם בכלים, בלי פלט גולמי באנגלית."
-    },
-    {
-      "version": "62.0.0",
-      "date": "2026-12-25",
-      "notes_en": "New in Tools: battery health — how much of the original capacity a full charge still holds, in plain words. If Windows does not expose the numbers, it honestly says unavailable.",
-      "notes_he": "חדש בכלים: בריאות סוללה — כמה מהקיבולת המקורית נשאר בטעינה מלאה, בשפה פשוטה. אם Windows לא חושף את המספרים, כתוב בכנות שלא זמין."
-    },
-    {
-      "version": "61.0.0",
-      "date": "2026-12-25",
-      "notes_en": "New in Tools: old installers in Downloads — the biggest installer files over 30 days old, with size and age. Check only, nothing is deleted, and a button opens the Downloads folder.",
-      "notes_he": "חדש בכלים: מתקינים ישנים בהורדות — המתקינים הגדולים ביותר בני מעל 30 יום, עם גודל וגיל. רק בדיקה, כלום לא נמחק, ויש כפתור לפתיחת תיקיית ההורדות."
-    },
-    {
-      "version": "60.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Honest results everywhere: power plan, DNS, gaming mode, FPS tweaks and security updates report success only when they really ran. Fix-selected counts only real fixes, benchmark recalibrated so not everyone scores 1000, Hebrew numbers and English UI fixed. On the site: Google/GitHub sign-in from the app fixed, reviews hide usernames, password reset and automatic language.",
-      "notes_he": "תוצאות כנות בכל מקום: תוכנית חשמל, DNS, מצב גיימינג, טוויקי FPS ועדכוני אבטחה מדווחים הצלחה רק כשבאמת בוצעו. תקן את הנבחרים סופר רק תיקונים אמיתיים, מבחן המהירות כויל מחדש, מספרים בעברית וממשק אנגלי תוקנו. באתר: כניסת Google/GitHub מהאפליקציה תוקנה, ביקורות בלי שם משתמש, שחזור סיסמה ושפה אוטומטית."
-    },
-    {
-      "version": "59.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Every tool really works now: findings, savings, duplicates and ping (also on Hebrew Windows) compute real results. New one-click profiles (Gaming / Work / Saving) with restore, startup delay, network repair and full reset, RAM free-up with before/after, safe service switch-off with restore, and read-only disk scan.",
-      "notes_he": "כל הכלים עובדים באמת: ממצאים, חיסכון, כפולים ופינג (גם ב-Windows בעברית) מחשבים תוצאות אמיתיות. חדש: פרופילים בלחיצה (גיימינג/עבודה/חיסכון) עם שחזור, השהיית תוכניות הפעלה, תיקון ואיפוס רשת, פינוי RAM עם מדידה לפני ואחרי, כיבוי שירותים מיותרים בבטחה עם שחזור וסריקת דיסק."
-    },
-    {
-      "version": "58.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Professional native look: category and menu signs no longer hide the text, the refresh choice in Settings is a clean dark control with no white web background, and every screen was polished — dark dropdowns, clear selection, clickable category cards.",
-      "notes_he": "מראה תוכנה מקצועי: הסימנים בתפריט ובקטגוריות לא מסתירים יותר את הטקסט, בחירת קצב הרענון בהגדרות נקייה וכהה בלי רקע לבן של אתר, וכל המסכים שופרו — רשימות כהות, בחירה ברורה וכרטיסי קטגוריה לחיצים."
-    },
-    {
-      "version": "57.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Clean native app look, GitHub and Google marks on the sign-in buttons, a login-screen crash fixed, steadier Google/GitHub sign-in, and exact wording about what leaves your PC.",
-      "notes_he": "מראה אפליקציה נקי, סמלי GitHub ו-Google על כפתורי ההתחברות, תיקון קריסה במסך הכניסה, התחברות Google/GitHub יציבה יותר, וניסוח מדויק של מה יוצא מהמחשב."
-    },
-    {
-      "version": "56.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Your account, tidied up on the site and in the app: profile, download, security, two-factor authentication, signed-in devices, update emails and your review — each in its own place, in plain words.",
-      "notes_he": "עמוד החשבון מסודר מחדש באתר ובאפליקציה: פרופיל, הורדה, אבטחה, אימות דו-שלבי, מכשירים מחוברים, מיילי עדכונים וביקורת — כל אחד במקום שלו, בשפה פשוטה."
-    },
-    {
-      "version": "55.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Sign in with GitHub on the website and in the app: one click, no new password. An existing account with the same verified email is linked, and your old password keeps working.",
-      "notes_he": "התחברות עם GitHub באתר ובאפליקציה: לחיצה אחת, בלי סיסמה חדשה. חשבון קיים עם אותו מייל מאומת מתחבר לאותו חשבון, והסיסמה הישנה ממשיכה לעבוד."
-    },
-    {
-      "version": "54.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Honest numbers: after cleanup you see free space before and after and how much really freed, measured on the disk. One-click safe cleanup selection, and plain startup impact next to every program.",
-      "notes_he": "מספרים אמיתיים: אחרי ניקוי רואים מקום פנוי לפני ואחרי וכמה באמת התפנה במדידת הדיסק. בחירת ניקוי בטוח בלחיצה אחת, והשפעת הפעלה בשפה פשוטה ליד כל תוכנית."
-    },
-    {
-      "version": "53.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Automatic updates fixed: the app checks on startup and every 6 hours and clearly shows when a new version is available.",
-      "notes_he": "עדכונים אוטומטיים תוקנו: האפליקציה בודקת בהפעלה וכל 6 שעות, ומציגה הודעה ברורה כשיש גרסה חדשה."
-    },
-    {
-      "version": "52.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Email verification for new accounts: a code and link confirm your address before downloading or reviewing — existing and Google accounts are already verified. Optional two-step verification (2FA) in the app and on the site: a code from an authenticator app or by email, only if you turn it on. Update emails only if you asked for them and verified your email, with an unsubscribe link in every email.",
-      "notes_he": "אימות מייל לחשבון חדש: קוד וקישור למייל מאשרים שהכתובת שלך, לפני הורדה וכתיבת ביקורת — חשבונות קיימים ו-Google כבר מאומתים. אימות דו-שלבי (2FA) אופציונלי באפליקציה ובאתר: קוד מאפליקציית אימות או קוד שנשלח למייל, רק אם הפעלת אותו. מיילי עדכונים רק למי שביקש אותם במפורש ואימת מייל, עם קישור ביטול הרשמה בכל מייל."
-    },
-    {
-      "version": "51.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Sign in with Google on the website and in the app: one click, no new password. An existing account with the same verified email is linked, and your old password keeps working.",
-      "notes_he": "התחברות עם Google באתר ובאפליקציה: לחיצה אחת, בלי סיסמה חדשה. חשבון קיים עם אותו מייל מאומת מתחבר לאותו חשבון, והסיסמה הישנה ממשיכה לעבוד."
-    },
-    {
-      "version": "50.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Deeper security: passwords, keys and reset links do not leak into logs or reports, even when disguised; disguised file names, broken links and a swapped backup cannot redirect cleanup or an update; site and app sign-in tokens are no longer interchangeable, and your account stays signed in.",
-      "notes_he": "אבטחה עמוקה יותר: סיסמאות, מפתחות וקישורי איפוס לא דולפים ללוגים ולדוחות, גם כשהם מוסווים; שמות קבצים מוסווים, קישורים שבורים וגיבוי שהוחלף לא יכולים להפנות ניקוי או עדכון למקום אחר; טוקן של האתר לא עובד באפליקציה ולהפך, והחשבון נשאר מחובר."
-    },
-    {
-      "version": "49.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Much stronger security: updates are fully verified before running, no downgrade to an old version and no file swapped mid-download; cleanup cannot be redirected by hidden links; passwords and tokens do not leak into logs or reports.",
-      "notes_he": "אבטחה חזקה יותר: עדכון נבדק עד הסוף לפני הרצה, בלי הורדת גרסה ישנה ובלי קובץ שהוחלף באמצע; ניקוי בטוח יותר מקישורים מוסוות; סיסמאות וטוקנים לא דולפים ללוגים ולדוחות, והחשבון נשאר מחובר."
-    },
-    {
-      "version": "48.0.0",
-      "date": "2026-12-25",
-      "notes_en": "What takes the most space, in Tools: the five biggest cleanup categories with size and share, plus buttons to the Cleanup and Disk pages.",
-      "notes_he": "מה תופס הכי הרבה מקום בכלים: חמש קטגוריות הניקוי הגדולות ביותר עם גודל ואחוז, וכפתורים לעמודי הניקוי והדיסק."
-    },
-    {
-      "version": "47.0.0",
-      "date": "2026-12-25",
-      "notes_en": "Change journal in Tools: the latest actions that were done and what can be undone from each, in plain words, from your real history.",
-      "notes_he": "יומן שינויים בכלים: הפעולות האחרונות שבוצעו ומה אפשר לבטל מכל אחת, בשפה פשוטה ומההיסטוריה האמיתית."
-    }
-  ],
-  "features": [
-    {
-      "icon": "gauge",
-      "title_en": "Dashboard",
-      "desc_en": "CPU, RAM and disk in real time, a health score out of 100, live charts and your hardware at a glance. Start here to see what is actually slow.",
-      "title_he": "דשבורד",
-      "desc_he": "מעבד, זיכרון ודיסק בזמן אמת, ציון בריאות מתוך 100, גרפים חיים והחומרה שלך במבט אחד. מתחילים כאן כדי לראות מה באמת איטי."
-    },
-    {
-      "icon": "scan",
-      "title_en": "Smart scan",
-      "desc_en": "One scan checks the usual causes of a slow PC — a full disk, heavy startup, old drivers, pending updates — and puts a fix button next to each finding.",
-      "title_he": "סריקה חכמה",
-      "desc_he": "סריקה אחת בודקת את הסיבות הרגילות למחשב איטי — דיסק מלא, הפעלה כבדה, דרייברים ישנים, עדכונים ממתינים — ושמה כפתור תיקון ליד כל ממצא."
-    },
-    {
-      "icon": "trash",
-      "title_en": "Deep clean",
-      "desc_en": "Temp files, old downloads, recycle bin and big folders, with sizes shown first. Clear checkboxes, a live size counter, and nothing deletes until you confirm.",
-      "title_he": "ניקוי עמוק",
-      "desc_he": "קבצים זמניים, הורדות ישנות, סל מחזור ותיקיות גדולות, עם גדלים שמוצגים קודם. תיבות סימון ברורות, מונה גודל חי, וכלום לא נמחק לפני אישור."
-    },
-    {
-      "icon": "trash",
-      "title_en": "Caches",
-      "desc_en": "Browser, app and Windows caches listed with their sizes, so you can clear the big ones and keep the rest. Apps may rebuild their cache afterwards — that is normal.",
-      "title_he": "מטמונים",
-      "desc_he": "מטמוני דפדפן, אפליקציות ו-Windows עם הגדלים שלהם, כדי לנקות את הגדולים ולהשאיר את השאר. אפליקציות עלולות לבנות את המטמון מחדש אחר כך — זה תקין."
-    },
-    {
-      "icon": "gamepad",
-      "title_en": "Gaming mode",
-      "desc_en": "Pick the background apps to close before you play, then bring everything back when you finish. Your picks are remembered. No FPS promises — just fewer things competing with your game.",
-      "title_he": "מצב גיימינג",
-      "desc_he": "בחר אילו אפליקציות רקע לסגור לפני משחק, והחזר הכול כשתסיים. הבחירות שלך נשמרות. בלי הבטחות FPS — פשוט פחות דברים שמתחרים עם המשחק."
-    },
-    {
-      "icon": "rocket",
-      "title_en": "Startup and processes",
-      "desc_en": "Everything that starts with Windows, with on/off switches and its impact shown. Plus who uses the most memory right now — mark several, see the total, close with one confirmation.",
-      "title_he": "הפעלה ותהליכים",
-      "desc_he": "כל מה שעולה עם Windows, עם מתגי הפעלה וכיבוי וההשפעה שלו. וגם מי משתמש בהכי הרבה זיכרון כרגע — סמן כמה, ראה את הסך, סגור באישור אחד."
-    },
-    {
-      "icon": "chart",
-      "title_en": "RAM",
-      "desc_en": "See how much memory is used, by what, and what is filling it up over time. Close the apps you choose — Ezo does not pretend a button can create more RAM.",
-      "title_he": "זיכרון RAM",
-      "desc_he": "ראה כמה זיכרון בשימוש, על ידי מה, ומה ממלא אותו עם הזמן. סגור את האפליקציות שאתה בוחר — Ezo לא מעמידה פנים שכפתור יכול ליצור עוד RAM."
-    },
-    {
-      "icon": "disk",
-      "title_en": "Disk and SSD",
-      "desc_en": "Free space, SMART health where the drive reports it, and a visual map of what takes room, so the 40 GB folder stops hiding. Works for SSD and hard drives.",
-      "title_he": "דיסק ו-SSD",
-      "desc_he": "מקום פנוי, בריאות SMART כשהכונן מדווח עליה, ומפה ויזואלית של מה תופס מקום, כדי שהתיקייה של 40 GB תפסיק להתחבא. עובד ל-SSD ולדיסקים רגילים."
-    },
-    {
-      "icon": "wrench",
-      "title_en": "Drivers",
-      "desc_en": "Every driver on the PC, searchable, with its age shown. Ezo checks Windows Update for newer drivers and never installs one behind your back.",
-      "title_he": "דרייברים",
-      "desc_he": "כל דרייבר במחשב, עם חיפוש וגיל מוצג. Ezo בודקת ב-Windows Update אם יש חדשים יותר ולעולם לא מתקינה מאחורי הגב שלך."
-    },
-    {
-      "icon": "refresh",
-      "title_en": "Updates",
-      "desc_en": "Windows and security updates through Windows Update itself, with history. Ezo shows what is waiting and installs only when you say so.",
-      "title_he": "עדכונים",
-      "desc_he": "עדכוני Windows ואבטחה דרך Windows Update עצמו, עם היסטוריה. Ezo מראה מה ממתין ומתקינה רק כשתגיד."
-    },
-    {
-      "icon": "wifi",
-      "title_en": "Network and DNS",
-      "desc_en": "Ping and connection details, DNS switching to public resolvers with your previous setting saved, and a DNS cache flush. Faster DNS can help pages start loading; it does not change your internet speed.",
-      "title_he": "רשת ו-DNS",
-      "desc_he": "פינג ופרטי חיבור, החלפת DNS לשרתים ציבוריים עם שמירת ההגדרה הקודמת, וניקוי מטמון DNS. DNS מהיר יכול לעזור לדפים להתחיל להיטען; הוא לא משנה את מהירות האינטרנט."
-    },
-    {
-      "icon": "sliders",
-      "title_en": "Services and tasks",
-      "desc_en": "Windows services and scheduled tasks in plain words, with safe on/off switches. Critical ones are protected: Ezo refuses to stop what Windows needs.",
-      "title_he": "שירותים ומשימות",
-      "desc_he": "שירותי Windows ומשימות מתוזמנות במילים פשוטות, עם מתגים בטוחים. הקריטיים מוגנים: Ezo מסרבת לעצור מה ש-Windows צריכה."
-    },
-    {
-      "icon": "sliders",
-      "title_en": "Power and battery",
-      "desc_en": "Power plan, sleep and screen settings in one place, with your previous settings saved so you can switch back. On laptops, battery information is shown where Windows reports it.",
-      "title_he": "חשמל וסוללה",
-      "desc_he": "תוכנית חשמל, שינה ומסך במקום אחד, עם שמירת ההגדרות הקודמות כדי שאפשר לחזור. במחשבים ניידים מוצג מידע סוללה כש-Windows מדווח עליו."
-    },
-    {
-      "icon": "disk",
-      "title_en": "Duplicate files",
-      "desc_en": "Finds groups of duplicate files and shows how much space the extra copies take. You choose which copy stays — nothing is deleted on its own.",
-      "title_he": "קבצים כפולים",
-      "desc_he": "מוצאת קבוצות של קבצים כפולים ומראה כמה מקום העותקים המיותרים תופסים. אתה בוחר איזה עותק נשאר — כלום לא נמחק לבד."
-    },
-    {
-      "icon": "gauge",
-      "title_en": "Temperatures",
-      "desc_en": "CPU and GPU temperatures where your hardware exposes sensors, shown plainly next to the load. If a sensor is not available, Ezo says so instead of guessing.",
-      "title_he": "טמפרטורות",
-      "desc_he": "טמפרטורות מעבד וכרטיס מסך כשהחומרה חושפת חיישנים, מוצגות בפשטות ליד העומס. אם חיישן לא זמין, Ezo אומרת את זה במקום לנחש."
-    },
-    {
-      "icon": "sliders",
-      "title_en": "Profiles",
-      "desc_en": "Save your choices — gaming, work, quiet, or your own mix — as a profile and apply it in one click. Switching back restores the previous settings.",
-      "title_he": "פרופילים",
-      "desc_he": "שמור את הבחירות שלך — גיימינג, עבודה, שקט, או שילוב משלך — כפרופיל והחל בלחיצה אחת. חזרה לפרופיל קודם משחזרת את ההגדרות הקודמות."
-    },
-    {
-      "icon": "chart",
-      "title_en": "Benchmark",
-      "desc_en": "CPU, RAM and disk measured on your PC, scored 0 to 1000. Run it before and after a change and see the real difference, not a promise.",
-      "title_he": "Benchmark",
-      "desc_he": "מעבד, זיכרון ודיסק נמדדים על המחשב שלך, ציון 0 עד 1000. הרץ לפני ואחרי שינוי וראה את ההפרש האמיתי, לא הבטחה."
-    },
-    {
-      "icon": "shield",
-      "title_en": "Your account in the app",
-      "desc_en": "Log in with your ezo.42web.io website account, or a local account offline. Your account survives updates and reinstalls.",
-      "title_he": "החשבון שלך באפליקציה",
-      "desc_he": "היכנס עם חשבון האתר ezo.42web.io, או עם חשבון מקומי בלי אינטרנט. החשבון שורד עדכונים והתקנות מחדש."
-    },
-    {
-      "icon": "trash",
-      "title_en": "Old installers in Downloads",
-      "desc_en": "See the biggest old installer files sitting in Downloads, with size and age. Nothing is deleted for you.",
-      "title_he": "מתקינים ישנים בהורדות",
-      "desc_he": "רואים את קבצי ההתקנה הישנים והגדולים שיושבים בהורדות, עם גודל וגיל. כלום לא נמחק בשבילך."
-    },
-    {
-      "icon": "chart",
-      "title_en": "Display refresh rate",
-      "desc_en": "See your display resolution and refresh rate in plain words, and open Windows display settings in one click if it can go above 60Hz.",
-      "title_he": "קצב רענון מסך",
-      "desc_he": "רואים רזולוציה וקצב רענון של המסך בשפה פשוטה, ופותחים את הגדרות התצוגה של Windows בלחיצה אחת אם אפשר מעל 60Hz."
-    },
-    {
-      "icon": "disk",
-      "title_en": "Your largest files",
-      "desc_en": "The biggest files in Downloads, Documents, Desktop, Pictures, Videos and Music, with size and folder. Check only — nothing is deleted.",
-      "title_he": "הקבצים הגדולים שלך",
-      "desc_he": "הקבצים הגדולים ביותר בהורדות, מסמכים, שולחן עבודה, תמונות, סרטונים ומוזיקה, עם גודל ותיקייה. רק בדיקה — כלום לא נמחק."
-    },
-    {
-      "icon": "shield",
-      "title_en": "Microphone and camera access",
-      "desc_en": "See exactly which apps may use your microphone and camera, and which are blocked. Check only — nothing is changed.",
-      "title_he": "גישה למיקרופון ולמצלמה",
-      "desc_he": "רואים בדיוק אילו אפליקציות יכולות להשתמש במיקרופון ובמצלמה, ואילו חסומות. רק בדיקה — כלום לא משתנה."
-    },
-    {
-      "icon": "chart",
-      "title_en": "Memory, in plain words",
-      "desc_en": "Memory compression and pagefile explained simply: what is on, how big, in use now, and whether Windows manages it. Check only.",
-      "title_he": "זיכרון, בשפה פשוטה",
-      "desc_he": "דחיסת זיכרון וקובץ החלפה מוסברים בפשטות: מה מופעל, כמה תופס, בשימוש עכשיו, והאם Windows מנהל. רק בדיקה."
-    },
-    {
-      "icon": "trash",
-      "title_en": "Rebuild icon cache",
-      "desc_en": "Wrong icons or stale thumbnails? Rebuild the cache in one click — Windows regenerates it by itself and nothing else is deleted.",
-      "title_he": "בניית מטמון סמלים מחדש",
-      "desc_he": "סמלים שגויים או תמונות קטנות ישנות? בונים את המטמון מחדש בלחיצה אחת — Windows מייצר אותו לבד ושום דבר אחר לא נמחק."
-    },
-    {
-      "icon": "refresh",
-      "title_en": "Restart needed?",
-      "desc_en": "See if Windows is waiting for a restart and exactly why, in plain words — so updates stop failing for a hidden reason.",
-      "title_he": "צריך הפעלה מחדש?",
-      "desc_he": "רואים אם Windows ממתין להפעלה מחדש ובדיוק למה, בשפה פשוטה — כדי שעדכונים לא ייכשלו מסיבה מוסתרת."
-    },
-    {
-      "icon": "wifi",
-      "title_en": "Adapter link speeds",
-      "desc_en": "Every network adapter's link speed in Mbps with a plain grade — and why a cable sometimes shows 100 instead of 1000.",
-      "title_he": "מהירות חיבור מתאמים",
-      "desc_he": "מהירות החיבור של כל מתאם רשת ב-Mbps עם ציון בשפה פשוטה — ולמה כבל לפעמים מראה 100 במקום 1000."
-    },
-    {
-      "icon": "eye",
-      "title_en": "Strong focus outline",
-      "desc_en": "Accessibility: a thick yellow outline around the keyboard selection, for high-contrast needs. Your choice is saved.",
-      "title_he": "מסגרת מיקוד חזקה",
-      "desc_he": "נגישות: מסגרת צהובה עבה סביב מה שנבחר במקלדת, למי שצריך ניגודיות גבוהה. הבחירה נשמרת."
-    },
-    {
-      "icon": "file",
-      "title_en": "HTML report export",
-      "desc_en": "Export the tools report as a clean HTML file that opens in any browser, offline, with no passwords or account details inside.",
-      "title_he": "ייצוא דוח HTML",
-      "desc_he": "מייצאים את דוח הכלים כקובץ HTML נקי שנפתח בכל דפדפן, בלי אינטרנט, ובלי סיסמאות או פרטי חשבון בפנים."
-    },
-    {
-      "icon": "gauge",
-      "title_en": "How long the PC has been on",
-      "desc_en": "See how long your PC has been on and when it last started, in plain words. If a week passed without a restart, Ezo explains why restarting helps.",
-      "title_he": "כמה זמן המחשב דולק",
-      "desc_he": "ראה כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה. אם עבר שבוע בלי הפעלה מחדש, Ezo מסבירה למה הפעלה מחדש עוזרת."
-    },
-    {
-      "icon": "gamepad",
-      "title_en": "Game Booster",
-      "desc_en": "All your installed games from Steam, Epic and game folders in one page, recommended settings for your real hardware (resolution, quality, DLSS/FSR, refresh rate), and a one-click reversible boost. No FPS promises.",
-      "title_he": "Game Booster",
-      "desc_he": "כל המשחקים המותקנים מ-Steam, Epic ותיקיות משחקים בעמוד אחד, הגדרות מומלצות לחומרה האמיתית שלך (רזולוציה, איכות, DLSS/FSR, קצב רענון), ושיפור בלחיצה אחת שניתן לשחזר. בלי הבטחות FPS."
-    }
-  ],
-  "tools": [
-    {
-      "en": "Dashboard",
-      "he": "לוח בקרה"
-    },
-    {
-      "en": "Smart scan",
-      "he": "סריקה חכמה"
-    },
-    {
-      "en": "Deep cleanup",
-      "he": "ניקוי עמוק"
-    },
-    {
-      "en": "Performance",
-      "he": "ביצועים"
-    },
-    {
-      "en": "Startup programs",
-      "he": "תוכניות בהפעלה"
-    },
-    {
-      "en": "Apps running now",
-      "he": "אפליקציות שרצות עכשיו"
-    },
-    {
-      "en": "Drivers",
-      "he": "דרייברים"
-    },
-    {
-      "en": "System updates",
-      "he": "עדכוני מערכת"
-    },
-    {
-      "en": "Disk",
-      "he": "דיסק"
-    },
-    {
-      "en": "Network",
-      "he": "רשת"
-    },
-    {
-      "en": "Things that run by themselves",
-      "he": "דברים שרצים לבד"
-    },
-    {
-      "en": "Benchmark",
-      "he": "מבחן מהירות"
-    },
-    {
-      "en": "Tools",
-      "he": "כלים"
-    },
-    {
-      "en": "Security and account",
-      "he": "אבטחה וחשבון"
-    },
-    {
-      "en": "History",
-      "he": "היסטוריית פעולות"
-    },
-    {
-      "en": "Settings",
-      "he": "הגדרות"
-    },
-    {
-      "en": "Display: resolution and refresh rate",
-      "he": "מסך: רזולוציה וקצב רענון"
-    },
-    {
-      "en": "My largest files",
-      "he": "הקבצים הגדולים ביותר שלי"
-    },
-    {
-      "en": "Who can use the microphone and camera",
-      "he": "מי יכול להשתמש במיקרופון ובמצלמה"
-    },
-    {
-      "en": "Memory: compression and pagefile",
-      "he": "זיכרון: דחיסה וקובץ החלפה"
-    },
-    {
-      "en": "Rebuild icon and thumbnail cache",
-      "he": "בנייה מחדש של מטמון סמלים"
-    },
-    {
-      "en": "Is a restart needed",
-      "he": "האם צריך הפעלה מחדש"
-    },
-    {
-      "en": "Network adapter link speeds",
-      "he": "מהירות חיבור של מתאמי רשת"
-    },
-    {
-      "en": "Export HTML report",
-      "he": "ייצוא דוח HTML"
-    },
-    {
-      "en": "How long the PC has been on",
-      "he": "כמה זמן המחשב דולק"
-    },
-    {
-      "en": "Game Booster",
-      "he": "Game Booster"
-    }
-  ]
+ "version": "88.0.0",
+ "released_at": "2026-12-26",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v88.0.0/Ezo-Setup.exe",
+ "size_bytes": 29849964,
+ "sha256": "692752c6efbe2170d65d11b196320e3ab8956fbb11b1aaa9975399ce9f0165f7",
+ "notes_en": "Install/update/account deep-QA fixes: an old setup can no longer downgrade a newer install or install over someone's own main.py project folder, a failed uninstall says so honestly instead of claiming success, a corrupt or ancient local-account database no longer stops the app from opening (it is kept aside for recovery and old accounts are migrated), deleting a local account no longer signs out the website or another remembered account, website sign-in survives more hosting-challenge variants, settings-backup restore works with the exported file itself, and the tools page honestly says what can be deleted or saved. (522 tests)",
+ "notes_he": "תיקוני QA עמוק להתקנה, עדכון וחשבון: מתקין ישן כבר לא מוריד גרסה חדשה יותר לישנה ולא מתקין לתוך תיקיית פרויקט עם main.py של מישהו אחר, הסרה שנכשלה אומרת את זה בכנות במקום לטעון שהצליחה, מסד חשבון מקומי פגום או ישן מאוד כבר לא מונע מהאפליקציה להיפתח (נשמר בצד לשחזור וחשבונות ישנים עוברים מיגרציה), מחיקת חשבון מקומי כבר לא מנתקת את חשבון האתר או חשבון אחר שזכור במחשב, ההתחברות לאתר עמידה ליותר וריאציות של אתגר האחסון, שחזור גיבוי הגדרות עובד עם קובץ הגיבוי עצמו, ועמוד הכלים אומר בכנות מה כן נמחק או נשמר. (522 טסטים)",
+ "changelog": [
+  {
+   "version": "88.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Install/update/account deep-QA fixes: an old setup can no longer downgrade a newer install or install over someone's own main.py project folder, a failed uninstall says so honestly instead of claiming success, a corrupt or ancient local-account database no longer stops the app from opening (it is kept aside for recovery and old accounts are migrated), deleting a local account no longer signs out the website or another remembered account, website sign-in survives more hosting-challenge variants, settings-backup restore works with the exported file itself, and the tools page honestly says what can be deleted or saved. (522 tests)",
+   "notes_he": "תיקוני QA עמוק להתקנה, עדכון וחשבון: מתקין ישן כבר לא מוריד גרסה חדשה יותר לישנה ולא מתקין לתוך תיקיית פרויקט עם main.py של מישהו אחר, הסרה שנכשלה אומרת את זה בכנות במקום לטעון שהצליחה, מסד חשבון מקומי פגום או ישן מאוד כבר לא מונע מהאפליקציה להיפתח (נשמר בצד לשחזור וחשבונות ישנים עוברים מיגרציה), מחיקת חשבון מקומי כבר לא מנתקת את חשבון האתר או חשבון אחר שזכור במחשב, ההתחברות לאתר עמידה ליותר וריאציות של אתגר האחסון, שחזור גיבוי הגדרות עובד עם קובץ הגיבוי עצמו, ועמוד הכלים אומר בכנות מה כן נמחק או נשמר. (522 טסטים)"
+  },
+  {
+   "version": "87.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Deep-QA fixes: the login screen now scrolls instead of pushing its buttons off a small or 150%-scaled screen, the update banner icon is no longer cut or overlapped in Hebrew, tool and button names are never clipped (tools page, settings, sidebar, 130% text size), long confirmation texts open in a scrollable window that fits the screen, and all 17 pages were re-checked at every screen size in Hebrew and English. (510 tests)",
+   "notes_he": "תיקוני QA עמוק: מסך הכניסה מתגלגל במקום לדחוף את הכפתורים מחוץ למסך קטן או מוגדל 150%, סמל באנר העדכון כבר לא חתוך או חופף בעברית, שמות כלים וכפתורים לא נחתכים (עמוד כלים, הגדרות, תפריט צדדי, טקסט מוגדל 130%), אישור עם טקסט ארוך נפתח בחלון מתגלגל שמתאים למסך, וכל 17 העמודים נבדקו שוב בכל גודל מסך בעברית ובאנגלית. (510 טסטים)"
+  },
+  {
+   "version": "86.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Fits every screen now: laptops (1366x768), 125% and 150% Windows scaling, portrait monitors and small windows — nothing squeezed, clipped or overlapping. The sidebar shrinks on narrow screens, scrolls when height is tight, and becomes icons-only in a small window. Cards and gauges wrap into rows by screen width, tables shrink to the visible width, and all 17 pages were checked in Hebrew and English at every size with no horizontal scrolling. (502 tests)",
+   "notes_he": "מתאים עכשיו לכל מסך: מחשב נייד (1366x768), הגדלת תצוגה 125% ו-150%, מסך דיוקן וחלון קטן — שום דבר לא מחובר, נחתך או חופף. התפריט הצדדי מתכווץ במסך צר, מתגלגל כשאין מקום לגובה, ובחלון קטן הופך לאייקונים בלבד. כרטיסים ומדדים נשברים לשורות לפי רוחב המסך, טבלאות מתכווצות לרוחב הנראה, וכל 17 העמודים נבדקו בעברית ובאנגלית בכל הגדלים בלי גלילה אופקית. (502 טסטים)"
+  },
+  {
+   "version": "85.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Sign-in fixed: the site was up, but the free host answered the app with a browser check page instead of the API, so every sign-in method (password, Google and GitHub) said the site was unavailable. The app now passes that check the way a browser does, and sign-in works again. Sign-in is also more patient with the sometimes-slow free host before giving up. (496 tests)",
+   "notes_he": "תוקנה ההתחברות: האתר היה תקין, אבל שרת האחסון החינמי החזיר לאפליקציה דף בדיקה של דפדפן במקום תשובה, ולכן כל דרך התחברות (סיסמה, Google ו-GitHub) אמרה שהאתר לא זמין. עכשיו האפליקציה עוברת את הבדיקה כמו דפדפן וההתחברות עובדת שוב. ההתחברות גם סבלנית יותר מול האתר החינמי שלפעמים איטי. (496 טסטים)"
+  },
+  {
+   "version": "84.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Full QA fixes: the privacy text in Settings now translates fully in English and other languages (it showed Hebrew mixed in), and the Game Booster 'High' recommendation is translated too. Refreshing disks, searching games, smart scan and cleanup no longer leave duplicate old cards on screen. On the dashboard, when another drive appears (for example E: next to C:) all gauges resize together instead of clipping. Game Booster is safer and more accurate: Play + boost is only enabled when the game's file really exists inside the game folder, and the close-background / free-memory choices are saved immediately.",
+   "notes_he": "תיקוני QA מלא: טקסט הפרטיות בהגדרות מתורגם עכשיו במלואו באנגלית ובשפות אחרות (הופיע מעורבב עם עברית), וגם המלצת 'גבוה' ב-Game Booster מתורגמת. רענון דיסקים, חיפוש משחקים, סריקה חכמה וניקוי כבר לא משאירים כרטיסים ישנים כפולים על המסך. בלוח הבקרה, כשדיסק נוסף מופיע (למשל E בנוסף ל-C) כל המדדים מתכווננים יחד ולא נחתכים. Game Booster בטוח ומדויק יותר: 'שחק + שפר' פעיל רק כשקובץ המשחק באמת קיים בתיקיית המשחק, והבחירות 'סגור רקע' ו'פנה זיכרון' נשמרות מיד."
+  },
+  {
+   "version": "83.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Game Booster is much stronger: finds more of your games (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, game folders on every drive and desktop shortcuts), a card for each game with icon, size and last played, search, and a Play + boost button. Per-game profiles — Quiet, Balanced or Ultimate performance — with safe background closing and memory freeing before you play, detailed recommended settings for your hardware, and one-click restore. The app is also cleaner: confusing and duplicate tools were removed and technical names replaced with plain words.",
+   "notes_he": "Game Booster חזק בהרבה: מזהה יותר משחקים (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, תיקיות משחקים בכל דיסק וקיצורי דרך), כרטיס לכל משחק עם סמל, גודל ומתי שוחק לאחרונה, חיפוש וכפתור שחק + שפר. פרופיל לכל משחק — שקט, מאוזן או ביצועים מרביים — עם סגירת רקע בטוחה ופינוי זיכרון לפני המשחק, הגדרות מומלצות מפורטות לחומרה שלך ושחזור בלחיצה. האפליקציה גם נקייה יותר: כלים מבלבלים וכפולים הוסרו ושמות טכניים הוחלפו בשפה פשוטה."
+  },
+  {
+   "version": "82.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Dashboard now adapts to your real PC: every drive gets its own gauge — if you have C: and E:, both show with free space, not just the system disk. Drive detection uses several methods at once, so a second disk still appears even if one Windows method fails.",
+   "notes_he": "לוח הבקרה מתאים את עצמו למחשב האמיתי שלך: לכל כונן מד משלו — אם יש לך C וגם E, שניהם מופיעים עם מקום פנוי, לא רק דיסק המערכת. זיהוי הכוננים בכמה שיטות במקביל, כך שדיסק שני מופיע גם אם שיטה אחת של Windows נכשלת."
+  },
+  {
+   "version": "81.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Game Booster: new page with all your installed games (Steam, Epic and game folders), recommended settings for your hardware and a one-click reversible boost. Fixed a dashboard loop where the area under the health score grew forever on every refresh. All disks are shown now — with two or more disks, every drive appears on the dashboard and Disk page. Your real CPU name shows under the CPU gauge. Plus fixes for dead buttons, shared spinners and deleted-widget crashes.",
+   "notes_he": "Game Booster: עמוד חדש עם כל המשחקים המותקנים (Steam, Epic ותיקיות משחקים), הגדרות מומלצות לחומרה שלך ושיפור בלחיצה אחת שניתן לשחזר. תוקנה לולאה בלוח הבקרה: האזור מתחת לציון הבריאות גדל בלי סוף בכל רענון. כל הדיסקים מוצגים עכשיו — עם שני דיסקים או יותר, כל כונן מופיע בלוח הבקרה ובעמוד הדיסק. שם המעבד האמיתי מוצג מתחת למד ה-CPU. ועוד תיקונים לכפתורים מתים, ספינרים וקריסות."
+  },
+  {
+   "version": "80.0.0",
+   "date": "2026-12-26",
+   "notes_en": "New tool: how long your PC has been on and when it last started, in plain words — with a clear note if a week passed without a restart. Includes the latest QA and security fixes (466 tests). Versions 71-79 added display refresh rate, largest files, microphone/camera access, memory in plain words, icon-cache rebuild, restart-needed reason, adapter link speeds, strong focus outline and HTML report export.",
+   "notes_he": "כלי חדש: כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה — עם הסבר ברור אם עבר שבוע בלי הפעלה מחדש. כולל תיקוני QA ואבטחה אחרונים (466 טסטים). בגרסאות 71–79 נוספו קצב רענון מסך, קבצים גדולים, גישת מיקרופון ומצלמה, זיכרון בשפה פשוטה, בניית מטמון סמלים, סיבת הפעלה מחדש, מהירות מתאמי רשת, מסגרת מיקוד חזקה וייצוא דוח HTML."
+  },
+  {
+   "version": "79.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Tools: export the tools report as an HTML file — opens in a browser, works offline, in Hebrew or English matching the app language, with no passwords or account details.",
+   "notes_he": "כלים: ייצוא דוח כלים כקובץ HTML — נפתח בדפדפן, עובד בלי אינטרנט, בעברית או באנגלית לפי שפת האפליקציה, ובלי סיסמאות או פרטי חשבון."
+  },
+  {
+   "version": "78.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Accessibility: a 'Strong focus outline' setting in Settings — a thick, clear yellow outline around the keyboard selection for high-contrast needs, and your choice is saved.",
+   "notes_he": "נגישות: הגדרת 'מסגרת מיקוד חזקה' בהגדרות — מסגרת צהובה עבה ובולטת סביב מה שנבחר במקלדת, למי שצריך ניגודיות גבוהה, והבחירה נשמרת."
+  },
+  {
+   "version": "77.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Network: link speed of every network adapter in Tools — who is connected, how many Mbps and a plain grade, with why a cable shows 100 instead of 1000. (Wi-Fi signal quality already existed on the Network page, so this replaces that plan item.)",
+   "notes_he": "רשת: מהירות החיבור של כל מתאם רשת בכלים — מי מחובר, כמה Mbps וציון בשפה פשוטה, עם הסבר למה כבל מראה 100 במקום 1000. (איכות אות Wi-Fi כבר הייתה בעמוד הרשת, אז זה במקום.)"
+  },
+  {
+   "version": "76.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Updates: is a restart needed and why — a card on the System updates page and a tool in Tools, with the reason in plain words (pending update, files to replace).",
+   "notes_he": "עדכונים: האם צריך הפעלה מחדש ולמה — כרטיס בעמוד עדכוני מערכת וכלי בכלים, עם הסיבה בשפה פשוטה (עדכון ממתין, קבצים להחלפה)."
+  },
+  {
+   "version": "75.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Cleanup: rebuild the thumbnail and icon cache in Tools — fixes wrong icons and stale thumbnails, Windows regenerates it by itself, with a confirmation first and an honest freed-space report.",
+   "notes_he": "ניקוי: בנייה מחדש של מטמון התמונות והסמלים בכלים — מתקן סמלים שגויים ותמונות קטנות שלא מתעדכנות, Windows מייצר מחדש לבד, עם אישור לפני ודיווח אמיתי כמה שוחרר."
+  },
+  {
+   "version": "74.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Performance: memory compression and pagefile in plain words in Tools — what is on, how big and in use, and whether Windows manages the size itself, check only.",
+   "notes_he": "ביצועים: דחיסת זיכרון וקובץ החלפה בשפה פשוטה בכלים — מה מופעל, כמה תופס ובשימוש, והאם Windows מנהל את הגודל לבד, רק בדיקה."
+  },
+  {
+   "version": "73.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Privacy: who can use the microphone and camera — a per-app list in Tools, who is allowed and who is blocked, check only and nothing is changed.",
+   "notes_he": "פרטיות: מי יכול להשתמש במיקרופון ובמצלמה — רשימה לפי אפליקציה בכלים, מי מורשה ומי חסום, רק בדיקה בלי לשנות כלום."
+  },
+  {
+   "version": "72.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Disk: the largest files in your folders (Downloads, Documents, Desktop, Pictures, Videos, Music) in Tools — with size and folder, check only and nothing is deleted.",
+   "notes_he": "דיסק: הקבצים הגדולים ביותר בתיקיות שלך (הורדות, מסמכים, שולחן עבודה, תמונות, סרטונים, מוזיקה) בכלים — עם גודל ותיקייה, רק בדיקה בלי למחוק כלום."
+  },
+  {
+   "version": "71.0.0",
+   "date": "2026-12-26",
+   "notes_en": "Gaming: display resolution and refresh rate in plain words — on the Performance and gaming page and in Tools, with a button to Windows display settings if your display supports more than 60Hz.",
+   "notes_he": "גיימינג: רזולוציה וקצב רענון של המסך בשפה פשוטה — בעמוד ביצועים וגיימינג ובכלים, עם כפתור להגדרות התצוגה של Windows אם המסך תומך ביותר מ-60Hz."
+  },
+  {
+   "version": "70.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Full quality check: all 16 pages in Hebrew and English, every tool and the whole test suite (424 tests) were checked. Fixed the English changelog showing an old version's notes under the new number. Versions 61-69 added old installers in Downloads, battery health, plain disk health, missing startup files, current DNS with restore, safer end task, Windows Update leftovers, reduce motion and firewall status.",
+   "notes_he": "בדיקת איכות מלאה: כל 16 העמודים בעברית ובאנגלית, כל הכלים וכל הטסטים (424) נבדקו. תוקן יומן השינויים באנגלית שהציג הערות של גרסה ישנה תחת מספר חדש. בגרסאות 61–69 נוספו מתקינים ישנים בהורדות, בריאות סוללה, תקינות דיסק פשוטה, קובץ חסר בהפעלה, DNS נוכחי ושחזור, סגירת תהליך בטוחה, שאריות Windows Update, הפחתת תנועה ומצב חומת האש."
+  },
+  {
+   "version": "69.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Security: firewall status in plain words — on or off for every network type (home, outside, work), on the Security page and in Tools, check only with nothing changed.",
+   "notes_he": "אבטחה: מצב חומת האש בשפה פשוטה — מופעלת או כבויה בכל סוג רשת (בית, בחוץ, ארגונית), בעמוד האבטחה ובכלים, רק בדיקה בלי לשנות כלום."
+  },
+  {
+   "version": "68.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Accessibility: a 'Reduce motion' setting in Settings — loading signs stand still instead of spinning, and your choice is saved for next time.",
+   "notes_he": "נגישות: הגדרת 'הפחת תנועה' בהגדרות — סימני הטעינה עומדים במקום להסתובב, והבחירה נשמרת לפעם הבאה."
+  },
+  {
+   "version": "67.0.0",
+   "date": "2026-12-25",
+   "notes_en": "New in Tools: Windows Update leftovers — how much space each part takes (downloads, sharing cache, Windows.old and more), check only with nothing deleted, and where to clean what.",
+   "notes_he": "חדש בכלים: שאריות Windows Update — פירוט כמה מקום תופס כל חלק (הורדות, מטמון שיתוף, Windows.old ועוד), רק בדיקה בלי למחוק, עם הסבר מה מנקים איפה."
+  },
+  {
+   "version": "66.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Processes: before closing there is a clear warning about unsaved work and Windows system processes, Ezo itself cannot be closed from here, and the success message shows only when it really closed.",
+   "notes_he": "תהליכים: לפני סגירה יש אזהרה ברורה על עבודה שלא נשמרה ועל תהליכי מערכת של Windows, את Ezo עצמה אי אפשר לסגור מכאן, והודעת ההצלחה מוצגת רק כשבאמת נסגר."
+  },
+  {
+   "version": "65.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Network: see the current DNS on every adapter and whose it is (Cloudflare, Google or your provider), with a clear button back to automatic DNS — the restore if something stops working.",
+   "notes_he": "רשת: רואים מה ה-DNS הנוכחי בכל מתאם ובשם מי (Cloudflare, Google או הספק), ויש כפתור ברור לחזרה ל-DNS אוטומטי — השחזור אם משהו לא עובד."
+  },
+  {
+   "version": "64.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Startup programs: a program whose file no longer exists is flagged 'file missing' in the table, and a tool lists them all — leftovers from deleted programs are easy to find and disable.",
+   "notes_he": "תוכניות בהפעלה: תוכנית שהקובץ שלה כבר לא קיים מסומנת 'הקובץ חסר' בטבלה, ויש כלי שמרכז את כולן — שאריות של תוכנות שנמחקו קל למצוא ולבטל."
+  },
+  {
+   "version": "63.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Disk health in plain words: healthy, warning or problem, with temperature, power-on hours and errors when Windows exposes them — on the Disk page and in Tools, no raw English output.",
+   "notes_he": "תקינות הדיסק בשפה פשוטה: תקין, אזהרה או בעיה, עם טמפרטורה, שעות עבודה ושגיאות כש-Windows חושף אותם — גם בעמוד הדיסק וגם בכלים, בלי פלט גולמי באנגלית."
+  },
+  {
+   "version": "62.0.0",
+   "date": "2026-12-25",
+   "notes_en": "New in Tools: battery health — how much of the original capacity a full charge still holds, in plain words. If Windows does not expose the numbers, it honestly says unavailable.",
+   "notes_he": "חדש בכלים: בריאות סוללה — כמה מהקיבולת המקורית נשאר בטעינה מלאה, בשפה פשוטה. אם Windows לא חושף את המספרים, כתוב בכנות שלא זמין."
+  },
+  {
+   "version": "61.0.0",
+   "date": "2026-12-25",
+   "notes_en": "New in Tools: old installers in Downloads — the biggest installer files over 30 days old, with size and age. Check only, nothing is deleted, and a button opens the Downloads folder.",
+   "notes_he": "חדש בכלים: מתקינים ישנים בהורדות — המתקינים הגדולים ביותר בני מעל 30 יום, עם גודל וגיל. רק בדיקה, כלום לא נמחק, ויש כפתור לפתיחת תיקיית ההורדות."
+  },
+  {
+   "version": "60.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Honest results everywhere: power plan, DNS, gaming mode, FPS tweaks and security updates report success only when they really ran. Fix-selected counts only real fixes, benchmark recalibrated so not everyone scores 1000, Hebrew numbers and English UI fixed. On the site: Google/GitHub sign-in from the app fixed, reviews hide usernames, password reset and automatic language.",
+   "notes_he": "תוצאות כנות בכל מקום: תוכנית חשמל, DNS, מצב גיימינג, טוויקי FPS ועדכוני אבטחה מדווחים הצלחה רק כשבאמת בוצעו. תקן את הנבחרים סופר רק תיקונים אמיתיים, מבחן המהירות כויל מחדש, מספרים בעברית וממשק אנגלי תוקנו. באתר: כניסת Google/GitHub מהאפליקציה תוקנה, ביקורות בלי שם משתמש, שחזור סיסמה ושפה אוטומטית."
+  },
+  {
+   "version": "59.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Every tool really works now: findings, savings, duplicates and ping (also on Hebrew Windows) compute real results. New one-click profiles (Gaming / Work / Saving) with restore, startup delay, network repair and full reset, RAM free-up with before/after, safe service switch-off with restore, and read-only disk scan.",
+   "notes_he": "כל הכלים עובדים באמת: ממצאים, חיסכון, כפולים ופינג (גם ב-Windows בעברית) מחשבים תוצאות אמיתיות. חדש: פרופילים בלחיצה (גיימינג/עבודה/חיסכון) עם שחזור, השהיית תוכניות הפעלה, תיקון ואיפוס רשת, פינוי RAM עם מדידה לפני ואחרי, כיבוי שירותים מיותרים בבטחה עם שחזור וסריקת דיסק."
+  },
+  {
+   "version": "58.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Professional native look: category and menu signs no longer hide the text, the refresh choice in Settings is a clean dark control with no white web background, and every screen was polished — dark dropdowns, clear selection, clickable category cards.",
+   "notes_he": "מראה תוכנה מקצועי: הסימנים בתפריט ובקטגוריות לא מסתירים יותר את הטקסט, בחירת קצב הרענון בהגדרות נקייה וכהה בלי רקע לבן של אתר, וכל המסכים שופרו — רשימות כהות, בחירה ברורה וכרטיסי קטגוריה לחיצים."
+  },
+  {
+   "version": "57.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Clean native app look, GitHub and Google marks on the sign-in buttons, a login-screen crash fixed, steadier Google/GitHub sign-in, and exact wording about what leaves your PC.",
+   "notes_he": "מראה אפליקציה נקי, סמלי GitHub ו-Google על כפתורי ההתחברות, תיקון קריסה במסך הכניסה, התחברות Google/GitHub יציבה יותר, וניסוח מדויק של מה יוצא מהמחשב."
+  },
+  {
+   "version": "56.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Your account, tidied up on the site and in the app: profile, download, security, two-factor authentication, signed-in devices, update emails and your review — each in its own place, in plain words.",
+   "notes_he": "עמוד החשבון מסודר מחדש באתר ובאפליקציה: פרופיל, הורדה, אבטחה, אימות דו-שלבי, מכשירים מחוברים, מיילי עדכונים וביקורת — כל אחד במקום שלו, בשפה פשוטה."
+  },
+  {
+   "version": "55.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Sign in with GitHub on the website and in the app: one click, no new password. An existing account with the same verified email is linked, and your old password keeps working.",
+   "notes_he": "התחברות עם GitHub באתר ובאפליקציה: לחיצה אחת, בלי סיסמה חדשה. חשבון קיים עם אותו מייל מאומת מתחבר לאותו חשבון, והסיסמה הישנה ממשיכה לעבוד."
+  },
+  {
+   "version": "54.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Honest numbers: after cleanup you see free space before and after and how much really freed, measured on the disk. One-click safe cleanup selection, and plain startup impact next to every program.",
+   "notes_he": "מספרים אמיתיים: אחרי ניקוי רואים מקום פנוי לפני ואחרי וכמה באמת התפנה במדידת הדיסק. בחירת ניקוי בטוח בלחיצה אחת, והשפעת הפעלה בשפה פשוטה ליד כל תוכנית."
+  },
+  {
+   "version": "53.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Automatic updates fixed: the app checks on startup and every 6 hours and clearly shows when a new version is available.",
+   "notes_he": "עדכונים אוטומטיים תוקנו: האפליקציה בודקת בהפעלה וכל 6 שעות, ומציגה הודעה ברורה כשיש גרסה חדשה."
+  },
+  {
+   "version": "52.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Email verification for new accounts: a code and link confirm your address before downloading or reviewing — existing and Google accounts are already verified. Optional two-step verification (2FA) in the app and on the site: a code from an authenticator app or by email, only if you turn it on. Update emails only if you asked for them and verified your email, with an unsubscribe link in every email.",
+   "notes_he": "אימות מייל לחשבון חדש: קוד וקישור למייל מאשרים שהכתובת שלך, לפני הורדה וכתיבת ביקורת — חשבונות קיימים ו-Google כבר מאומתים. אימות דו-שלבי (2FA) אופציונלי באפליקציה ובאתר: קוד מאפליקציית אימות או קוד שנשלח למייל, רק אם הפעלת אותו. מיילי עדכונים רק למי שביקש אותם במפורש ואימת מייל, עם קישור ביטול הרשמה בכל מייל."
+  },
+  {
+   "version": "51.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Sign in with Google on the website and in the app: one click, no new password. An existing account with the same verified email is linked, and your old password keeps working.",
+   "notes_he": "התחברות עם Google באתר ובאפליקציה: לחיצה אחת, בלי סיסמה חדשה. חשבון קיים עם אותו מייל מאומת מתחבר לאותו חשבון, והסיסמה הישנה ממשיכה לעבוד."
+  },
+  {
+   "version": "50.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Deeper security: passwords, keys and reset links do not leak into logs or reports, even when disguised; disguised file names, broken links and a swapped backup cannot redirect cleanup or an update; site and app sign-in tokens are no longer interchangeable, and your account stays signed in.",
+   "notes_he": "אבטחה עמוקה יותר: סיסמאות, מפתחות וקישורי איפוס לא דולפים ללוגים ולדוחות, גם כשהם מוסווים; שמות קבצים מוסווים, קישורים שבורים וגיבוי שהוחלף לא יכולים להפנות ניקוי או עדכון למקום אחר; טוקן של האתר לא עובד באפליקציה ולהפך, והחשבון נשאר מחובר."
+  },
+  {
+   "version": "49.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Much stronger security: updates are fully verified before running, no downgrade to an old version and no file swapped mid-download; cleanup cannot be redirected by hidden links; passwords and tokens do not leak into logs or reports.",
+   "notes_he": "אבטחה חזקה יותר: עדכון נבדק עד הסוף לפני הרצה, בלי הורדת גרסה ישנה ובלי קובץ שהוחלף באמצע; ניקוי בטוח יותר מקישורים מוסוות; סיסמאות וטוקנים לא דולפים ללוגים ולדוחות, והחשבון נשאר מחובר."
+  },
+  {
+   "version": "48.0.0",
+   "date": "2026-12-25",
+   "notes_en": "What takes the most space, in Tools: the five biggest cleanup categories with size and share, plus buttons to the Cleanup and Disk pages.",
+   "notes_he": "מה תופס הכי הרבה מקום בכלים: חמש קטגוריות הניקוי הגדולות ביותר עם גודל ואחוז, וכפתורים לעמודי הניקוי והדיסק."
+  },
+  {
+   "version": "47.0.0",
+   "date": "2026-12-25",
+   "notes_en": "Change journal in Tools: the latest actions that were done and what can be undone from each, in plain words, from your real history.",
+   "notes_he": "יומן שינויים בכלים: הפעולות האחרונות שבוצעו ומה אפשר לבטל מכל אחת, בשפה פשוטה ומההיסטוריה האמיתית."
+  }
+ ],
+ "features": [
+  {
+   "icon": "gauge",
+   "title_en": "Dashboard",
+   "desc_en": "CPU, RAM and disk in real time, a health score out of 100, live charts and your hardware at a glance. Start here to see what is actually slow.",
+   "title_he": "דשבורד",
+   "desc_he": "מעבד, זיכרון ודיסק בזמן אמת, ציון בריאות מתוך 100, גרפים חיים והחומרה שלך במבט אחד. מתחילים כאן כדי לראות מה באמת איטי."
+  },
+  {
+   "icon": "scan",
+   "title_en": "Smart scan",
+   "desc_en": "One scan checks the usual causes of a slow PC — a full disk, heavy startup, old drivers, pending updates — and puts a fix button next to each finding.",
+   "title_he": "סריקה חכמה",
+   "desc_he": "סריקה אחת בודקת את הסיבות הרגילות למחשב איטי — דיסק מלא, הפעלה כבדה, דרייברים ישנים, עדכונים ממתינים — ושמה כפתור תיקון ליד כל ממצא."
+  },
+  {
+   "icon": "trash",
+   "title_en": "Deep clean",
+   "desc_en": "Temp files, old downloads, recycle bin and big folders, with sizes shown first. Clear checkboxes, a live size counter, and nothing deletes until you confirm.",
+   "title_he": "ניקוי עמוק",
+   "desc_he": "קבצים זמניים, הורדות ישנות, סל מחזור ותיקיות גדולות, עם גדלים שמוצגים קודם. תיבות סימון ברורות, מונה גודל חי, וכלום לא נמחק לפני אישור."
+  },
+  {
+   "icon": "trash",
+   "title_en": "Caches",
+   "desc_en": "Browser, app and Windows caches listed with their sizes, so you can clear the big ones and keep the rest. Apps may rebuild their cache afterwards — that is normal.",
+   "title_he": "מטמונים",
+   "desc_he": "מטמוני דפדפן, אפליקציות ו-Windows עם הגדלים שלהם, כדי לנקות את הגדולים ולהשאיר את השאר. אפליקציות עלולות לבנות את המטמון מחדש אחר כך — זה תקין."
+  },
+  {
+   "icon": "gamepad",
+   "title_en": "Gaming mode",
+   "desc_en": "Pick the background apps to close before you play, then bring everything back when you finish. Your picks are remembered. No FPS promises — just fewer things competing with your game.",
+   "title_he": "מצב גיימינג",
+   "desc_he": "בחר אילו אפליקציות רקע לסגור לפני משחק, והחזר הכול כשתסיים. הבחירות שלך נשמרות. בלי הבטחות FPS — פשוט פחות דברים שמתחרים עם המשחק."
+  },
+  {
+   "icon": "rocket",
+   "title_en": "Startup and processes",
+   "desc_en": "Everything that starts with Windows, with on/off switches and its impact shown. Plus who uses the most memory right now — mark several, see the total, close with one confirmation.",
+   "title_he": "הפעלה ותהליכים",
+   "desc_he": "כל מה שעולה עם Windows, עם מתגי הפעלה וכיבוי וההשפעה שלו. וגם מי משתמש בהכי הרבה זיכרון כרגע — סמן כמה, ראה את הסך, סגור באישור אחד."
+  },
+  {
+   "icon": "chart",
+   "title_en": "RAM",
+   "desc_en": "See how much memory is used, by what, and what is filling it up over time. Close the apps you choose — Ezo does not pretend a button can create more RAM.",
+   "title_he": "זיכרון RAM",
+   "desc_he": "ראה כמה זיכרון בשימוש, על ידי מה, ומה ממלא אותו עם הזמן. סגור את האפליקציות שאתה בוחר — Ezo לא מעמידה פנים שכפתור יכול ליצור עוד RAM."
+  },
+  {
+   "icon": "disk",
+   "title_en": "Disk and SSD",
+   "desc_en": "Free space, SMART health where the drive reports it, and a visual map of what takes room, so the 40 GB folder stops hiding. Works for SSD and hard drives.",
+   "title_he": "דיסק ו-SSD",
+   "desc_he": "מקום פנוי, בריאות SMART כשהכונן מדווח עליה, ומפה ויזואלית של מה תופס מקום, כדי שהתיקייה של 40 GB תפסיק להתחבא. עובד ל-SSD ולדיסקים רגילים."
+  },
+  {
+   "icon": "wrench",
+   "title_en": "Drivers",
+   "desc_en": "Every driver on the PC, searchable, with its age shown. Ezo checks Windows Update for newer drivers and never installs one behind your back.",
+   "title_he": "דרייברים",
+   "desc_he": "כל דרייבר במחשב, עם חיפוש וגיל מוצג. Ezo בודקת ב-Windows Update אם יש חדשים יותר ולעולם לא מתקינה מאחורי הגב שלך."
+  },
+  {
+   "icon": "refresh",
+   "title_en": "Updates",
+   "desc_en": "Windows and security updates through Windows Update itself, with history. Ezo shows what is waiting and installs only when you say so.",
+   "title_he": "עדכונים",
+   "desc_he": "עדכוני Windows ואבטחה דרך Windows Update עצמו, עם היסטוריה. Ezo מראה מה ממתין ומתקינה רק כשתגיד."
+  },
+  {
+   "icon": "wifi",
+   "title_en": "Network and DNS",
+   "desc_en": "Ping and connection details, DNS switching to public resolvers with your previous setting saved, and a DNS cache flush. Faster DNS can help pages start loading; it does not change your internet speed.",
+   "title_he": "רשת ו-DNS",
+   "desc_he": "פינג ופרטי חיבור, החלפת DNS לשרתים ציבוריים עם שמירת ההגדרה הקודמת, וניקוי מטמון DNS. DNS מהיר יכול לעזור לדפים להתחיל להיטען; הוא לא משנה את מהירות האינטרנט."
+  },
+  {
+   "icon": "sliders",
+   "title_en": "Services and tasks",
+   "desc_en": "Windows services and scheduled tasks in plain words, with safe on/off switches. Critical ones are protected: Ezo refuses to stop what Windows needs.",
+   "title_he": "שירותים ומשימות",
+   "desc_he": "שירותי Windows ומשימות מתוזמנות במילים פשוטות, עם מתגים בטוחים. הקריטיים מוגנים: Ezo מסרבת לעצור מה ש-Windows צריכה."
+  },
+  {
+   "icon": "sliders",
+   "title_en": "Power and battery",
+   "desc_en": "Power plan, sleep and screen settings in one place, with your previous settings saved so you can switch back. On laptops, battery information is shown where Windows reports it.",
+   "title_he": "חשמל וסוללה",
+   "desc_he": "תוכנית חשמל, שינה ומסך במקום אחד, עם שמירת ההגדרות הקודמות כדי שאפשר לחזור. במחשבים ניידים מוצג מידע סוללה כש-Windows מדווח עליו."
+  },
+  {
+   "icon": "disk",
+   "title_en": "Duplicate files",
+   "desc_en": "Finds groups of duplicate files and shows how much space the extra copies take. You choose which copy stays — nothing is deleted on its own.",
+   "title_he": "קבצים כפולים",
+   "desc_he": "מוצאת קבוצות של קבצים כפולים ומראה כמה מקום העותקים המיותרים תופסים. אתה בוחר איזה עותק נשאר — כלום לא נמחק לבד."
+  },
+  {
+   "icon": "gauge",
+   "title_en": "Temperatures",
+   "desc_en": "CPU and GPU temperatures where your hardware exposes sensors, shown plainly next to the load. If a sensor is not available, Ezo says so instead of guessing.",
+   "title_he": "טמפרטורות",
+   "desc_he": "טמפרטורות מעבד וכרטיס מסך כשהחומרה חושפת חיישנים, מוצגות בפשטות ליד העומס. אם חיישן לא זמין, Ezo אומרת את זה במקום לנחש."
+  },
+  {
+   "icon": "sliders",
+   "title_en": "Profiles",
+   "desc_en": "Save your choices — gaming, work, quiet, or your own mix — as a profile and apply it in one click. Switching back restores the previous settings.",
+   "title_he": "פרופילים",
+   "desc_he": "שמור את הבחירות שלך — גיימינג, עבודה, שקט, או שילוב משלך — כפרופיל והחל בלחיצה אחת. חזרה לפרופיל קודם משחזרת את ההגדרות הקודמות."
+  },
+  {
+   "icon": "chart",
+   "title_en": "Benchmark",
+   "desc_en": "CPU, RAM and disk measured on your PC, scored 0 to 1000. Run it before and after a change and see the real difference, not a promise.",
+   "title_he": "Benchmark",
+   "desc_he": "מעבד, זיכרון ודיסק נמדדים על המחשב שלך, ציון 0 עד 1000. הרץ לפני ואחרי שינוי וראה את ההפרש האמיתי, לא הבטחה."
+  },
+  {
+   "icon": "shield",
+   "title_en": "Your account in the app",
+   "desc_en": "Log in with your ezo.42web.io website account, or a local account offline. Your account survives updates and reinstalls.",
+   "title_he": "החשבון שלך באפליקציה",
+   "desc_he": "היכנס עם חשבון האתר ezo.42web.io, או עם חשבון מקומי בלי אינטרנט. החשבון שורד עדכונים והתקנות מחדש."
+  },
+  {
+   "icon": "trash",
+   "title_en": "Old installers in Downloads",
+   "desc_en": "See the biggest old installer files sitting in Downloads, with size and age. Nothing is deleted for you.",
+   "title_he": "מתקינים ישנים בהורדות",
+   "desc_he": "רואים את קבצי ההתקנה הישנים והגדולים שיושבים בהורדות, עם גודל וגיל. כלום לא נמחק בשבילך."
+  },
+  {
+   "icon": "chart",
+   "title_en": "Display refresh rate",
+   "desc_en": "See your display resolution and refresh rate in plain words, and open Windows display settings in one click if it can go above 60Hz.",
+   "title_he": "קצב רענון מסך",
+   "desc_he": "רואים רזולוציה וקצב רענון של המסך בשפה פשוטה, ופותחים את הגדרות התצוגה של Windows בלחיצה אחת אם אפשר מעל 60Hz."
+  },
+  {
+   "icon": "disk",
+   "title_en": "Your largest files",
+   "desc_en": "The biggest files in Downloads, Documents, Desktop, Pictures, Videos and Music, with size and folder. Check only — nothing is deleted.",
+   "title_he": "הקבצים הגדולים שלך",
+   "desc_he": "הקבצים הגדולים ביותר בהורדות, מסמכים, שולחן עבודה, תמונות, סרטונים ומוזיקה, עם גודל ותיקייה. רק בדיקה — כלום לא נמחק."
+  },
+  {
+   "icon": "shield",
+   "title_en": "Microphone and camera access",
+   "desc_en": "See exactly which apps may use your microphone and camera, and which are blocked. Check only — nothing is changed.",
+   "title_he": "גישה למיקרופון ולמצלמה",
+   "desc_he": "רואים בדיוק אילו אפליקציות יכולות להשתמש במיקרופון ובמצלמה, ואילו חסומות. רק בדיקה — כלום לא משתנה."
+  },
+  {
+   "icon": "chart",
+   "title_en": "Memory, in plain words",
+   "desc_en": "Memory compression and pagefile explained simply: what is on, how big, in use now, and whether Windows manages it. Check only.",
+   "title_he": "זיכרון, בשפה פשוטה",
+   "desc_he": "דחיסת זיכרון וקובץ החלפה מוסברים בפשטות: מה מופעל, כמה תופס, בשימוש עכשיו, והאם Windows מנהל. רק בדיקה."
+  },
+  {
+   "icon": "trash",
+   "title_en": "Rebuild icon cache",
+   "desc_en": "Wrong icons or stale thumbnails? Rebuild the cache in one click — Windows regenerates it by itself and nothing else is deleted.",
+   "title_he": "בניית מטמון סמלים מחדש",
+   "desc_he": "סמלים שגויים או תמונות קטנות ישנות? בונים את המטמון מחדש בלחיצה אחת — Windows מייצר אותו לבד ושום דבר אחר לא נמחק."
+  },
+  {
+   "icon": "refresh",
+   "title_en": "Restart needed?",
+   "desc_en": "See if Windows is waiting for a restart and exactly why, in plain words — so updates stop failing for a hidden reason.",
+   "title_he": "צריך הפעלה מחדש?",
+   "desc_he": "רואים אם Windows ממתין להפעלה מחדש ובדיוק למה, בשפה פשוטה — כדי שעדכונים לא ייכשלו מסיבה מוסתרת."
+  },
+  {
+   "icon": "wifi",
+   "title_en": "Adapter link speeds",
+   "desc_en": "Every network adapter's link speed in Mbps with a plain grade — and why a cable sometimes shows 100 instead of 1000.",
+   "title_he": "מהירות חיבור מתאמים",
+   "desc_he": "מהירות החיבור של כל מתאם רשת ב-Mbps עם ציון בשפה פשוטה — ולמה כבל לפעמים מראה 100 במקום 1000."
+  },
+  {
+   "icon": "eye",
+   "title_en": "Strong focus outline",
+   "desc_en": "Accessibility: a thick yellow outline around the keyboard selection, for high-contrast needs. Your choice is saved.",
+   "title_he": "מסגרת מיקוד חזקה",
+   "desc_he": "נגישות: מסגרת צהובה עבה סביב מה שנבחר במקלדת, למי שצריך ניגודיות גבוהה. הבחירה נשמרת."
+  },
+  {
+   "icon": "file",
+   "title_en": "HTML report export",
+   "desc_en": "Export the tools report as a clean HTML file that opens in any browser, offline, with no passwords or account details inside.",
+   "title_he": "ייצוא דוח HTML",
+   "desc_he": "מייצאים את דוח הכלים כקובץ HTML נקי שנפתח בכל דפדפן, בלי אינטרנט, ובלי סיסמאות או פרטי חשבון בפנים."
+  },
+  {
+   "icon": "gauge",
+   "title_en": "How long the PC has been on",
+   "desc_en": "See how long your PC has been on and when it last started, in plain words. If a week passed without a restart, Ezo explains why restarting helps.",
+   "title_he": "כמה זמן המחשב דולק",
+   "desc_he": "ראה כמה זמן המחשב דולק ומתי הופעל לאחרונה, בשפה פשוטה. אם עבר שבוע בלי הפעלה מחדש, Ezo מסבירה למה הפעלה מחדש עוזרת."
+  },
+  {
+   "icon": "gamepad",
+   "title_en": "Game Booster",
+   "desc_en": "All your installed games from Steam, Epic and game folders in one page, recommended settings for your real hardware (resolution, quality, DLSS/FSR, refresh rate), and a one-click reversible boost. No FPS promises.",
+   "title_he": "Game Booster",
+   "desc_he": "כל המשחקים המותקנים מ-Steam, Epic ותיקיות משחקים בעמוד אחד, הגדרות מומלצות לחומרה האמיתית שלך (רזולוציה, איכות, DLSS/FSR, קצב רענון), ושיפור בלחיצה אחת שניתן לשחזר. בלי הבטחות FPS."
+  }
+ ],
+ "tools": [
+  {
+   "en": "Dashboard",
+   "he": "לוח בקרה"
+  },
+  {
+   "en": "Smart scan",
+   "he": "סריקה חכמה"
+  },
+  {
+   "en": "Deep cleanup",
+   "he": "ניקוי עמוק"
+  },
+  {
+   "en": "Performance",
+   "he": "ביצועים"
+  },
+  {
+   "en": "Startup programs",
+   "he": "תוכניות בהפעלה"
+  },
+  {
+   "en": "Apps running now",
+   "he": "אפליקציות שרצות עכשיו"
+  },
+  {
+   "en": "Drivers",
+   "he": "דרייברים"
+  },
+  {
+   "en": "System updates",
+   "he": "עדכוני מערכת"
+  },
+  {
+   "en": "Disk",
+   "he": "דיסק"
+  },
+  {
+   "en": "Network",
+   "he": "רשת"
+  },
+  {
+   "en": "Things that run by themselves",
+   "he": "דברים שרצים לבד"
+  },
+  {
+   "en": "Benchmark",
+   "he": "מבחן מהירות"
+  },
+  {
+   "en": "Tools",
+   "he": "כלים"
+  },
+  {
+   "en": "Security and account",
+   "he": "אבטחה וחשבון"
+  },
+  {
+   "en": "History",
+   "he": "היסטוריית פעולות"
+  },
+  {
+   "en": "Settings",
+   "he": "הגדרות"
+  },
+  {
+   "en": "Display: resolution and refresh rate",
+   "he": "מסך: רזולוציה וקצב רענון"
+  },
+  {
+   "en": "My largest files",
+   "he": "הקבצים הגדולים ביותר שלי"
+  },
+  {
+   "en": "Who can use the microphone and camera",
+   "he": "מי יכול להשתמש במיקרופון ובמצלמה"
+  },
+  {
+   "en": "Memory: compression and pagefile",
+   "he": "זיכרון: דחיסה וקובץ החלפה"
+  },
+  {
+   "en": "Rebuild icon and thumbnail cache",
+   "he": "בנייה מחדש של מטמון סמלים"
+  },
+  {
+   "en": "Is a restart needed",
+   "he": "האם צריך הפעלה מחדש"
+  },
+  {
+   "en": "Network adapter link speeds",
+   "he": "מהירות חיבור של מתאמי רשת"
+  },
+  {
+   "en": "Export HTML report",
+   "he": "ייצוא דוח HTML"
+  },
+  {
+   "en": "How long the PC has been on",
+   "he": "כמה זמן המחשב דולק"
+  },
+  {
+   "en": "Game Booster",
+   "he": "Game Booster"
+  }
+ ]
 }
