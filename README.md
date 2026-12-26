@@ -2,7 +2,9 @@
 
 Official releases, downloads and update notes for **Ezo**, a free Windows PC optimization app — **no ads, no upsells, no tracking**.
 
-**Website & download: https://ezo.42web.io**
+**Website: [https://ezo.42web.io](https://ezo.42web.io)**
+
+**[Download the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest)**
 
 ## What is Ezo?
 Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands:
@@ -22,7 +24,7 @@ Ezo helps you keep your Windows PC fast and clean, in plain words anyone underst
 - **Automatic update check** — Ezo checks this repository and offers new versions in the app
 
 ## Download
-Download `Ezo-Setup.exe` from the latest release on this page, or from https://ezo.42web.io (free account). It installs per-user (no admin required) with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install.
+Download `Ezo-Setup.exe` from [the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest) on this page, or from https://ezo.42web.io (free account). It installs per-user (no admin required) with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install.
 
 > Ezo is free. It is not antivirus software, and results vary by PC. Back up important files before cleanup.
 
