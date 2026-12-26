@@ -1,12 +1,18 @@
 {
-  "version": "83.0.0",
+  "version": "84.0.0",
   "released_at": "2026-12-26",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v83.0.0/Ezo-Setup.exe",
-  "size_bytes": 29838556,
-  "sha256": "f1b353e41979e0f9e114506959ed6e5e2d115eba2d64f20edd50021dfb5d7618",
-  "notes_en": "Game Booster is much stronger: finds more of your games (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, game folders on every drive and desktop shortcuts), a card for each game with icon, size and last played, search, and a Play + boost button. Per-game profiles — Quiet, Balanced or Ultimate performance — with safe background closing and memory freeing before you play, detailed recommended settings for your hardware, and one-click restore. The app is also cleaner: confusing and duplicate tools were removed and technical names replaced with plain words.",
-  "notes_he": "Game Booster חזק בהרבה: מזהה יותר משחקים (Steam, Epic, Xbox, EA, Ubisoft, Riot, GOG, Battle.net, Roblox, תיקיות משחקים בכל דיסק וקיצורי דרך), כרטיס לכל משחק עם סמל, גודל ומתי שוחק לאחרונה, חיפוש וכפתור שחק + שפר. פרופיל לכל משחק — שקט, מאוזן או ביצועים מרביים — עם סגירת רקע בטוחה ופינוי זיכרון לפני המשחק, הגדרות מומלצות מפורטות לחומרה שלך ושחזור בלחיצה. האפליקציה גם נקייה יותר: כלים מבלבלים וכפולים הוסרו ושמות טכניים הוחלפו בשפה פשוטה.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v84.0.0/Ezo-Setup.exe",
+  "size_bytes": 29840143,
+  "sha256": "55cbfbf1e046898237a7c5fbf06a9f821320014d3fcad72adf129f9ddefb5c2c",
+  "notes_en": "Full QA fixes: the privacy text in Settings now translates fully in English and other languages (it showed Hebrew mixed in), and the Game Booster 'High' recommendation is translated too. Refreshing disks, searching games, smart scan and cleanup no longer leave duplicate old cards on screen. On the dashboard, when another drive appears (for example E: next to C:) all gauges resize together instead of clipping. Game Booster is safer and more accurate: Play + boost is only enabled when the game's file really exists inside the game folder, and the close-background / free-memory choices are saved immediately.",
+  "notes_he": "תיקוני QA מלא: טקסט הפרטיות בהגדרות מתורגם עכשיו במלואו באנגלית ובשפות אחרות (הופיע מעורבב עם עברית), וגם המלצת 'גבוה' ב-Game Booster מתורגמת. רענון דיסקים, חיפוש משחקים, סריקה חכמה וניקוי כבר לא משאירים כרטיסים ישנים כפולים על המסך. בלוח הבקרה, כשדיסק נוסף מופיע (למשל E בנוסף ל-C) כל המדדים מתכווננים יחד ולא נחתכים. Game Booster בטוח ומדויק יותר: 'שחק + שפר' פעיל רק כשקובץ המשחק באמת קיים בתיקיית המשחק, והבחירות 'סגור רקע' ו'פנה זיכרון' נשמרות מיד.",
   "changelog": [
+    {
+      "version": "84.0.0",
+      "date": "2026-12-26",
+      "notes_en": "Full QA fixes: the privacy text in Settings now translates fully in English and other languages (it showed Hebrew mixed in), and the Game Booster 'High' recommendation is translated too. Refreshing disks, searching games, smart scan and cleanup no longer leave duplicate old cards on screen. On the dashboard, when another drive appears (for example E: next to C:) all gauges resize together instead of clipping. Game Booster is safer and more accurate: Play + boost is only enabled when the game's file really exists inside the game folder, and the close-background / free-memory choices are saved immediately.",
+      "notes_he": "תיקוני QA מלא: טקסט הפרטיות בהגדרות מתורגם עכשיו במלואו באנגלית ובשפות אחרות (הופיע מעורבב עם עברית), וגם המלצת 'גבוה' ב-Game Booster מתורגמת. רענון דיסקים, חיפוש משחקים, סריקה חכמה וניקוי כבר לא משאירים כרטיסים ישנים כפולים על המסך. בלוח הבקרה, כשדיסק נוסף מופיע (למשל E בנוסף ל-C) כל המדדים מתכווננים יחד ולא נחתכים. Game Booster בטוח ומדויק יותר: 'שחק + שפר' פעיל רק כשקובץ המשחק באמת קיים בתיקיית המשחק, והבחירות 'סגור רקע' ו'פנה זיכרון' נשמרות מיד."
+    },
     {
       "version": "83.0.0",
       "date": "2026-12-26",
