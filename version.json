@@ -1,12 +1,18 @@
 {
- "version": "88.0.0",
- "released_at": "2026-12-26",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v88.0.0/Ezo-Setup.exe",
- "size_bytes": 29849964,
- "sha256": "692752c6efbe2170d65d11b196320e3ab8956fbb11b1aaa9975399ce9f0165f7",
- "notes_en": "Install/update/account deep-QA fixes: an old setup can no longer downgrade a newer install or install over someone's own main.py project folder, a failed uninstall says so honestly instead of claiming success, a corrupt or ancient local-account database no longer stops the app from opening (it is kept aside for recovery and old accounts are migrated), deleting a local account no longer signs out the website or another remembered account, website sign-in survives more hosting-challenge variants, settings-backup restore works with the exported file itself, and the tools page honestly says what can be deleted or saved. (522 tests)",
- "notes_he": "תיקוני QA עמוק להתקנה, עדכון וחשבון: מתקין ישן כבר לא מוריד גרסה חדשה יותר לישנה ולא מתקין לתוך תיקיית פרויקט עם main.py של מישהו אחר, הסרה שנכשלה אומרת את זה בכנות במקום לטעון שהצליחה, מסד חשבון מקומי פגום או ישן מאוד כבר לא מונע מהאפליקציה להיפתח (נשמר בצד לשחזור וחשבונות ישנים עוברים מיגרציה), מחיקת חשבון מקומי כבר לא מנתקת את חשבון האתר או חשבון אחר שזכור במחשב, ההתחברות לאתר עמידה ליותר וריאציות של אתגר האחסון, שחזור גיבוי הגדרות עובד עם קובץ הגיבוי עצמו, ועמוד הכלים אומר בכנות מה כן נמחק או נשמר. (522 טסטים)",
+ "version": "89.0.0",
+ "released_at": "2026-12-27",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v89.0.0/Ezo-Setup.exe",
+ "size_bytes": 29856846,
+ "sha256": "f2f5bb110e4e6a7551ce240383cfa6d197f8aaa85b36f624f12efed6501db3d7",
+ "notes_en": "New tool: My RAM sticks — how many RAM sticks are in your PC, the size and speed of each one, and how many slots are free to add more memory, in plain words. Check only, nothing is changed. Also fixed a wrong number on the website: it claimed 26 pages in the app (that was the tool count) — the app really has 17 pages, and the site now says so. (526 tests)",
+ "notes_he": "כלי חדש: כרטיסי הזיכרון שלי — כמה כרטיסי RAM יש במחשב, הגודל והמהירות של כל אחד, וכמה חריצים פנויים להוספת זיכרון, בשפה פשוטה. רק בדיקה, כלום לא משתנה. וגם תוקן מספר לא נכון באתר: האתר אמר שיש 26 עמודים באפליקציה (זה היה מספר הכלים) — באפליקציה באמת יש 17 עמודים, ועכשיו האתר אומר את זה. (526 טסטים)",
  "changelog": [
+  {
+   "version": "89.0.0",
+   "date": "2026-12-27",
+   "notes_en": "New tool: My RAM sticks — how many RAM sticks are in your PC, the size and speed of each one, and how many slots are free to add more memory, in plain words. Check only, nothing is changed. Also fixed a wrong number on the website: it claimed 26 pages in the app (that was the tool count) — the app really has 17 pages, and the site now says so. (526 tests)",
+   "notes_he": "כלי חדש: כרטיסי הזיכרון שלי — כמה כרטיסי RAM יש במחשב, הגודל והמהירות של כל אחד, וכמה חריצים פנויים להוספת זיכרון, בשפה פשוטה. רק בדיקה, כלום לא משתנה. וגם תוקן מספר לא נכון באתר: האתר אמר שיש 26 עמודים באפליקציה (זה היה מספר הכלים) — באפליקציה באמת יש 17 עמודים, ועכשיו האתר אומר את זה. (526 טסטים)"
+  },
   {
    "version": "88.0.0",
    "date": "2026-12-26",
@@ -470,6 +476,13 @@
    "desc_en": "All your installed games from Steam, Epic and game folders in one page, recommended settings for your real hardware (resolution, quality, DLSS/FSR, refresh rate), and a one-click reversible boost. No FPS promises.",
    "title_he": "Game Booster",
    "desc_he": "כל המשחקים המותקנים מ-Steam, Epic ותיקיות משחקים בעמוד אחד, הגדרות מומלצות לחומרה האמיתית שלך (רזולוציה, איכות, DLSS/FSR, קצב רענון), ושיפור בלחיצה אחת שניתן לשחזר. בלי הבטחות FPS."
+  },
+  {
+   "icon": "chart",
+   "title_en": "My RAM sticks",
+   "desc_en": "How many RAM sticks are in your PC, the size and speed of each one, and how many slots are free to add more memory — in plain words. Check only, nothing is changed.",
+   "title_he": "כרטיסי הזיכרון שלי",
+   "desc_he": "כמה כרטיסי RAM יש במחשב, הגודל והמהירות של כל אחד, וכמה חריצים פנויים להוספת זיכרון — בשפה פשוטה. רק בדיקה, כלום לא משתנה."
   }
  ],
  "tools": [
@@ -488,6 +501,10 @@
   {
    "en": "Performance",
    "he": "ביצועים"
+  },
+  {
+   "en": "Game Booster",
+   "he": "Game Booster"
   },
   {
    "en": "Startup programs",
@@ -536,46 +553,6 @@
   {
    "en": "Settings",
    "he": "הגדרות"
-  },
-  {
-   "en": "Display: resolution and refresh rate",
-   "he": "מסך: רזולוציה וקצב רענון"
-  },
-  {
-   "en": "My largest files",
-   "he": "הקבצים הגדולים ביותר שלי"
-  },
-  {
-   "en": "Who can use the microphone and camera",
-   "he": "מי יכול להשתמש במיקרופון ובמצלמה"
-  },
-  {
-   "en": "Memory: compression and pagefile",
-   "he": "זיכרון: דחיסה וקובץ החלפה"
-  },
-  {
-   "en": "Rebuild icon and thumbnail cache",
-   "he": "בנייה מחדש של מטמון סמלים"
-  },
-  {
-   "en": "Is a restart needed",
-   "he": "האם צריך הפעלה מחדש"
-  },
-  {
-   "en": "Network adapter link speeds",
-   "he": "מהירות חיבור של מתאמי רשת"
-  },
-  {
-   "en": "Export HTML report",
-   "he": "ייצוא דוח HTML"
-  },
-  {
-   "en": "How long the PC has been on",
-   "he": "כמה זמן המחשב דולק"
-  },
-  {
-   "en": "Game Booster",
-   "he": "Game Booster"
   }
  ]
 }
