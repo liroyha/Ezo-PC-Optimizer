@@ -1,12 +1,18 @@
 {
-  "version": "91.0.0",
-  "released_at": "2026-12-28",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v91.0.0/Ezo-Setup.exe",
-  "size_bytes": 29857014,
-  "sha256": "332004eee941bd9dcf10ab530e691e39bfc2ba3a28801a0ee8888d1ef1f3fcae",
-  "notes_en": "Live progress: smart scan and fixes now show in real time what is being checked, what was found, what is being fixed and when it is done, with a progress bar and live log — so you can see Ezo really works.",
-  "notes_he": "התקדמות חיה: הסריקה החכמה והתיקונים מראים עכשיו בזמן אמת מה נבדק, מה נמצא, מה מתוקן ומתי הסתיים, עם פס התקדמות ויומן חי — ככה רואים ש-Ezo באמת עובדת.",
+  "version": "92.0.0",
+  "released_at": "2026-12-29",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v92.0.0/Ezo-Setup.exe",
+  "size_bytes": 29866115,
+  "sha256": "4b43985903ce7ec6efc69de63ebe800dd627bd4ee367a64f455848f52eac7e27",
+  "notes_en": "New tool: My graphics card — the name of your graphics card, how much video memory it has, the driver version and its date, and a simple tip if the driver is older than a year. Check only, nothing is changed. Also fixed the website feature-list sync. (536 tests)",
+  "notes_he": "כלי חדש: כרטיס המסך שלי — שם כרטיס המסך, כמה זיכרון וידאו יש לו, גרסת הדרייבר ומאיזה תאריך, ואם הדרייבר ישן משנה יש עצה פשוטה לבדוק עדכון. רק בדיקה, כלום לא משתנה. וגם תוקן סנכרון רשימת הפיצ'רים באתר. (536 טסטים)",
   "changelog": [
+    {
+      "version": "92.0.0",
+      "date": "2026-12-29",
+      "notes_en": "New tool: My graphics card — the name of your graphics card, how much video memory it has, the driver version and its date, and a simple tip if the driver is older than a year. Check only, nothing is changed. Also fixed the website feature-list sync. (536 tests)",
+      "notes_he": "כלי חדש: כרטיס המסך שלי — שם כרטיס המסך, כמה זיכרון וידאו יש לו, גרסת הדרייבר ומאיזה תאריך, ואם הדרייבר ישן משנה יש עצה פשוטה לבדוק עדכון. רק בדיקה, כלום לא משתנה. וגם תוקן סנכרון רשימת הפיצ'רים באתר. (536 טסטים)"
+    },
     {
       "version": "91.0.0",
       "date": "2026-12-28",
@@ -502,6 +508,13 @@
       "desc_en": "Every USB device connected right now — mouse, keyboard, headset, controller — in plain words, and any device Windows says has a problem is marked first with a simple tip. Check only, nothing is changed.",
       "title_he": "מה מחובר למחשב (USB)",
       "desc_he": "כל מכשירי ה-USB המחוברים עכשיו — עכבר, מקלדת, אוזניות, שלט — בשפה פשוטה, ומכשיר ש-Windows אומר שיש לו בעיה מסומן ראשון עם עצה פשוטה. רק בדיקה, כלום לא משתנה."
+    },
+    {
+      "icon": "chart",
+      "title_en": "My graphics card",
+      "desc_en": "The name of your graphics card, how much video memory it has, the driver version and its date, and a simple tip if the driver is older than a year. Check only, nothing is changed.",
+      "title_he": "כרטיס המסך שלי",
+      "desc_he": "שם כרטיס המסך, כמה זיכרון וידאו יש לו, גרסת הדרייבר ומאיזה תאריך, ואם הדרייבר ישן משנה יש עצה פשוטה לבדוק עדכון. רק בדיקה, כלום לא משתנה."
     }
   ],
   "tools": [
