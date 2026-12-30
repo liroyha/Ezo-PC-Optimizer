@@ -1,12 +1,18 @@
 {
-  "version": "92.0.0",
-  "released_at": "2026-12-29",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v92.0.0/Ezo-Setup.exe",
-  "size_bytes": 29866115,
-  "sha256": "4b43985903ce7ec6efc69de63ebe800dd627bd4ee367a64f455848f52eac7e27",
-  "notes_en": "New tool: My graphics card — the name of your graphics card, how much video memory it has, the driver version and its date, and a simple tip if the driver is older than a year. Check only, nothing is changed. Also fixed the website feature-list sync. (536 tests)",
-  "notes_he": "כלי חדש: כרטיס המסך שלי — שם כרטיס המסך, כמה זיכרון וידאו יש לו, גרסת הדרייבר ומאיזה תאריך, ואם הדרייבר ישן משנה יש עצה פשוטה לבדוק עדכון. רק בדיקה, כלום לא משתנה. וגם תוקן סנכרון רשימת הפיצ'רים באתר. (536 טסטים)",
+  "version": "93.0.0",
+  "released_at": "2026-12-30",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v93.0.0/Ezo-Setup.exe",
+  "size_bytes": 29869796,
+  "sha256": "9e97042b4a07a6db27bfd837f311f5fa22070993f3173f4f69585e92583f113b",
+  "notes_en": "New tool: My processor — the name of your processor, how many cores and threads it has, its top speed and cache, in plain words. Check only, nothing is changed. (540 tests)",
+  "notes_he": "כלי חדש: המעבד שלי — שם המעבד, כמה ליבות ותהליכונים יש לו, המהירות המרבית והמטמון, בשפה פשוטה. רק בדיקה, כלום לא משתנה. (540 טסטים)",
   "changelog": [
+    {
+      "version": "93.0.0",
+      "date": "2026-12-30",
+      "notes_en": "New tool: My processor — the name of your processor, how many cores and threads it has, its top speed and cache, in plain words. Check only, nothing is changed. (540 tests)",
+      "notes_he": "כלי חדש: המעבד שלי — שם המעבד, כמה ליבות ותהליכונים יש לו, המהירות המרבית והמטמון, בשפה פשוטה. רק בדיקה, כלום לא משתנה. (540 טסטים)"
+    },
     {
       "version": "92.0.0",
       "date": "2026-12-29",
@@ -515,6 +521,13 @@
       "desc_en": "The name of your graphics card, how much video memory it has, the driver version and its date, and a simple tip if the driver is older than a year. Check only, nothing is changed.",
       "title_he": "כרטיס המסך שלי",
       "desc_he": "שם כרטיס המסך, כמה זיכרון וידאו יש לו, גרסת הדרייבר ומאיזה תאריך, ואם הדרייבר ישן משנה יש עצה פשוטה לבדוק עדכון. רק בדיקה, כלום לא משתנה."
+    },
+    {
+      "icon": "gauge",
+      "title_en": "My processor",
+      "desc_en": "Your processor name, how many physical cores and threads it has, its maximum speed and cache size — in plain words: more cores means more things at the same time. Check only, nothing is changed.",
+      "title_he": "המעבד שלי",
+      "desc_he": "שם המעבד, כמה ליבות פיזיות ותהליכונים יש לו, המהירות המרבית וגודל המטמון — בשפה פשוטה: יותר ליבות אומר יותר דברים באותו זמן. רק בדיקה, כלום לא משתנה."
     }
   ],
   "tools": [
