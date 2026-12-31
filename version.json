@@ -1,12 +1,17 @@
 {
-  "version": "101.0.0",
+  "version": "102.0.0",
   "released_at": "2026-12-31",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v101.0.0/Ezo-Setup.exe",
-  "size_bytes": 29989558,
-  "sha256": "ff200de00f759385269e51161bf74542b5372a37922904cb906b9b2162c3e1bd",
-  "notes_en": "Big Network button: Improve internet to maximum — autotuning, RSS, RSC, adapter offloads, adapter power saving off, update sharing and metered off, fastest measured DNS and DNS flush, previous settings saved with Undo; a 400 plan stays about 400. Game Booster now lists only real games, with manual Add Game and a connect guide. 10 new free tools (52 total). Full app+website security check, and app update/session resume no longer sends a login email. 615 app tests, 443 website tests, 43 GitHub sign-in tests, 41 security tests. No real Windows test this round.",
-  "notes_he": "כפתור רשת גדול: שפר את האינטרנט למקסימום — Autotuning, RSS, RSC, Offload במתאם, כיבוי חיסכון חשמל במתאם, שיתוף עדכונים וחיבור מוגבל כבויים, DNS המהיר ביותר שנמדד וניקוי DNS, עם שמירת המצב הקודם ושחזור; חבילת 400 נשארת בערך 400. Game Booster מציג רק משחקים אמיתיים, עם הוספת משחק ידנית ומדריך חיבור. 10 כלים חינמיים חדשים (52 סך הכול). בדיקת אבטחה מלאה לאפליקציה ולאתר, ועדכון אפליקציה/חידוש חיבור כבר לא שולח מייל התחברות. 615 בדיקות אפליקציה, 443 בדיקות אתר, 43 בדיקות כניסת GitHub, 41 בדיקות אבטחה. לא נבדק על Windows אמיתי בסבב הזה.",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v102.0.0/Ezo-Setup.exe",
+  "size_bytes": 30044555,
+  "sha256": "d257550918577932b6ed30967f4b5dd31f1970224fc5b927cacd76541cb0d2a0",
+  "notes_en": "New tool: What is freezing my PC? One big Check button really measures heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded — plain words, a severity per finding, unmeasured says unknown, no invented numbers. Second big button: Fix everything — safely fixes every fixable finding with live progress and an honest result per fix: closes only known heavy background apps after listing them and asking first (never system processes or unsaved-work apps), cleans temp files, disables heavy startup apps with one-click restore, starts a Windows Update check with no forced restart; a pending restart stays your choice with a cancellable 10-minute button, and a problem device opens Device Manager. 53 tools in total, all free. 629 app tests, 445 website tests, 43 GitHub sign-in tests, 41 security tests. No real Windows test this round.",
+  "notes_he": "כלי חדש: מה תוקע את המחשב? כפתור בדיקה גדול אחד מודד באמת אפליקציות כבדות במעבד, בזיכרון ובדיסק, זיכרון כמעט מלא, דיסק כמעט מלא, עסוק או עם בעיית תקינות, הרבה תוכניות הפעלה, עדכוני Windows ממתינים והפעלה מחדש שמחכה, טמפרטורה רק אם יש חיישן אמיתי, מכשירים עם בעיית דרייבר, וקריסות ש-Windows רשם — שפה פשוטה, חומרה לכל ממצא, מה שלא נמדד כתוב כלא ידוע, בלי מספרים מומצאים. כפתור גדול שני: סדר את הכול — מתקן בבטחה את כל הממצאים שאפשר לתקן עם התקדמות חיה ותוצאה כנה לכל תיקון: סוגר רק אפליקציות רקע כבדות מוכרות אחרי שמציג אותן ומבקש אישור (לעולם לא תהליכי מערכת ולא אפליקציות עם עבודה לא שמורה), מנקה קבצים זמניים, מכבה תוכניות הפעלה כבדות עם שחזור בלחיצה אחת, ומתחיל בדיקת עדכוני Windows בלי הפעלה מחדש בכוח; הפעלה מחדש שמחכה נשארת לבחירתך עם כפתור 10 דקות שאפשר לבטל, ומכשיר עם בעיה פותח את מנהל ההתקנים. 53 כלים בסך הכול, הכול חינם. 629 בדיקות אפליקציה, 445 בדיקות אתר, 43 בדיקות כניסת GitHub, 41 בדיקות אבטחה. לא נבדק על Windows אמיתי בסבב הזה.",
   "changelog": [
+    {
+      "version": "102.0.0",
+      "notes_en": "New tool: What is freezing my PC? One big Check button really measures heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded — plain words, a severity per finding, unmeasured says unknown, no invented numbers. Second big button: Fix everything — safely fixes every fixable finding with live progress and an honest result per fix: closes only known heavy background apps after listing them and asking first (never system processes or unsaved-work apps), cleans temp files, disables heavy startup apps with one-click restore, starts a Windows Update check with no forced restart; a pending restart stays your choice with a cancellable 10-minute button, and a problem device opens Device Manager. 53 tools in total, all free. 629 app tests, 445 website tests, 43 GitHub sign-in tests, 41 security tests. No real Windows test this round.",
+      "notes_he": "כלי חדש: מה תוקע את המחשב? כפתור בדיקה גדול אחד מודד באמת אפליקציות כבדות במעבד, בזיכרון ובדיסק, זיכרון כמעט מלא, דיסק כמעט מלא, עסוק או עם בעיית תקינות, הרבה תוכניות הפעלה, עדכוני Windows ממתינים והפעלה מחדש שמחכה, טמפרטורה רק אם יש חיישן אמיתי, מכשירים עם בעיית דרייבר, וקריסות ש-Windows רשם — שפה פשוטה, חומרה לכל ממצא, מה שלא נמדד כתוב כלא ידוע, בלי מספרים מומצאים. כפתור גדול שני: סדר את הכול — מתקן בבטחה את כל הממצאים שאפשר לתקן עם התקדמות חיה ותוצאה כנה לכל תיקון: סוגר רק אפליקציות רקע כבדות מוכרות אחרי שמציג אותן ומבקש אישור (לעולם לא תהליכי מערכת ולא אפליקציות עם עבודה לא שמורה), מנקה קבצים זמניים, מכבה תוכניות הפעלה כבדות עם שחזור בלחיצה אחת, ומתחיל בדיקת עדכוני Windows בלי הפעלה מחדש בכוח; הפעלה מחדש שמחכה נשארת לבחירתך עם כפתור 10 דקות שאפשר לבטל, ומכשיר עם בעיה פותח את מנהל ההתקנים. 53 כלים בסך הכול, הכול חינם. 629 בדיקות אפליקציה, 445 בדיקות אתר, 43 בדיקות כניסת GitHub, 41 בדיקות אבטחה. לא נבדק על Windows אמיתי בסבב הזה."
+    },
     {
       "version": "101.0.0",
       "notes_en": "Big Network button: Improve internet to maximum — autotuning, RSS, RSC, adapter offloads, adapter power saving off, update sharing and metered off, fastest measured DNS and DNS flush, previous settings saved with Undo; a 400 plan stays about 400. Game Booster now lists only real games, with manual Add Game and a connect guide. 10 new free tools (52 total). Full app+website security check, and app update/session resume no longer sends a login email. 615 app tests, 443 website tests, 43 GitHub sign-in tests, 41 security tests. No real Windows test this round.",
@@ -339,8 +344,23 @@
   ],
   "features": [
     {
-      "icon": "wifi",
+      "icon": "scan",
       "new": true,
+      "title_en": "What is freezing my PC?",
+      "desc_en": "One big Check button on the Tools page and dashboard really measures what is sticking your PC: heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded. Plain words, a severity per finding, unmeasured says unknown — no invented numbers. 53 tools, all free.",
+      "title_he": "מה תוקע את המחשב?",
+      "desc_he": "כפתור בדיקה גדול אחד בראש עמוד הכלים ובלוח הבקרה מודד באמת מה תוקע את המחשב: אפליקציות כבדות במעבד, בזיכרון ובדיסק, זיכרון כמעט מלא, דיסק כמעט מלא, עסוק או עם בעיית תקינות, הרבה תוכניות הפעלה, עדכוני Windows ממתינים והפעלה מחדש שמחכה, טמפרטורה רק אם יש חיישן אמיתי, מכשירים עם בעיית דרייבר, וקריסות ותקיעות ש-Windows רשם. כל ממצא בשפה פשוטה עם חומרה, ומה שלא נמדד כתוב כלא ידוע — בלי מספרים מומצאים. 53 כלים בסך הכול, הכול חינם."
+    },
+    {
+      "icon": "wrench",
+      "new": true,
+      "title_en": "Fix everything — one big button",
+      "desc_en": "A second big button safely fixes every fixable finding, with live progress and an honest result per fix: it closes only known heavy background apps after listing them and asking first (never system processes, never apps that may hold unsaved work), cleans temp files, disables heavy startup apps with one-click restore, and starts a Windows Update check with no forced restart. A pending restart stays your choice, with a cancellable 'in 10 minutes' button, and a problem device opens Device Manager.",
+      "title_he": "סדר את הכול — כפתור גדול אחד",
+      "desc_he": "כפתור גדול שני מתקן בבטחה את כל הממצאים שאפשר לתקן, עם התקדמות חיה ותוצאה כנה לכל תיקון: סוגר רק אפליקציות רקע כבדות מוכרות אחרי שמציג אותן ומבקש אישור (לעולם לא תהליכי מערכת ולא אפליקציות עם עבודה לא שמורה), מנקה קבצים זמניים, מכבה תוכניות הפעלה כבדות עם שחזור בלחיצה אחת, ומתחיל בדיקת עדכוני Windows בלי הפעלה מחדש בכוח. הפעלה מחדש שמחכה נשארת לבחירתך, עם כפתור 'בעוד 10 דקות' שאפשר לבטל, ומכשיר עם בעיה פותח את מנהל ההתקנים."
+    },
+    {
+      "icon": "wifi",
       "title_en": "Improve internet to maximum",
       "desc_en": "One big button on the Network page: TCP autotuning, RSS, RSC and adapter offloads set right, adapter power saving off, Delivery Optimization sharing and metered mode turned off, the fastest DNS measured on your own connection, then a DNS flush. Your previous settings are saved first and Undo puts them back. Honest limit: a 400 plan stays about 400 — this removes settings that hold it back, it does not upgrade your package.",
       "title_he": "לשפר את האינטרנט למקסימום",
@@ -348,7 +368,6 @@
     },
     {
       "icon": "wrench",
-      "new": true,
       "title_en": "10 new free tools",
       "desc_en": "Bluetooth devices, printers and scanners, sound devices, your Windows version in plain words, default apps, clipboard-history status, mouse and keyboard, proxy/VPN, a hosts-file check, and saved Wi-Fi network names only — never their passwords. All free like everything in Ezo — no paid tier and no locked tools. Each one says in plain words what it does before you press anything, and anything that changes your PC asks first.",
       "title_he": "10 כלים חדשים בחינם",
@@ -356,7 +375,6 @@
     },
     {
       "icon": "gamepad",
-      "new": true,
       "title_en": "Game Booster — real games only",
       "desc_en": "Game Booster lists real games it finds on your PC, not random apps or programs that are not games. Pick a game, choose Quiet, Balanced or Max performance, and press Play + Boost. Restore puts your settings back, and Ezo does not promise a specific FPS number.",
       "title_he": "Game Booster — רק משחקים אמיתיים",
@@ -364,7 +382,6 @@
     },
     {
       "icon": "rocket",
-      "new": true,
       "title_en": "Add Game button",
       "desc_en": "Game not in the list? Press Add Game in Game Booster and pick the game from your PC yourself. It joins your games list, so you can boost it like the games Ezo found on its own. Nothing is added until you choose it.",
       "title_he": "כפתור Add Game — הוספת משחק",
@@ -372,7 +389,6 @@
     },
     {
       "icon": "shield",
-      "new": true,
       "title_en": "Connect your account and add games",
       "desc_en": "Simple guide: 1) Create a free account on this site and verify your email. 2) Open Ezo and sign in with the same account, or with Google or GitHub. 3) Open Game Booster — your real games appear, and Add Game adds any game that is missing. Full steps are on the Support page.",
       "title_he": "חבר את החשבון והוסף משחקים",
