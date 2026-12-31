@@ -4,6 +4,7 @@ Official releases, downloads and update notes for **Ezo**, a free Windows PC opt
 
 **Website: [https://ezo.42web.io](https://ezo.42web.io)**
 
+
 **[Download the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest)**
 
 ## What is Ezo?
@@ -39,3 +40,4 @@ Tried Ezo? Tell us what breaks on your PC — open an issue here or use the supp
 
 ## Trademarks
 Ezo is not affiliated with, sponsored by, or endorsed by Microsoft, Windows, NVIDIA, or any other company mentioned. All trademarks belong to their owners.
+**Follow Ezo: [TikTok @ezopcapp](https://www.tiktok.com/@ezopcapp) · [YouTube @ezopcapp](https://www.youtube.com/@ezopcapp)**
