@@ -1,12 +1,18 @@
 {
-  "version": "96.0.0",
-  "released_at": "2026-12-30",
-  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v96.0.0/Ezo-Setup.exe",
-  "size_bytes": 29901675,
-  "sha256": "ea580901fefac1934ea8786a2547c1406b99846f8a853039cc2593a6f8d9356b",
-  "notes_en": "New tool: How long your PC takes to turn on — the last turn-on and the average of the recent ones, exactly as Windows recorded them, in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed. 564 app tests, 393 website tests, 41 security tests. No real Windows test this round.",
-  "notes_he": "כלי חדש: כמה זמן לוקח למחשב להידלק — ההדלקה האחרונה והממוצע של האחרונות, בדיוק כמו ש-Windows רשם, בשפה פשוטה: מהיר, רגיל או איטי, ומה לבדוק אם איטי. רק בדיקה, כלום לא משתנה. 564 טסטים באפליקציה, 393 באתר, 41 טסטי אבטחה. לא נבדק על Windows אמיתי בסבב הזה.",
+  "version": "97.0.0",
+  "released_at": "2026-12-31",
+  "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v97.0.0/Ezo-Setup.exe",
+  "size_bytes": 29896082,
+  "sha256": "83ca57e59378729fc45307ff6d4f0cf0047273ad0892829c1ef4c42fa23a090d",
+  "notes_en": "New tool: My motherboard — the maker and model of the board everything connects to, plus the BIOS version and date, in plain words. Check only, nothing is changed. 569 app tests, 394 website tests, 41 security tests. No real Windows test this round.",
+  "notes_he": "כלי חדש: לוח האם שלי — היצרן והדגם של הלוח שהכול מתחבר אליו, וגם גרסת ה-BIOS והתאריך שלו, בשפה פשוטה. רק בדיקה, כלום לא משתנה. 569 טסטים באפליקציה, 394 באתר, 41 טסטי אבטחה. לא נבדק על Windows אמיתי בסבב הזה.",
   "changelog": [
+    {
+      "version": "97.0.0",
+      "notes_en": "New tool: My motherboard — the maker and model of the board everything connects to, plus the BIOS version and date, in plain words. Check only, nothing is changed. 569 app tests, 394 website tests, 41 security tests. No real Windows test this round.",
+      "notes_he": "כלי חדש: לוח האם שלי — היצרן והדגם של הלוח שהכול מתחבר אליו, וגם גרסת ה-BIOS והתאריך שלו, בשפה פשוטה. רק בדיקה, כלום לא משתנה. 569 טסטים באפליקציה, 394 באתר, 41 טסטי אבטחה. לא נבדק על Windows אמיתי בסבב הזה.",
+      "date": "2026-12-31"
+    },
     {
       "version": "96.0.0",
       "notes_en": "New tool: How long your PC takes to turn on — the last turn-on and the average of the recent ones, exactly as Windows recorded them, in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed. 564 app tests, 393 website tests, 41 security tests. No real Windows test this round.",
@@ -560,6 +566,13 @@
       "desc_en": "The last turn-on and the average of the recent ones, exactly as Windows recorded them — in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed.",
       "title_he": "כמה זמן לוקח למחשב להידלק",
       "desc_he": "ההדלקה האחרונה והממוצע של האחרונות, בדיוק כמו ש-Windows רשם — בשפה פשוטה: מהיר, רגיל או איטי, ומה לבדוק אם איטי. רק בדיקה, כלום לא משתנה."
+    },
+    {
+      "icon": "chart",
+      "title_en": "My motherboard",
+      "desc_en": "Your motherboard maker and model, plus the BIOS version and date — in plain words: the board everything connects to. The version and date help you check if a newer BIOS exists. Check only, nothing is changed.",
+      "title_he": "לוח האם שלי",
+      "desc_he": "יצרן ודגם לוח האם, וגם גרסת ה-BIOS והתאריך שלה — בשפה פשוטה: הלוח שכל החלקים מתחברים אליו. הגרסה והתאריך עוזרים לבדוק אם יצא BIOS חדש יותר. רק בדיקה, כלום לא משתנה."
     }
   ],
   "tools": [
