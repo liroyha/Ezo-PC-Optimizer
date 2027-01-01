@@ -1,12 +1,18 @@
 {
- "version": "122.0.0",
+ "version": "123.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v122.0.0/Ezo-Setup.exe",
- "size_bytes": 30170785,
- "sha256": "f3461f70e3f92825ec915140609e0bc8e48bc852372134af2b4f0a7ac2f748db",
- "notes_en": "Accessibility and legal clarity: 100/115/130% text, black-and-white high contrast, strong keyboard focus, reduced motion, keyboard shortcuts and screen-reader names in the app. The website adds an accessibility statement, necessary-only cookie notice/preferences, clearer privacy/terms/licenses in Hebrew and English, age and parent/guardian permission at registration, and plain backup/restore warnings with no speed, FPS or no-ban promises. 104 tools, all free.",
- "notes_he": "נגישות ובהירות משפטית: טקסט 100/115/130%, ניגודיות גבוהה שחור־לבן, מסגרת מיקוד חזקה למקלדת, הפחתת תנועה, קיצורי מקלדת ושמות לקורא מסך באפליקציה. באתר נוספו הצהרת נגישות, הודעת/העדפות עוגיות הכרחיות בלבד, פרטיות/תנאים/רישיונות ברורים בעברית ובאנגלית, אישור גיל והורה/אפוטרופוס בהרשמה, ואזהרות גיבוי/שחזור פשוטות בלי הבטחות מהירות, FPS או היעדר באן. 104 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v123.0.0/Ezo-Setup.exe",
+ "size_bytes": 30171644,
+ "sha256": "6129bc7aeaf116b7d375ec40742a5e46a179fa8815a4dbd72abc565e2878a55c",
+ "notes_en": "Update email fixed: Gmail flagged it as dangerous. It now sends only from Ezo's verified mailbox (no unauthenticated fallback from the website), with matching plain-text and HTML, one website link, aligned headers, and at most one update email a day about the newest version. 104 tools, all free.",
+ "notes_he": "מייל העדכונים תוקן: Gmail סימן אותו כמסוכן. עכשיו הוא נשלח רק מהתיבה המאומתת של Ezo (בלי שליחה לא מאומתת מהאתר), עם טקסט רגיל ו-HTML תואם, קישור אחד לאתר, כותרות מיושרות, ועד מייל עדכון אחד ביום על הגרסה החדשה ביותר. 104 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "123.0.0",
+   "date": "2027-01-01",
+   "notes_en": "Update email fixed: Gmail flagged it as dangerous. It now sends only from Ezo's verified mailbox (no unauthenticated fallback from the website), with matching plain-text and HTML, one website link, aligned headers, and at most one update email a day about the newest version. 104 tools, all free.",
+   "notes_he": "מייל העדכונים תוקן: Gmail סימן אותו כמסוכן. עכשיו הוא נשלח רק מהתיבה המאומתת של Ezo (בלי שליחה לא מאומתת מהאתר), עם טקסט רגיל ו-HTML תואם, קישור אחד לאתר, כותרות מיושרות, ועד מייל עדכון אחד ביום על הגרסה החדשה ביותר. 104 כלים, הכול חינם."
+  },
   {
    "version": "122.0.0",
    "date": "2027-01-01",
