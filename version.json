@@ -1,12 +1,18 @@
 {
- "version": "117.0.0",
+ "version": "118.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v117.0.0/Ezo-Setup.exe",
- "size_bytes": 30167189,
- "sha256": "21228f99b9cca2ab12c7469b0ca01008bc2e5318b748fa2c54f7f8ed0632e4e8",
- "notes_en": "New free tool: why is the internet not working — a layer-by-layer check in plain words: network connection, address from the router, the router at home, website names, and the internet itself. The first broken layer is named with one simple thing to try first. Check only: nothing is changed, restarted or closed, no addresses shown, and anything that cannot be checked says unknown. Full app audit: duplicate and unused interface imports fixed, the English what's-new notes refreshed (they were stale), and every screen checked in Hebrew and English, dark and light, with no collisions and no emojis. 103 tools, everything free.",
- "notes_he": "כלי חינמי חדש: למה האינטרנט לא עובד — בדיקה שכבה אחרי שכבה בשפה פשוטה: חיבור לרשת, כתובת מהנתב, הנתב בבית, שמות אתרים והאינטרנט עצמו. השכבה הראשונה שנשברת מסומנת עם דבר אחד פשוט לנסות קודם. זו רק בדיקה: כלום לא משתנה, לא מופעל מחדש ולא נסגר, בלי כתובות, ומה שלא ניתן לבדוק כתוב כלא ידוע. ביקורת מלאה של האפליקציה: תוקנו ייבואים כפולים ומיותרים בממשק, הערות החידושים באנגלית עודכנו (היו ישנות), וכל המסכים נבדקו בעברית ובאנגלית, כהה ובהיר, בלי התנגשויות ובלי אימוג׳י. 103 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v118.0.0/Ezo-Setup.exe",
+ "size_bytes": 30172656,
+ "sha256": "683074a4bfcf3b00d290def3a2a9c8cf28e00a8c6ac2204892c41a8742780265",
+ "notes_en": "Network to the maximum of the maximum: missing adapter settings the driver allows were added — hardware LSO/RSC/Checksum offload by the driver's own keywords and Wi-Fi power saving that causes game latency spikes turned off. Only driver-valid values, exact backup and restore, and Jumbo/MTU untouched because a wrong value breaks connections Truly accurate internet measurement: several parallel connections for download and upload instead of one too-short stream (10 MB ends in about 0.2 seconds on a 400 plan), response time also measured while the network is busy with a plain grade, and ping shows median and almost-slowest (p95), not only an average that hides spikes More accurate DNS: OpenDNS added to the benchmark and switching, a DNS reply is verified to really answer our question, and how many times each server answered is shown New tool in Tools: how good is my internet — download and upload in Mbps, response time, median, p95, stability, loss and response time under load with a plain grade. Honest: a 400 plan stays about 400 Buttons no longer hide half their text when clicked: button size stays the same when pressed, hovered, focused or selected, and the text stays whole. Scrolling is fixed too — content stays inside the frame, long subtitles wrap inside it, and the selected menu item is fully visible Live data is smooth and accurate: CPU, GPU, network and the health score are smoothed from real readings only, so numbers do not jump and flicker on every refresh, and a missing reading stays unknown instead of an old number No duplicates: duplicate maximum/restore buttons were removed from the Network page and a duplicate card from Tools, and repeated network cards on the website were merged. Texts were rewritten in natural, plain language 104 tools in total, everything free as always — no ads and no paid upgrade",
+ "notes_he": "רשת למקסימום של המקסימום: נוספו הגדרות מתאם חסרות שהדרייבר מאפשר — האצת LSO/RSC/Checksum בחומרה לפי מילות הדרייבר עצמו וכיבוי חיסכון Wi-Fi שגורם לקפיצות זמן תגובה במשחקים. הכול רק בערכים שהדרייבר מצהיר כתקינים, עם גיבוי מדויק ושחזור, ובלי לגעת ב-Jumbo/MTU שעלולים לשבור חיבור מדידת אינטרנט מדויקת באמת: כמה חיבורים במקביל בהורדה ובהעלאה במקום חיבור אחד קצר מדי (10 MB נגמר בערך ב-0.2 שניות בחבילת 400), זמן תגובה נמדד גם כשהרשת עמוסה עם ציון פשוט, ופינג מציג חציון וכמעט הכי איטי (p95) ולא רק ממוצע שמסתיר קפיצות DNS מדויק יותר: נוסף OpenDNS למדידה ולהחלפה, תשובת DNS נבדקת שהיא באמת תשובה לשאלה שלנו, ומוצג כמה פעמים כל שרת ענה מתוך הניסיונות כלי חדש בכלים: איכות האינטרנט שלי — הורדה והעלאה ב-Mbps, זמן תגובה, חציון, p95, יציבות, אובדן וזמן תגובה בעומס בציון פשוט. בכנות: חבילת 400 נשארת בערך 400 תוקנו כפתורים שמסתירים חצי מהטקסט בלחיצה: גודל הכפתור לא משתנה יותר בלחיצה, במעבר עכבר, בפוקוס או כשהוא נבחר, והטקסט נשאר שלם. גם הגלילה תוקנה — תוכן לא יוצא מהמסגרת, כותרות ארוכות נשברות בפנים, ופריט התפריט הנבחר נראה שלם הנתונים החיים חלקים ומדויקים: מעבד, כרטיס מסך, רשת וציון הבריאות מוחלקים ממדידות אמיתיות בלבד כדי שהמספרים לא יקפצו ויהבהבו בכל רענון, וקריאה חסרה נשארת לא ידועה במקום מספר ישן בלי כפילויות: הוסרו כפתורי מקסימום ושחזור כפולים מעמוד הרשת וכרטיס כפול מהכלים, ובאתר מוזגו כרטיסי רשת חוזרים. הטקסטים נכתבו מחדש בשפה טבעית ופשוטה 104 כלים בסך הכול, הכול חינם כמו תמיד — בלי פרסומות ובלי שדרוג בתשלום",
  "changelog": [
+  {
+   "version": "118.0.0",
+   "date": "2027-01-01",
+   "notes_en": "Network to the maximum of the maximum: missing adapter settings the driver allows were added — hardware LSO/RSC/Checksum offload by the driver's own keywords and Wi-Fi power saving that causes game latency spikes turned off. Only driver-valid values, exact backup and restore, and Jumbo/MTU untouched because a wrong value breaks connections Truly accurate internet measurement: several parallel connections for download and upload instead of one too-short stream (10 MB ends in about 0.2 seconds on a 400 plan), response time also measured while the network is busy with a plain grade, and ping shows median and almost-slowest (p95), not only an average that hides spikes More accurate DNS: OpenDNS added to the benchmark and switching, a DNS reply is verified to really answer our question, and how many times each server answered is shown New tool in Tools: how good is my internet — download and upload in Mbps, response time, median, p95, stability, loss and response time under load with a plain grade. Honest: a 400 plan stays about 400 Buttons no longer hide half their text when clicked: button size stays the same when pressed, hovered, focused or selected, and the text stays whole. Scrolling is fixed too — content stays inside the frame, long subtitles wrap inside it, and the selected menu item is fully visible Live data is smooth and accurate: CPU, GPU, network and the health score are smoothed from real readings only, so numbers do not jump and flicker on every refresh, and a missing reading stays unknown instead of an old number No duplicates: duplicate maximum/restore buttons were removed from the Network page and a duplicate card from Tools, and repeated network cards on the website were merged. Texts were rewritten in natural, plain language 104 tools in total, everything free as always — no ads and no paid upgrade",
+   "notes_he": "רשת למקסימום של המקסימום: נוספו הגדרות מתאם חסרות שהדרייבר מאפשר — האצת LSO/RSC/Checksum בחומרה לפי מילות הדרייבר עצמו וכיבוי חיסכון Wi-Fi שגורם לקפיצות זמן תגובה במשחקים. הכול רק בערכים שהדרייבר מצהיר כתקינים, עם גיבוי מדויק ושחזור, ובלי לגעת ב-Jumbo/MTU שעלולים לשבור חיבור מדידת אינטרנט מדויקת באמת: כמה חיבורים במקביל בהורדה ובהעלאה במקום חיבור אחד קצר מדי (10 MB נגמר בערך ב-0.2 שניות בחבילת 400), זמן תגובה נמדד גם כשהרשת עמוסה עם ציון פשוט, ופינג מציג חציון וכמעט הכי איטי (p95) ולא רק ממוצע שמסתיר קפיצות DNS מדויק יותר: נוסף OpenDNS למדידה ולהחלפה, תשובת DNS נבדקת שהיא באמת תשובה לשאלה שלנו, ומוצג כמה פעמים כל שרת ענה מתוך הניסיונות כלי חדש בכלים: איכות האינטרנט שלי — הורדה והעלאה ב-Mbps, זמן תגובה, חציון, p95, יציבות, אובדן וזמן תגובה בעומס בציון פשוט. בכנות: חבילת 400 נשארת בערך 400 תוקנו כפתורים שמסתירים חצי מהטקסט בלחיצה: גודל הכפתור לא משתנה יותר בלחיצה, במעבר עכבר, בפוקוס או כשהוא נבחר, והטקסט נשאר שלם. גם הגלילה תוקנה — תוכן לא יוצא מהמסגרת, כותרות ארוכות נשברות בפנים, ופריט התפריט הנבחר נראה שלם הנתונים החיים חלקים ומדויקים: מעבד, כרטיס מסך, רשת וציון הבריאות מוחלקים ממדידות אמיתיות בלבד כדי שהמספרים לא יקפצו ויהבהבו בכל רענון, וקריאה חסרה נשארת לא ידועה במקום מספר ישן בלי כפילויות: הוסרו כפתורי מקסימום ושחזור כפולים מעמוד הרשת וכרטיס כפול מהכלים, ובאתר מוזגו כרטיסי רשת חוזרים. הטקסטים נכתבו מחדש בשפה טבעית ופשוטה 104 כלים בסך הכול, הכול חינם כמו תמיד — בלי פרסומות ובלי שדרוג בתשלום"
+  },
   {
    "version": "117.0.0",
    "date": "2027-01-01",
@@ -437,6 +443,13 @@
   {
    "icon": "wifi",
    "new": true,
+   "title_en": "How good is my internet",
+   "desc_en": "A new check in Tools measures download and upload with several connections at once, response time, median and almost-slowest (p95), stability, loss, and response time while the network is busy — with a plain grade. A 400 plan stays about 400; the point is seeing your real numbers, not a promise. 104 tools in total.",
+   "title_he": "איכות האינטרנט שלי",
+   "desc_he": "בדיקה חדשה בכלים מודדת הורדה והעלאה בכמה חיבורים במקביל, זמן תגובה, חציון וכמעט הכי איטי (p95), יציבות, אובדן, וזמן תגובה כשהרשת עמוסה — עם ציון פשוט. חבילת 400 נשארת בערך 400; המטרה היא לראות את המספרים האמיתיים שלך, לא הבטחה. 104 כלים בסך הכול."
+  },
+  {
+   "icon": "wifi",
    "title_en": "Why is the internet not working",
    "desc_en": "New free tool: a layer-by-layer check in plain words — network connection, address from the router, the router at home, website names, and the internet itself. The first broken layer is named with one simple thing to try first. Check only: nothing is changed, restarted or closed, no addresses shown, and anything that cannot be checked says unknown. 103 tools, all free.",
    "title_he": "למה האינטרנט לא עובד",
@@ -471,62 +484,6 @@
    "desc_he": "כלי חינמי חדש: רואים אילו אפליקציות מחוברות לאינטרנט עכשיו וכמה חיבורים פתוחים יש לכל אחת — בלי כתובות של שרתים, בלי לסגור כלום, ומה ש-Windows לא חושף בלי הרשאות מנהל כתוב כלא ידוע. 101 כלים, הכול חינם."
   },
   {
-   "icon": "wifi",
-   "title_en": "Internet measured before and after",
-   "desc_en": "Internet to maximum now really measures download and upload in Mbps, response time, stability and loss before and after, and shows the measured change. Added network priority for real games, restorable in one click and only helpful if the router honors it. Honest limit: no setting turns a 400 plan into 1000. 100 tools, all free.",
-   "title_he": "אינטרנט נמדד לפני ואחרי",
-   "desc_he": "אינטרנט למקסימום מודד עכשיו באמת הורדה והעלאה ב-Mbps, זמן תגובה, יציבות ואובדן לפני ואחרי, ומציג את השינוי שנמדד. נוספה עדיפות רשת למשחקים אמיתיים עם שחזור בלחיצה אחת, שעוזרת רק אם הנתב מכבד את הסימון. גבול כן: שום הגדרה לא הופכת חבילת 400 ל-1000. 100 כלים, הכול חינם."
-  },
-  {
-   "icon": "wifi",
-   "title_en": "Network speed in Mbps, plain and honest",
-   "desc_en": "Dashboard and Network page now show download and upload in Mbps (368.6 Mbps, not a raw 45000), current traffic is labelled as current traffic and not a full speed test, unmeasured or absurd values say unknown, and Wi-Fi receive/transmit are labelled download/upload. No emoji anywhere in the app, clearer selected buttons, and security fixes in the app and on this site. 100 tools, all free.",
-   "title_he": "מהירות רשת ב-Mbps, פשוט וישר",
-   "desc_he": "לוח הבקרה ועמוד הרשת מראים עכשיו הורדה והעלאה ב-Mbps (368.6 Mbps, לא 45000 גולמי), תעבורה נוכחית מסומנת כתעבורה נוכחית ולא כמבחן מהירות מלא, מה שלא נמדד או לא הגיוני כתוב כלא ידוע, וקליטה/שליחה ב-Wi-Fi מסומנות הורדה/העלאה. בלי אימוג׳י באפליקציה, כפתורים נבחרים ברורים יותר, ותיקוני אבטחה באפליקציה ובאתר. 100 כלים, הכול חינם."
-  },
-  {
-   "icon": "sliders",
-   "title_en": "9 new free tools — 100 in total",
-   "desc_en": "New check-only tools, all free: Keyboard languages and layouts, Power plan details, Sleep and wake, Fast startup, Accessibility check, Night light, Taskbar and Start tips, Windows features, Virtualization and WSL. Nothing changes, anything Windows does not expose says unknown, and no passwords, keys or invented numbers are shown. 100 tools in total.",
-   "title_he": "9 כלים חדשים בחינם — 100 בסך הכול",
-   "desc_he": "כלים חדשים שרק בודקים, הכול חינם: שפות ופריסות מקלדת, פרטי תוכנית החשמל, שינה והתעוררות, הפעלה מהירה, בדיקת נגישות, אור לילה, שורת משימות והתחלה, תכונות Windows, וירטואליזציה ו-WSL. כלום לא משתנה, מה ש-Windows לא חושף כתוב כלא ידוע, ולא מוצגות סיסמאות, מפתחות או מספרים מומצאים. 100 כלים בסך הכול."
-  },
-  {
-   "icon": "wifi",
-   "title_en": "9 new free tools — 91 in total",
-   "desc_en": "New check-only tools, all free: Real ping check, Heavy scheduled tasks, Memory-heavy services, Recent event-log errors, Reliability history, Inbound firewall rules, Sharing and remote access, winget sources, PATH check. Nothing changes, anything Windows does not expose says unknown, and no passwords, keys or invented numbers are shown. 91 tools in total.",
-   "title_he": "9 כלים חדשים בחינם — 91 בסך הכול",
-   "desc_he": "כלים חדשים שרק בודקים, הכול חינם: בדיקת פינג אמיתית, משימות מתוזמנות כבדות, שירותים כבדים בזיכרון, שגיאות אחרונות ביומן, היסטוריית יציבות, כללי חומת אש נכנסים, שיתוף וגישה מרחוק, מקורות winget, בדיקת PATH. כלום לא משתנה, מה ש-Windows לא חושף כתוב כלא ידוע, ולא מוצגות סיסמאות, מפתחות או מספרים מומצאים. 91 כלים בסך הכול."
-  },
-  {
-   "icon": "gauge",
-   "title_en": "9 new free tools — 82 in total",
-   "desc_en": "New check-only tools, all free: Monitor and HDR, Battery cycles and health, Disk TRIM and optimization, Game controllers, COM ports, Devices with a problem, Old drivers in the store, Wi-Fi signal strength, Monitor color profile. Nothing changes, anything Windows does not expose says unknown, and no passwords, keys or invented numbers are shown. 82 tools in total.",
-   "title_he": "9 כלים חדשים בחינם — 82 בסך הכול",
-   "desc_he": "כלים חדשים שרק בודקים, הכול חינם: מסך ו-HDR, מחזורי סוללה ובריאותה, TRIM ואופטימיזציית דיסק, שלטי משחק, פורטי COM, מכשירים עם בעיה, דרייברים ישנים במאגר, עוצמת אות Wi-Fi, פרופיל צבע של המסך. כלום לא משתנה, מה ש-Windows לא חושף כתוב כלא ידוע, ולא מוצגות סיסמאות, מפתחות או מספרים מומצאים. 82 כלים בסך הכול."
-  },
-  {
-   "icon": "shield",
-   "title_en": "10 new free tools — 73 in total",
-   "desc_en": "New check-only tools, all free: Windows activation, Time sync, DirectX version, .NET and Visual C++, Fonts, TPM and Secure Boot, BitLocker encryption, UAC and SmartScreen, Defender exclusions, SMB and TLS security. Nothing changes, anything Windows does not expose says unknown, and no passwords, keys or invented numbers are shown. 73 tools in total.",
-   "title_he": "10 כלים חדשים בחינם — 73 בסך הכול",
-   "desc_he": "כלים חדשים שרק בודקים, הכול חינם: הפעלת Windows, סנכרון שעה, גרסת DirectX, .NET ו-Visual C++, גופנים, TPM ו-Secure Boot, הצפנת BitLocker, UAC ו-SmartScreen, חריגי Defender, אבטחת SMB ו-TLS. כלום לא משתנה, מה ש-Windows לא חושף כתוב כלא ידוע, ולא מוצגות סיסמאות, מפתחות או מספרים מומצאים. 73 כלים בסך הכול."
-  },
-  {
-   "icon": "disk",
-   "title_en": "10 new free tools — 63 in total",
-   "desc_en": "New check-only tools, all free: Recycle Bin by drive, Windows.old folder, Hibernation file (hiberfil.sys), Windows reserved storage, Shadow copies, Restore points, Biggest files in Downloads, Empty folders, Broken shortcuts, Browser cache sizes. Nothing changes, anything Windows does not expose says unknown, and no passwords, keys or invented numbers are shown. 63 tools in total.",
-   "title_he": "10 כלים חדשים בחינם — 63 בסך הכול",
-   "desc_he": "כלים חדשים שרק בודקים, הכול חינם: סל המחזור לפי כונן, תיקיית Windows.old, קובץ השינה (hiberfil.sys), אחסון שמור של Windows, עותקי צל (Shadow Copies), נקודות שחזור, הקבצים הגדולים בהורדות, תיקיות ריקות, קיצורי דרך שבורים, מטמון הדפדפנים. כלום לא משתנה, מה ש-Windows לא חושף כתוב כלא ידוע, ולא מוצגות סיסמאות, מפתחות או מספרים מומצאים. 63 כלים בסך הכול."
-  },
-  {
-   "icon": "refresh",
-   "title_en": "Update check fixed",
-   "desc_en": "Fixed: the app could say 'no internet — cannot check for updates' even when the internet worked. The update check now tries two sources, each with its own time and one retry on a momentary network hiccup, uses the Windows system proxy like your browser, and only says 'no internet' when both sources really fail. If your older version still says that, download this version once from this site — updates are fixed from here on. Your account and settings stay as they are.",
-   "title_he": "בדיקת העדכונים תוקנה",
-   "desc_he": "תוקן: האפליקציה יכלה להגיד 'אין חיבור לאינטרנט — לא ניתן לבדוק עדכונים' גם כשהאינטרנט עבד. עכשיו בדיקת העדכון מנסה שני מקורות, לכל אחד זמן משלו וניסיון חוזר אחד על תקלת רשת רגעית, משתמשת בפרוקסי המערכת של Windows כמו הדפדפן, ואומרת 'אין אינטרנט' רק כששני המקורות באמת נכשלו. אם הגרסה הישנה שלך עדיין אומרת את זה, הורד את הגרסה הזו פעם אחת מהאתר — מהגרסה הזו העדכונים מתוקנים. החשבון וההגדרות נשארים כמו שהם."
-  },
-  {
    "icon": "scan",
    "title_en": "What is freezing my PC?",
    "desc_en": "One big Check button on the Tools page and dashboard really measures what is sticking your PC: heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded. Plain words, a severity per finding, unmeasured says unknown — no invented numbers. 100 tools, all free.",
@@ -534,46 +491,11 @@
    "desc_he": "כפתור בדיקה גדול אחד בראש עמוד הכלים ובלוח הבקרה מודד באמת מה תוקע את המחשב: אפליקציות כבדות במעבד, בזיכרון ובדיסק, זיכרון כמעט מלא, דיסק כמעט מלא, עסוק או עם בעיית תקינות, הרבה תוכניות הפעלה, עדכוני Windows ממתינים והפעלה מחדש שמחכה, טמפרטורה רק אם יש חיישן אמיתי, מכשירים עם בעיית דרייבר, וקריסות ותקיעות ש-Windows רשם. כל ממצא בשפה פשוטה עם חומרה, ומה שלא נמדד כתוב כלא ידוע — בלי מספרים מומצאים. 100 כלים בסך הכול, הכול חינם."
   },
   {
-   "icon": "wrench",
-   "title_en": "Fix everything — one big button",
-   "desc_en": "A second big button safely fixes every fixable finding, with live progress and an honest result per fix: it closes only known heavy background apps after listing them and asking first (never system processes, never apps that may hold unsaved work), cleans temp files, disables heavy startup apps with one-click restore, and starts a Windows Update check with no forced restart. A pending restart stays your choice, with a cancellable 'in 10 minutes' button, and a problem device opens Device Manager.",
-   "title_he": "סדר את הכול — כפתור גדול אחד",
-   "desc_he": "כפתור גדול שני מתקן בבטחה את כל הממצאים שאפשר לתקן, עם התקדמות חיה ותוצאה כנה לכל תיקון: סוגר רק אפליקציות רקע כבדות מוכרות אחרי שמציג אותן ומבקש אישור (לעולם לא תהליכי מערכת ולא אפליקציות עם עבודה לא שמורה), מנקה קבצים זמניים, מכבה תוכניות הפעלה כבדות עם שחזור בלחיצה אחת, ומתחיל בדיקת עדכוני Windows בלי הפעלה מחדש בכוח. הפעלה מחדש שמחכה נשארת לבחירתך, עם כפתור 'בעוד 10 דקות' שאפשר לבטל, ומכשיר עם בעיה פותח את מנהל ההתקנים."
-  },
-  {
-   "icon": "wifi",
-   "title_en": "Improve internet to maximum",
-   "desc_en": "One big button on the Network page: TCP autotuning, RSS, RSC and adapter offloads set right, adapter power saving off, Delivery Optimization sharing and metered mode turned off, the fastest DNS measured on your own connection, then a DNS flush. Your previous settings are saved first and Undo puts them back. Honest limit: a 400 plan stays about 400 — this removes settings that hold it back, it does not upgrade your package.",
-   "title_he": "לשפר את האינטרנט למקסימום",
-   "desc_he": "כפתור גדול אחד בעמוד הרשת: כוונון TCP (autotuning), RSS, RSC ו-offloads של כרטיס הרשת מוגדרים נכון, חיסכון החשמל של הכרטיס כבוי, שיתוף עדכונים (Delivery Optimization) וחיבור מוגבל כבויים, ה-DNS המהיר ביותר נמדד על החיבור שלך, ובסוף ניקוי מטמון DNS. ההגדרות הקודמות נשמרות קודם, וכפתור הביטול מחזיר אותן. גבול כן: חבילת 400 נשארת בערך 400 — זה מסיר הגדרות שמעכבות אותה, לא משדרג את החבילה."
-  },
-  {
-   "icon": "wrench",
-   "title_en": "10 new free tools",
-   "desc_en": "Bluetooth devices, printers and scanners, sound devices, your Windows version in plain words, default apps, clipboard-history status, mouse and keyboard, proxy/VPN, a hosts-file check, and saved Wi-Fi network names only — never their passwords. All free like everything in Ezo — no paid tier and no locked tools. Each one says in plain words what it does before you press anything, and anything that changes your PC asks first.",
-   "title_he": "10 כלים חדשים בחינם",
-   "desc_he": "מכשירי Bluetooth, מדפסות וסורקים, מכשירי שמע, גרסת Windows בשפה פשוטה, אפליקציות ברירת מחדל, מצב היסטוריית ההעתקות (clipboard history), עכבר ומקלדת, פרוקסי/VPN, בדיקת קובץ hosts, ושמות רשתות Wi-Fi שמורות בלבד — בלי הסיסמאות שלהן. כולם חינם כמו הכול ב-Ezo — בלי מסלול בתשלום ובלי כלים נעולים. כל כלי אומר בשפה פשוטה מה הוא עושה לפני שלוחצים על משהו, וכל דבר שמשנה את המחשב מבקש אישור קודם."
-  },
-  {
    "icon": "gamepad",
    "title_en": "Game Booster — real games only",
    "desc_en": "Game Booster lists real games it finds on your PC, not random apps or programs that are not games. Pick a game, choose Quiet, Balanced or Max performance, and press Boost only. Boost creates a readable EZO.txt profile in the game folder after you confirm the exact path; the file alone does not improve performance. Online and anti-cheat games show a clear ban warning — no ban-free promise. Restore puts your settings back, and Ezo does not promise a specific FPS number.",
    "title_he": "Game Booster — רק משחקים אמיתיים",
    "desc_he": "Game Booster מציג רק משחקים אמיתיים שהוא מוצא במחשב שלך, לא אפליקציות או תוכניות אקראיות שאינן משחקים. בחר משחק, בחר שקט, מאוזן או ביצועים מרביים, ולחץ רק בוסט. הבוסט יוצר קובץ EZO.txt קריא בתיקיית המשחק אחרי אישור הנתיב המדויק; הקובץ לבדו לא משפר ביצועים. במשחקי רשת והגנה נגד צ׳יטים יש אזהרת באן ברורה — בלי הבטחה שאי אפשר לקבל באן. שחזור מחזיר את ההגדרות, ו-Ezo לא מבטיחה מספר FPS מסוים."
-  },
-  {
-   "icon": "rocket",
-   "title_en": "Add Game button",
-   "desc_en": "Game not in the list? Press Add Game in Game Booster and pick the game from your PC yourself. It joins your games list, so you can boost it like the games Ezo found on its own. Nothing is added until you choose it.",
-   "title_he": "כפתור Add Game — הוספת משחק",
-   "desc_he": "המשחק לא ברשימה? לחץ Add Game ב-Game Booster ובחר בעצמך את המשחק מהמחשב שלך. הוא מצטרף לרשימת המשחקים שלך, ואפשר לשפר אותו כמו את המשחקים ש-Ezo מצאה לבד. כלום לא מתווסף לפני שבחרת."
-  },
-  {
-   "icon": "shield",
-   "title_en": "Connect your account and add games",
-   "desc_en": "Simple guide: 1) Create a free account on this site and verify your email. 2) Open Ezo and sign in with the same account, or with Google or GitHub. 3) Open Game Booster — your real games appear, and Add Game adds any game that is missing. Full steps are on the Support page.",
-   "title_he": "חבר את החשבון והוסף משחקים",
-   "desc_he": "מדריך פשוט: 1) צור חשבון חינמי באתר הזה ואמת את האימייל. 2) פתח את Ezo והיכנס עם אותו חשבון, או עם Google או GitHub. 3) פתח את Game Booster — המשחקים האמיתיים שלך יופיעו, ו-Add Game מוסיף כל משחק שחסר. הצעדים המלאים בעמוד התמיכה."
   },
   {
    "icon": "trash",
@@ -770,13 +692,6 @@
    "desc_en": "Your processor name, how many physical cores and threads it has, its maximum speed and cache size — in plain words: more cores means more things at the same time. Check only, nothing is changed.",
    "title_he": "המעבד שלי",
    "desc_he": "שם המעבד, כמה ליבות פיזיות ותהליכונים יש לו, המהירות המרבית וגודל המטמון — בשפה פשוטה: יותר ליבות אומר יותר דברים באותו זמן. רק בדיקה, כלום לא משתנה."
-  },
-  {
-   "icon": "chart",
-   "title_en": "Full network settings",
-   "desc_en": "Home link speed, DNS, MTU, TCP autotuning, RSS, Windows update sharing and metered connection — with an honest explanation of what really limits you: a 400 plan does not become 1000 from settings. One safe fix to the maximum, previous state saved, restore included.",
-   "title_he": "הגדרות רשת מלאות",
-   "desc_he": "מהירות החיבור בבית, DNS, MTU, כוונון TCP, RSS, שיתוף עדכוני Windows וחיבור מוגבל — עם הסבר כן מה באמת מגביל אותך: חבילת 400 לא הופכת ל-1000 מהגדרות. תיקון בטוח אחד למקסימום, המצב הקודם נשמר, ויש שחזור."
   },
   {
    "icon": "gauge",
