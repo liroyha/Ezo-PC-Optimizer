@@ -2,14 +2,14 @@
 
 Official releases, downloads and update notes for **Ezo**, a completely free Windows PC optimization app — **no ads, no upsells, no tracking**.
 
-**Current version: 114.0.0 — 102 free tools.**
+**Current version: 120.0.0 — 104 free tools.**
 
 **Website: [https://ezo.42web.io](https://ezo.42web.io)**
 
 **[Download the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest)**
 
 ## What is Ezo?
-Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 102 free tools in the current release (114.0.0):
+Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 104 free tools in the current release (120.0.0):
 
 - **Live dashboard** — CPU, RAM, every disk and health score with exact numbers
 - **Smart scan with live progress** — see each check, each finding and each fix as it happens
@@ -24,6 +24,14 @@ Ezo helps you keep your Windows PC fast and clean, in plain words anyone underst
 - **Secure local account** — password hashed with PBKDF2-HMAC-SHA256, never stored in plain text
 - **20 languages**, Hebrew and English included, RTL supported
 - **Automatic updates** — Ezo checks this repository and offers new versions in the app
+
+## Free guides (English & Hebrew)
+Plain-word help for common Windows problems — what you can do yourself in Windows, and how Ezo helps. No promised numbers.
+
+- [All guides](https://ezo.42web.io/guides.php)
+- [Why is my PC so slow?](https://ezo.42web.io/guide-slow-pc.php)
+- [CPU at 100%? Find what is using it](https://ezo.42web.io/guide-high-cpu.php)
+- [Slow startup? Make Windows boot faster](https://ezo.42web.io/guide-slow-startup.php)
 
 ## Download
 Download `Ezo-Setup.exe` for Windows 10/11 from [the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest) on this page, or from https://ezo.42web.io (free account). Ezo is completely free. The installer installs Ezo to Program Files and requires administrator approval (UAC), with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install. The installer is not code-signed yet, so Windows SmartScreen may warn on first run; each release lists its SHA-256.
@@ -41,4 +49,3 @@ Tried Ezo? Tell us what breaks on your PC — open an issue here or use the supp
 
 ## Trademarks
 Ezo is not affiliated with, sponsored by, or endorsed by Microsoft, Windows, NVIDIA, or any other company mentioned. All trademarks belong to their owners.
-**Follow Ezo: [TikTok @ezopcapp](https://www.tiktok.com/@ezopcapp) · [YouTube @ezopcapp](https://www.youtube.com/@ezopcapp)**
