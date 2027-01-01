@@ -1,12 +1,18 @@
 {
- "version": "119.0.0",
+ "version": "120.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v119.0.0/Ezo-Setup.exe",
- "size_bytes": 30175393,
- "sha256": "7ffb19aa7213fdd050a41aca664e75a2187f85b3bdebc431dd902e50f83e6d33",
- "notes_en": "Scrollbar fixed: in What is freezing my PC the scrollbar now sits inside the frame with room around the cards, and every scroll area in the app is checked automatically so it does not stick out again Buttons fixed: every button has a clear black border and a fully opaque background. Selected, hover, focus and pressed are clear in dark and light, with no half-transparent wash hiding the text, and pages no longer fade in pale Light mode fixed: dialogs and windows are light in light mode, danger buttons stay readable, switching theme rebuilds the window so no black boxes are left, and the narrow sidebar no longer squeezes buttons into slivers Freeze check is more accurate: every instance of the same app is added together before ranking, so a browser with many small processes is measured as one heavy app Security and accuracy: manual DNS switching no longer claims a saved backup, the duplicate automatic-DNS button was removed, QoS policy names from a backup must match exactly, cleanup only uses the real Windows temp folders, and the download page explains how to check the file hash before running it 104 tools in total, everything free as always — no ads and no paid upgrade",
- "notes_he": "הגלגלת תוקנה: במסך מה תוקע את המחשב הגלגלת יושבת עכשיו בתוך המסגרת עם מקום סביב הכרטיסים, וכל אזורי הגלילה באפליקציה נבדקים אוטומטית כדי שזה לא יקרה שוב הכפתורים תוקנו: לכל כפתור יש מסגרת שחורה ברורה ורקע מלא ואטום. נבחר, מעבר עכבר, פוקוס ולחוץ ברורים בכהה ובהיר, בלי שכבה חצי שקופה שמסתירה את הטקסט, ועמודים כבר לא נכנסים חיוורים מצב בהיר תוקן: חלונות ודיאלוגים בהירים במצב בהיר, כפתורי סכנה קריאים, מעבר ערכה בונה את החלון מחדש בלי קופסאות שחורות, והסרגל הצר כבר לא מועך כפתורים בדיקת התקיעה מדויקת יותר: כל המופעים של אותה אפליקציה נסכמים לפני הדירוג, אז דפדפן עם הרבה תהליכים קטנים נמדד כאפליקציה כבדה אחת אבטחה ודיוק: החלפת DNS ידנית כבר לא טוענת שיש גיבוי שמור, כפתור ה-DNS האוטומטי הכפול הוסר, שמות מדיניות QoS מגיבוי חייבים להתאים בדיוק, ניקוי משתמש רק בתיקיות הזמניות האמיתיות של Windows, ועמוד ההורדה מסביר איך לבדוק את חתימת הקובץ לפני ההרצה 104 כלים בסך הכול, הכול חינם כמו תמיד — בלי פרסומות ובלי שדרוג בתשלום",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v120.0.0/Ezo-Setup.exe",
+ "size_bytes": 30171760,
+ "sha256": "ca0d957c6be5e29fbcc36547b7f523799dff0af91aaac1e9d9c43ba1cb6e9e58",
+ "notes_en": "Agents kept going, ruthless: a user checking button by button, a hacker checking security, a comparison with similar sites, and a network accuracy check. What they found is fixed. Response time under load is accurate now: only samples taken while the download was really running count, as a median. If the download failed or there are too few samples, it says unknown. Manual DNS switching saves the previous state first, checks every adapter, and verifies by reading back. Restore brings back exactly the previous state. Sign-in errors always show, tables are not cut at the edge, the selected row is readable, and 130% text applies to the main buttons. 104 tools, all free.",
+ "notes_he": "הסוכנים המשיכו בלי רחמים: משתמש שבדק כפתור־כפתור, האקר שבדק אבטחה, השוואה לאתרים דומים ובדיקת דיוק רשת. מה שהם מצאו תוקן. זמן תגובה בעומס מדויק: רק דגימות מהזמן שההורדה באמת רצה נספרות, בחציון. אם ההורדה נכשלה או שאין מספיק דגימות, כתוב לא ידוע. החלפת DNS ידנית שומרת את המצב הקודם, בודקת כל מתאם ומאומתת בקריאה חוזרת. שחזור מחזיר את המצב הקודם בדיוק. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, שורה נבחרת קריאה, וטקסט 130% גם בכפתורים הראשיים. 104 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "120.0.0",
+   "date": "2027-01-01",
+   "notes_en": "Agents kept going, ruthless: a user checking button by button, a hacker checking security, a comparison with similar sites, and a network accuracy check. What they found is fixed. Response time under load is accurate now: only samples taken while the download was really running count, as a median. If the download failed or there are too few samples, it says unknown. Manual DNS switching saves the previous state first, checks every adapter, and verifies by reading back. Restore brings back exactly the previous state. Sign-in errors always show, tables are not cut at the edge, the selected row is readable, and 130% text applies to the main buttons. 104 tools, all free.",
+   "notes_he": "הסוכנים המשיכו בלי רחמים: משתמש שבדק כפתור־כפתור, האקר שבדק אבטחה, השוואה לאתרים דומים ובדיקת דיוק רשת. מה שהם מצאו תוקן. זמן תגובה בעומס מדויק: רק דגימות מהזמן שההורדה באמת רצה נספרות, בחציון. אם ההורדה נכשלה או שאין מספיק דגימות, כתוב לא ידוע. החלפת DNS ידנית שומרת את המצב הקודם, בודקת כל מתאם ומאומתת בקריאה חוזרת. שחזור מחזיר את המצב הקודם בדיוק. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, שורה נבחרת קריאה, וטקסט 130% גם בכפתורים הראשיים. 104 כלים, הכול חינם."
+  },
   {
    "version": "119.0.0",
    "date": "2027-01-01",
@@ -449,6 +455,14 @@
   {
    "icon": "scan",
    "new": true,
+   "title_en": "Agents kept going — everything checked again",
+   "desc_en": "A user agent checked button by button, a hacker agent checked security, and network numbers were checked for accuracy. Response time under load now counts only samples taken while the download really ran. Manual DNS saves the previous state first and verifies by reading back. Sign-in errors always show, tables are not cut at the edge, and the download button says plainly that a free account is needed. 104 tools, all free.",
+   "title_he": "הסוכנים המשיכו — הכול נבדק שוב",
+   "desc_he": "סוכן משתמש בדק כפתור־כפתור, סוכן האקר בדק אבטחה, ומספרי הרשת נבדקו לדיוק. זמן תגובה בעומס סופר רק דגימות מהזמן שההורדה באמת רצה. החלפת DNS ידנית שומרת את המצב הקודם ומאומתת בקריאה חוזרת. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, וכפתור ההורדה אומר בפשטות שצריך חשבון חינם. 104 כלים, הכול חינם."
+  },
+  {
+   "icon": "scan",
+   "new": false,
    "title_en": "Scrollbar and buttons fixed",
    "desc_en": "The scrollbar in What is freezing my PC now sits inside the frame with room around the cards, and every scroll area in the app is checked automatically. Buttons have a clear black border and a fully opaque background — selected, hover, focus and pressed are clear in dark and light, with no half-transparent wash over the text. The freeze check also adds up every instance of the same app, so a browser with many small processes is measured as one heavy app. 104 tools, all free.",
    "title_he": "הגלגלת והכפתורים תוקנו",
