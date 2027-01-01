@@ -1,12 +1,18 @@
 {
- "version": "121.0.0",
+ "version": "122.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v121.0.0/Ezo-Setup.exe",
- "size_bytes": 30181608,
- "sha256": "3cb97ca0db946c527579a3609d7a5131cffb7fdae4d4972e461433ece9cd463e",
- "notes_en": "The scrollbar is inside the frame, really this time. We found why it looked outside: its square track touched the frame's rounded corner, and the progress log added a second nested scrollbar with an empty dark box. Every scroll area now sits in a frame with a clear gap, the track and handle are inset from the ends, and the log has no scrollbar of its own. Every screen: pages, What is freezing my PC, sign-in, tables and lists, Hebrew and English, dark and light. The agents kept going: a DNS server that answered only once in three tries is no longer marked fastest, the manual DNS backup is validated before restore, and the site connection expires after a long unused period instead of living forever. 104 tools, all free.",
- "notes_he": "הגלגלת בתוך המסגרת, באמת הפעם. מצאנו למה היא נראתה בחוץ: המסלול המרובע שלה נגע בעקומת הפינה המעוגלת, ויומן ההתקדמות הוסיף גלגלת שנייה מקוננת עם קופסה כהה ריקה. עכשיו כל אזור גלילה יושב בתוך מסגרת עם מרווח ברור, המסלול והידית נכנסים פנימה מהקצוות, וליומן אין גלגלת משלו. זה בכל המסכים: עמודים, מה תוקע את המחשב, כניסה, טבלאות ורשימות, בעברית ובאנגלית, כהה ובהיר. הסוכנים המשיכו: שרת DNS שענה רק פעם אחת מתוך שלוש כבר לא מסומן כהכי מהיר, גיבוי DNS ידני נבדק לפני שחזור, והחיבור לאתר מתבטל אחרי תקופה ארוכה בלי שימוש במקום לחיות לנצח. 104 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v122.0.0/Ezo-Setup.exe",
+ "size_bytes": 30170785,
+ "sha256": "f3461f70e3f92825ec915140609e0bc8e48bc852372134af2b4f0a7ac2f748db",
+ "notes_en": "Accessibility and legal clarity: 100/115/130% text, black-and-white high contrast, strong keyboard focus, reduced motion, keyboard shortcuts and screen-reader names in the app. The website adds an accessibility statement, necessary-only cookie notice/preferences, clearer privacy/terms/licenses in Hebrew and English, age and parent/guardian permission at registration, and plain backup/restore warnings with no speed, FPS or no-ban promises. 104 tools, all free.",
+ "notes_he": "נגישות ובהירות משפטית: טקסט 100/115/130%, ניגודיות גבוהה שחור־לבן, מסגרת מיקוד חזקה למקלדת, הפחתת תנועה, קיצורי מקלדת ושמות לקורא מסך באפליקציה. באתר נוספו הצהרת נגישות, הודעת/העדפות עוגיות הכרחיות בלבד, פרטיות/תנאים/רישיונות ברורים בעברית ובאנגלית, אישור גיל והורה/אפוטרופוס בהרשמה, ואזהרות גיבוי/שחזור פשוטות בלי הבטחות מהירות, FPS או היעדר באן. 104 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "122.0.0",
+   "date": "2027-01-01",
+   "notes_en": "Accessibility and legal clarity: 100/115/130% text, black-and-white high contrast, strong keyboard focus, reduced motion, keyboard shortcuts and screen-reader names in the app. The website adds an accessibility statement, necessary-only cookie notice/preferences, clearer privacy/terms/licenses in Hebrew and English, age and parent/guardian permission at registration, and plain backup/restore warnings with no speed, FPS or no-ban promises. 104 tools, all free.",
+   "notes_he": "נגישות ובהירות משפטית: טקסט 100/115/130%, ניגודיות גבוהה שחור־לבן, מסגרת מיקוד חזקה למקלדת, הפחתת תנועה, קיצורי מקלדת ושמות לקורא מסך באפליקציה. באתר נוספו הצהרת נגישות, הודעת/העדפות עוגיות הכרחיות בלבד, פרטיות/תנאים/רישיונות ברורים בעברית ובאנגלית, אישור גיל והורה/אפוטרופוס בהרשמה, ואזהרות גיבוי/שחזור פשוטות בלי הבטחות מהירות, FPS או היעדר באן. 104 כלים, הכול חינם."
+  },
   {
    "version": "121.0.0",
    "date": "2027-01-01",
