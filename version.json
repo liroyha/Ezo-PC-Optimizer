@@ -1,12 +1,18 @@
 {
- "version": "123.0.0",
+ "version": "124.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v123.0.0/Ezo-Setup.exe",
- "size_bytes": 30171644,
- "sha256": "6129bc7aeaf116b7d375ec40742a5e46a179fa8815a4dbd72abc565e2878a55c",
- "notes_en": "Update email fixed: Gmail flagged it as dangerous. It now sends only from Ezo's verified mailbox (no unauthenticated fallback from the website), with matching plain-text and HTML, one website link, aligned headers, and at most one update email a day about the newest version. 104 tools, all free.",
- "notes_he": "מייל העדכונים תוקן: Gmail סימן אותו כמסוכן. עכשיו הוא נשלח רק מהתיבה המאומתת של Ezo (בלי שליחה לא מאומתת מהאתר), עם טקסט רגיל ו-HTML תואם, קישור אחד לאתר, כותרות מיושרות, ועד מייל עדכון אחד ביום על הגרסה החדשה ביותר. 104 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v124.0.0/Ezo-Setup.exe",
+ "size_bytes": 30191522,
+ "sha256": "f69dc688590d8fc3fadb5a747104dcd5bc2eca7c1ca4e34069319745da733a0a",
+ "notes_en": "Cookies fixed: only Yes or No, two equal buttons, no advertising and no tracking. Choosing No adds no optional cookies; the choice is saved and can be changed from Cookies in the footer. Ruthless user agents checked every button and tool: high-contrast light mode, login fields, navigation at 130% text, tools search and Ctrl+K tools, accent contrast, freeze close-apps, network/profile/performance restore safety, backup validation, complete cleanup confirmation, and false-clean probes were fixed. 104 tools, all free.",
+ "notes_he": "העוגיות תוקנו: רק כן או לא, שני כפתורים שווים, בלי פרסום ובלי מעקב. בחירה בלא לא מוסיפה עוגיות לא הכרחיות; הבחירה נשמרת ואפשר לשנות אותה מ״עוגיות״ בתחתית האתר. סוכני משתמשים בדקו בלי רחמים כל כפתור וכלי: ניגודיות גבוהה במצב בהיר, שדות כניסה, תפריט בטקסט 130%, חיפוש כלים וכלים ב־Ctrl+K, ניגודיות צבע, סגירת אפליקציות בתקיעה, שחזור רשת/פרופיל/ביצועים בטוח, אימות גיבויים, אישור ניקוי מלא ובדיקות שלא אומרות נקי כשלא ידוע תוקנו. 104 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "124.0.0",
+   "date": "2027-01-01",
+   "notes_en": "Cookies fixed: only Yes or No, two equal buttons, no advertising and no tracking. Choosing No adds no optional cookies; the choice is saved and can be changed from Cookies in the footer. Ruthless user agents checked every button and tool: high-contrast light mode, login fields, navigation at 130% text, tools search and Ctrl+K tools, accent contrast, freeze close-apps, network/profile/performance restore safety, backup validation, complete cleanup confirmation, and false-clean probes were fixed. 104 tools, all free.",
+   "notes_he": "העוגיות תוקנו: רק כן או לא, שני כפתורים שווים, בלי פרסום ובלי מעקב. בחירה בלא לא מוסיפה עוגיות לא הכרחיות; הבחירה נשמרת ואפשר לשנות אותה מ״עוגיות״ בתחתית האתר. סוכני משתמשים בדקו בלי רחמים כל כפתור וכלי: ניגודיות גבוהה במצב בהיר, שדות כניסה, תפריט בטקסט 130%, חיפוש כלים וכלים ב־Ctrl+K, ניגודיות צבע, סגירת אפליקציות בתקיעה, שחזור רשת/פרופיל/ביצועים בטוח, אימות גיבויים, אישור ניקוי מלא ובדיקות שלא אומרות נקי כשלא ידוע תוקנו. 104 כלים, הכול חינם."
+  },
   {
    "version": "123.0.0",
    "date": "2027-01-01",
