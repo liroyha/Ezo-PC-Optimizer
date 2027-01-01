@@ -1,12 +1,18 @@
 {
- "version": "120.0.0",
+ "version": "121.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v120.0.0/Ezo-Setup.exe",
- "size_bytes": 30171760,
- "sha256": "ca0d957c6be5e29fbcc36547b7f523799dff0af91aaac1e9d9c43ba1cb6e9e58",
- "notes_en": "Agents kept going, ruthless: a user checking button by button, a hacker checking security, a comparison with similar sites, and a network accuracy check. What they found is fixed. Response time under load is accurate now: only samples taken while the download was really running count, as a median. If the download failed or there are too few samples, it says unknown. Manual DNS switching saves the previous state first, checks every adapter, and verifies by reading back. Restore brings back exactly the previous state. Sign-in errors always show, tables are not cut at the edge, the selected row is readable, and 130% text applies to the main buttons. 104 tools, all free.",
- "notes_he": "הסוכנים המשיכו בלי רחמים: משתמש שבדק כפתור־כפתור, האקר שבדק אבטחה, השוואה לאתרים דומים ובדיקת דיוק רשת. מה שהם מצאו תוקן. זמן תגובה בעומס מדויק: רק דגימות מהזמן שההורדה באמת רצה נספרות, בחציון. אם ההורדה נכשלה או שאין מספיק דגימות, כתוב לא ידוע. החלפת DNS ידנית שומרת את המצב הקודם, בודקת כל מתאם ומאומתת בקריאה חוזרת. שחזור מחזיר את המצב הקודם בדיוק. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, שורה נבחרת קריאה, וטקסט 130% גם בכפתורים הראשיים. 104 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v121.0.0/Ezo-Setup.exe",
+ "size_bytes": 30181608,
+ "sha256": "3cb97ca0db946c527579a3609d7a5131cffb7fdae4d4972e461433ece9cd463e",
+ "notes_en": "The scrollbar is inside the frame, really this time. We found why it looked outside: its square track touched the frame's rounded corner, and the progress log added a second nested scrollbar with an empty dark box. Every scroll area now sits in a frame with a clear gap, the track and handle are inset from the ends, and the log has no scrollbar of its own. Every screen: pages, What is freezing my PC, sign-in, tables and lists, Hebrew and English, dark and light. The agents kept going: a DNS server that answered only once in three tries is no longer marked fastest, the manual DNS backup is validated before restore, and the site connection expires after a long unused period instead of living forever. 104 tools, all free.",
+ "notes_he": "הגלגלת בתוך המסגרת, באמת הפעם. מצאנו למה היא נראתה בחוץ: המסלול המרובע שלה נגע בעקומת הפינה המעוגלת, ויומן ההתקדמות הוסיף גלגלת שנייה מקוננת עם קופסה כהה ריקה. עכשיו כל אזור גלילה יושב בתוך מסגרת עם מרווח ברור, המסלול והידית נכנסים פנימה מהקצוות, וליומן אין גלגלת משלו. זה בכל המסכים: עמודים, מה תוקע את המחשב, כניסה, טבלאות ורשימות, בעברית ובאנגלית, כהה ובהיר. הסוכנים המשיכו: שרת DNS שענה רק פעם אחת מתוך שלוש כבר לא מסומן כהכי מהיר, גיבוי DNS ידני נבדק לפני שחזור, והחיבור לאתר מתבטל אחרי תקופה ארוכה בלי שימוש במקום לחיות לנצח. 104 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "121.0.0",
+   "date": "2027-01-01",
+   "notes_en": "The scrollbar is inside the frame, really this time. We found why it looked outside: its square track touched the frame's rounded corner, and the progress log added a second nested scrollbar with an empty dark box. Every scroll area now sits in a frame with a clear gap, the track and handle are inset from the ends, and the log has no scrollbar of its own. Every screen: pages, What is freezing my PC, sign-in, tables and lists, Hebrew and English, dark and light. The agents kept going: a DNS server that answered only once in three tries is no longer marked fastest, the manual DNS backup is validated before restore, and the site connection expires after a long unused period instead of living forever. 104 tools, all free.",
+   "notes_he": "הגלגלת בתוך המסגרת, באמת הפעם. מצאנו למה היא נראתה בחוץ: המסלול המרובע שלה נגע בעקומת הפינה המעוגלת, ויומן ההתקדמות הוסיף גלגלת שנייה מקוננת עם קופסה כהה ריקה. עכשיו כל אזור גלילה יושב בתוך מסגרת עם מרווח ברור, המסלול והידית נכנסים פנימה מהקצוות, וליומן אין גלגלת משלו. זה בכל המסכים: עמודים, מה תוקע את המחשב, כניסה, טבלאות ורשימות, בעברית ובאנגלית, כהה ובהיר. הסוכנים המשיכו: שרת DNS שענה רק פעם אחת מתוך שלוש כבר לא מסומן כהכי מהיר, גיבוי DNS ידני נבדק לפני שחזור, והחיבור לאתר מתבטל אחרי תקופה ארוכה בלי שימוש במקום לחיות לנצח. 104 כלים, הכול חינם."
+  },
   {
    "version": "120.0.0",
    "date": "2027-01-01",
@@ -455,6 +461,13 @@
   {
    "icon": "scan",
    "new": true,
+   "title_en": "Scrollbar inside the frame — really fixed",
+   "desc_en": "The square track touched the frame's rounded corner and the progress log added a second nested scrollbar. Now every scroll area sits in a frame with a clear gap, track and handle inset from the ends, and the log has no bar of its own.",
+   "title_he": "הגלגלת בתוך המסגרת — תוקן באמת",
+   "desc_he": "המסלול המרובע נגע בעקומת הפינה המעוגלת ויומן ההתקדמות הוסיף גלגלת שנייה. עכשיו כל אזור גלילה בתוך מסגרת עם מרווח ברור, המסלול והידית בפנים, וליומן אין גלגלת משלו."
+  },
+  {
+   "icon": "scan",
    "title_en": "Agents kept going — everything checked again",
    "desc_en": "A user agent checked button by button, a hacker agent checked security, and network numbers were checked for accuracy. Response time under load now counts only samples taken while the download really ran. Manual DNS saves the previous state first and verifies by reading back. Sign-in errors always show, tables are not cut at the edge, and the download button says plainly that a free account is needed. 104 tools, all free.",
    "title_he": "הסוכנים המשיכו — הכול נבדק שוב",
@@ -462,7 +475,6 @@
   },
   {
    "icon": "scan",
-   "new": false,
    "title_en": "Scrollbar and buttons fixed",
    "desc_en": "The scrollbar in What is freezing my PC now sits inside the frame with room around the cards, and every scroll area in the app is checked automatically. Buttons have a clear black border and a fully opaque background — selected, hover, focus and pressed are clear in dark and light, with no half-transparent wash over the text. The freeze check also adds up every instance of the same app, so a browser with many small processes is measured as one heavy app. 104 tools, all free.",
    "title_he": "הגלגלת והכפתורים תוקנו",
@@ -470,7 +482,6 @@
   },
   {
    "icon": "wifi",
-   "new": false,
    "title_en": "How good is my internet",
    "desc_en": "A new check in Tools measures download and upload with several connections at once, response time, median and almost-slowest (p95), stability, loss, and response time while the network is busy — with a plain grade. A 400 plan stays about 400; the point is seeing your real numbers, not a promise. 104 tools in total.",
    "title_he": "איכות האינטרנט שלי",
@@ -478,7 +489,6 @@
   },
   {
    "icon": "wifi",
-   "new": false,
    "title_en": "Why is the internet not working",
    "desc_en": "New free tool: a layer-by-layer check in plain words — network connection, address from the router, the router at home, website names, and the internet itself. The first broken layer is named with one simple thing to try first. Check only: nothing is changed, restarted or closed, no addresses shown, and anything that cannot be checked says unknown. All free.",
    "title_he": "למה האינטרנט לא עובד",
@@ -486,7 +496,6 @@
   },
   {
    "icon": "wifi",
-   "new": false,
    "title_en": "Internet to the maximum, verified",
    "desc_en": "The one-click maximum now also turns on TCP ECN and timestamps, BBR2 congestion control if Windows supports it, global RSS/RSC, and advanced adapter settings at the driver maximum — power saving off, biggest buffers and RSS queues, flow control, automatic speed. Windows network throttling turns off and the QoS reserve is released. MTU and IPv6 are checked and reported, never changed. The main settings are read back after applying, the previous state is saved so you can restore it, and an optional Fast response for games button sends small packets immediately. Honest limit: a 400 plan stays about 400. Game Booster closes only heavy background apps listed in the confirmation, sets game priority, strong GPU, fullscreen-optimization off per game, Game Mode, GPU scheduling, windowed-game optimizations and game network priority — load measured before and after, no invented FPS, no injection. All free.",
    "title_he": "אינטרנט למקסימום, מאומת",
@@ -494,7 +503,6 @@
   },
   {
    "icon": "rocket",
-   "new": false,
    "title_en": "Starts by itself in the background",
    "desc_en": "Turn it on in Settings and Ezo opens by itself in the background at every PC startup, by the clock with no window stealing focus. It applies only light safe reversible performance improvements, never deletes files or closes apps. Turn the switch off and automatic startup is removed.",
    "title_he": "נפתחת לבד ברקע",
@@ -502,7 +510,6 @@
   },
   {
    "icon": "shield",
-   "new": false,
    "title_en": "Who is using your camera or microphone now",
    "desc_en": "New free tool: see which app is using your camera or microphone right now, and when the last use was if Windows recorded it — no full file paths, nothing closed, and anything Windows did not record says unknown. All free.",
    "title_he": "מי משתמש במצלמה או במיקרופון עכשיו",
@@ -510,7 +517,6 @@
   },
   {
    "icon": "wifi",
-   "new": false,
    "title_en": "Which apps are online now",
    "desc_en": "New free tool: see which apps are connected to the internet right now and how many open connections each one has — no server addresses, nothing closed, and anything Windows does not reveal without administrator rights says unknown. All free.",
    "title_he": "אילו אפליקציות מחוברות עכשיו",
@@ -518,7 +524,6 @@
   },
   {
    "icon": "scan",
-   "new": false,
    "title_en": "What is freezing my PC?",
    "desc_en": "One big Check button on the Tools page and dashboard really measures what is sticking your PC: heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded. Plain words, a severity per finding, unmeasured says unknown — no invented numbers. All free.",
    "title_he": "מה תוקע את המחשב?",
@@ -526,7 +531,6 @@
   },
   {
    "icon": "gamepad",
-   "new": false,
    "title_en": "Game Booster — real games only",
    "desc_en": "Game Booster lists real games it finds on your PC, not random apps or programs that are not games. Pick a game, choose Quiet, Balanced or Max performance, and press Boost only. Boost creates a readable EZO.txt profile in the game folder after you confirm the exact path; the file alone does not improve performance. Online and anti-cheat games show a clear ban warning — no ban-free promise. Restore puts your settings back, and Ezo does not promise a specific FPS number.",
    "title_he": "Game Booster — רק משחקים אמיתיים",
@@ -534,7 +538,6 @@
   },
   {
    "icon": "trash",
-   "new": false,
    "title_en": "Installed apps — bulk uninstall review",
    "desc_en": "Every installed app in one list. Mark the ones you no longer use, review the full list first, and only then uninstall — nothing is removed until you confirm the review. Free, like everything in Ezo.",
    "title_he": "אפליקציות מותקנות — הסרה קבוצתית עם בדיקה",
@@ -542,7 +545,6 @@
   },
   {
    "icon": "refresh",
-   "new": false,
    "title_en": "Software updates via winget",
    "desc_en": "Ezo checks winget for newer versions of your installed programs and shows what can be updated before anything runs. You pick what updates — no silent installs, and no paid tier.",
    "title_he": "עדכוני תוכנות דרך winget",
@@ -550,7 +552,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "Crash history in plain words",
    "desc_en": "What crashed, when, and how often — the crash history Windows already recorded, explained in plain words instead of error codes. Check only, nothing is changed.",
    "title_he": "היסטוריית קריסות בשפה פשוטה",
@@ -558,7 +559,6 @@
   },
   {
    "icon": "shield",
-   "new": false,
    "title_en": "Defender quick scan",
    "desc_en": "Start a Microsoft Defender quick scan from inside Ezo and see the result in plain words. Ezo is not antivirus software and never turns Defender off — it just saves you digging through settings.",
    "title_he": "סריקה מהירה של Defender",
@@ -566,7 +566,6 @@
   },
   {
    "icon": "sliders",
-   "new": false,
    "title_en": "Privacy switches",
    "desc_en": "Windows privacy settings as plain switches, each one explaining what it changes before you flip it. Nothing changes until you choose, and every switch here is free.",
    "title_he": "מתגי פרטיות",
@@ -574,7 +573,6 @@
   },
   {
    "icon": "gauge",
-   "new": false,
    "title_en": "Dashboard",
    "desc_en": "CPU, RAM and disk in real time, a health score out of 100, live charts and your hardware at a glance. Start here to see what is actually slow.",
    "title_he": "דשבורד",
@@ -582,7 +580,6 @@
   },
   {
    "icon": "scan",
-   "new": false,
    "title_en": "Smart scan",
    "desc_en": "One scan checks the usual causes of a slow PC — a full disk, heavy startup, old drivers, pending updates — and puts a fix button next to each finding.",
    "title_he": "סריקה חכמה",
@@ -590,7 +587,6 @@
   },
   {
    "icon": "trash",
-   "new": false,
    "title_en": "Deep clean",
    "desc_en": "Temp files, old downloads, recycle bin and big folders, with sizes shown first. Clear checkboxes, a live size counter, and nothing deletes until you confirm.",
    "title_he": "ניקוי עמוק",
@@ -598,7 +594,6 @@
   },
   {
    "icon": "trash",
-   "new": false,
    "title_en": "Caches",
    "desc_en": "Browser, app and Windows caches listed with their sizes, so you can clear the big ones and keep the rest. Apps may rebuild their cache afterwards — that is normal.",
    "title_he": "מטמונים",
@@ -606,7 +601,6 @@
   },
   {
    "icon": "gamepad",
-   "new": false,
    "title_en": "Gaming mode",
    "desc_en": "Pick the background apps to close before you play, then bring everything back when you finish. Your picks are remembered. No FPS promises — just fewer things competing with your game.",
    "title_he": "מצב גיימינג",
@@ -614,7 +608,6 @@
   },
   {
    "icon": "rocket",
-   "new": false,
    "title_en": "Startup and processes",
    "desc_en": "Everything that starts with Windows, with on/off switches and its impact shown. Plus who uses the most memory right now — mark several, see the total, close with one confirmation.",
    "title_he": "הפעלה ותהליכים",
@@ -622,7 +615,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "RAM",
    "desc_en": "See how much memory is used, by what, and what is filling it up over time. Close the apps you choose — Ezo does not pretend a button can create more RAM.",
    "title_he": "זיכרון RAM",
@@ -630,7 +622,6 @@
   },
   {
    "icon": "disk",
-   "new": false,
    "title_en": "Disk and SSD",
    "desc_en": "Free space, SMART health where the drive reports it, and a visual map of what takes room, so the 40 GB folder stops hiding. Works for SSD and hard drives.",
    "title_he": "דיסק ו-SSD",
@@ -638,7 +629,6 @@
   },
   {
    "icon": "wrench",
-   "new": false,
    "title_en": "Drivers",
    "desc_en": "Every driver on the PC, searchable, with its age shown. Ezo checks Windows Update for newer drivers and never installs one behind your back.",
    "title_he": "דרייברים",
@@ -646,7 +636,6 @@
   },
   {
    "icon": "refresh",
-   "new": false,
    "title_en": "Updates",
    "desc_en": "Windows and security updates through Windows Update itself, with history. Ezo shows what is waiting and installs only when you say so.",
    "title_he": "עדכונים",
@@ -654,7 +643,6 @@
   },
   {
    "icon": "wifi",
-   "new": false,
    "title_en": "Network and DNS",
    "desc_en": "Ping and connection details, DNS switching to public resolvers (back to automatic in one click), and a DNS cache flush. Faster DNS can help pages start loading; it does not change your internet speed.",
    "title_he": "רשת ו-DNS",
@@ -662,7 +650,6 @@
   },
   {
    "icon": "sliders",
-   "new": false,
    "title_en": "Services and tasks",
    "desc_en": "Windows services and scheduled tasks in plain words, with safe on/off switches. Critical ones are protected: Ezo refuses to stop what Windows needs.",
    "title_he": "שירותים ומשימות",
@@ -670,7 +657,6 @@
   },
   {
    "icon": "sliders",
-   "new": false,
    "title_en": "Power and battery",
    "desc_en": "Power plan, sleep and screen settings in one place, with your previous settings saved so you can switch back. On laptops, battery information is shown where Windows reports it.",
    "title_he": "חשמל וסוללה",
@@ -678,7 +664,6 @@
   },
   {
    "icon": "disk",
-   "new": false,
    "title_en": "Duplicate files",
    "desc_en": "Finds groups of duplicate files and shows how much space the extra copies take. You choose which copy stays — nothing is deleted on its own.",
    "title_he": "קבצים כפולים",
@@ -686,7 +671,6 @@
   },
   {
    "icon": "gauge",
-   "new": false,
    "title_en": "Temperatures",
    "desc_en": "CPU and GPU temperatures where your hardware exposes sensors, shown plainly next to the load. If a sensor is not available, Ezo says so instead of guessing.",
    "title_he": "טמפרטורות",
@@ -694,7 +678,6 @@
   },
   {
    "icon": "sliders",
-   "new": false,
    "title_en": "Profiles",
    "desc_en": "Save your choices — gaming, work, quiet, or your own mix — as a profile and apply it in one click. Switching back restores the previous settings.",
    "title_he": "פרופילים",
@@ -702,7 +685,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "Benchmark",
    "desc_en": "CPU, RAM and disk measured on your PC, scored 0 to 1000. Run it before and after a change and see the real difference, not a promise.",
    "title_he": "Benchmark",
@@ -710,7 +692,6 @@
   },
   {
    "icon": "shield",
-   "new": false,
    "title_en": "Your account in the app",
    "desc_en": "Log in with your ezo.42web.io website account, or a local account offline. Your account survives updates and reinstalls.",
    "title_he": "החשבון שלך באפליקציה",
@@ -718,7 +699,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "My RAM sticks",
    "desc_en": "How many RAM sticks are in your PC, the size and speed of each one, and how many slots are free to add more memory — in plain words. Check only, nothing is changed.",
    "title_he": "כרטיסי הזיכרון שלי",
@@ -726,7 +706,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "Live progress",
    "desc_en": "Smart scan and fixes show in real time what is being checked, what was found, what is being fixed and when it is done — with a progress bar and live log, so you can see it really works.",
    "title_he": "התקדמות חיה",
@@ -734,7 +713,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "What's connected (USB)",
    "desc_en": "Every USB device connected right now — mouse, keyboard, headset, controller — in plain words, and any device Windows says has a problem is marked first with a simple tip. Check only, nothing is changed.",
    "title_he": "מה מחובר למחשב (USB)",
@@ -742,7 +720,6 @@
   },
   {
    "icon": "chart",
-   "new": false,
    "title_en": "My graphics card",
    "desc_en": "Your graphics card name, how much video memory it has, the driver version and date, and a simple tip if the driver is over a year old. Check only, nothing is changed.",
    "title_he": "כרטיס המסך שלי",
@@ -750,7 +727,6 @@
   },
   {
    "icon": "gauge",
-   "new": false,
    "title_en": "My processor",
    "desc_en": "Your processor name, how many physical cores and threads it has, its maximum speed and cache size — in plain words: more cores means more things at the same time. Check only, nothing is changed.",
    "title_he": "המעבד שלי",
@@ -758,19 +734,10 @@
   },
   {
    "icon": "gauge",
-   "new": false,
    "title_en": "How long your PC takes to turn on",
    "desc_en": "The last turn-on and the average of the recent ones, exactly as Windows recorded them — in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed.",
    "title_he": "כמה זמן לוקח למחשב להידלק",
    "desc_he": "ההדלקה האחרונה והממוצע של האחרונות, בדיוק כמו ש-Windows רשם — בשפה פשוטה: מהיר, רגיל או איטי, ומה לבדוק אם איטי. רק בדיקה, כלום לא משתנה."
-  },
-  {
-   "icon": "chart",
-   "new": false,
-   "title_en": "My motherboard",
-   "desc_en": "Your motherboard maker and model, plus the BIOS version and date — in plain words: the board everything connects to. The version and date help you check if a newer BIOS exists. Check only, nothing is changed.",
-   "title_he": "לוח האם שלי",
-   "desc_he": "יצרן ודגם לוח האם, וגם גרסת ה-BIOS והתאריך שלה — בשפה פשוטה: הלוח שכל החלקים מתחברים אליו. הגרסה והתאריך עוזרים לבדוק אם יצא BIOS חדש יותר. רק בדיקה, כלום לא משתנה."
   }
  ],
  "tools": [
