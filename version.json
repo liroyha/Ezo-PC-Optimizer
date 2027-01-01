@@ -1,12 +1,18 @@
 {
- "version": "113.0.0",
+ "version": "114.0.0",
  "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v113.0.0/Ezo-Setup.exe",
- "size_bytes": 30127576,
- "sha256": "e9135b43ef53890c4054c5fb6b7c98f875e9dfb3f907e6ee8decff9fd5045007",
- "notes_en": "New free tool: which apps are connected to the internet now — app name and open-connection count, no server addresses, nothing closed, unknown when Windows does not reveal the name. Restore/security fixes: backups survive restart and language change, restore keeps its backup until it succeeds, the measurement cannot hang, two-step verification is not cancelled by automatic sign-in. 101 tools, everything free.",
- "notes_he": "כלי חינמי חדש: אילו אפליקציות מחוברות לאינטרנט עכשיו — שם האפליקציה ומספר החיבורים הפתוחים, בלי כתובות של שרתים, בלי לסגור כלום, ולא ידוע כש-Windows לא חושף את השם. תיקוני שחזור ואבטחה: גיבויים שורדים הפעלה מחדש ושינוי שפה, שחזור שומר את הגיבוי עד שהצליח, המדידה לא נתקעת, ואימות דו-שלבי לא מתבטל בכניסה אוטומטית. 101 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v114.0.0/Ezo-Setup.exe",
+ "size_bytes": 30150730,
+ "sha256": "903b69744d603cdbabf88c20ff16f947eed605052e27cdf78d1e129e80976fa7",
+ "notes_en": "New free tool: who is using your camera or microphone now — which app is using them right now and when the last use was if Windows recorded it, no full file paths, nothing closed, unknown when Windows did not record it. On the site, pad.xml for download directories is available again and updated, with two new guides. 102 tools, everything free.",
+ "notes_he": "כלי חינמי חדש: מי משתמש במצלמה או במיקרופון עכשיו — איזו אפליקציה משתמשת בהם ברגע זה ומתי היה השימוש האחרון אם Windows רשם אותו, בלי נתיבים מלאים, בלי לסגור כלום, ולא ידוע כש-Windows לא רשם. באתר, קובץ pad.xml לאתרי הורדות חוזר להיות זמין ומעודכן, עם שני מדריכים חדשים. 102 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "114.0.0",
+   "date": "2027-01-01",
+   "notes_en": "New free tool: who is using your camera or microphone now — which app is using them right now and when the last use was if Windows recorded it, no full file paths, nothing closed, unknown when Windows did not record it. On the site, pad.xml for download directories is available again and updated, with two new guides. 102 tools, everything free.",
+   "notes_he": "כלי חינמי חדש: מי משתמש במצלמה או במיקרופון עכשיו — איזו אפליקציה משתמשת בהם ברגע זה ומתי היה השימוש האחרון אם Windows רשם אותו, בלי נתיבים מלאים, בלי לסגור כלום, ולא ידוע כש-Windows לא רשם. באתר, קובץ pad.xml לאתרי הורדות חוזר להיות זמין ומעודכן, עם שני מדריכים חדשים. 102 כלים, הכול חינם."
+  },
   {
    "version": "113.0.0",
    "date": "2027-01-01",
@@ -411,8 +417,15 @@
  ],
  "features": [
   {
-   "icon": "wifi",
+   "icon": "shield",
    "new": true,
+   "title_en": "Who is using your camera or microphone now",
+   "desc_en": "New free tool: see which app is using your camera or microphone right now, and when the last use was if Windows recorded it — no full file paths, nothing closed, and anything Windows did not record says unknown. 102 tools, all free.",
+   "title_he": "מי משתמש במצלמה או במיקרופון עכשיו",
+   "desc_he": "כלי חינמי חדש: רואים איזו אפליקציה משתמשת במצלמה או במיקרופון עכשיו, ומתי היה השימוש האחרון אם Windows רשם אותו — בלי נתיבים מלאים, בלי לסגור כלום, ומה ש-Windows לא רשם כתוב כלא ידוע. 102 כלים, הכול חינם."
+  },
+  {
+   "icon": "wifi",
    "title_en": "Which apps are online now",
    "desc_en": "New free tool: see which apps are connected to the internet right now and how many open connections each one has — no server addresses, nothing closed, and anything Windows does not reveal without administrator rights says unknown. 101 tools, all free.",
    "title_he": "אילו אפליקציות מחוברות עכשיו",
