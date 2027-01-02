@@ -2,14 +2,14 @@
 
 Official releases, downloads and update notes for **Ezo**, a completely free Windows PC optimization app — **no ads, no upsells, no tracking**.
 
-**Current version: 120.0.0 — 104 free tools.**
+**Current version: 128.0.0 — 105 free tools.**
 
 **Website: [https://ezo.42web.io](https://ezo.42web.io)**
 
 **[Download the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest)**
 
 ## What is Ezo?
-Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 104 free tools in the current release (120.0.0):
+Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 105 free tools in the current release (128.0.0):
 
 - **Live dashboard** — CPU, RAM, every disk and health score with exact numbers
 - **Smart scan with live progress** — see each check, each finding and each fix as it happens
@@ -34,7 +34,7 @@ Plain-word help for common Windows problems — what you can do yourself in Wind
 - [Slow startup? Make Windows boot faster](https://ezo.42web.io/guide-slow-startup.php)
 
 ## Download
-Download `Ezo-Setup.exe` for Windows 10/11 from [the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest) on this page, or from https://ezo.42web.io (free account). Ezo is completely free. The installer installs Ezo to Program Files and requires administrator approval (UAC), with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install. The installer is not code-signed yet, so Windows SmartScreen may warn on first run; each release lists its SHA-256.
+Download `Ezo-Setup.exe` for Windows 10/11 from [the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest) on this page, or from https://ezo.42web.io. No account is required to download; an account is optional for reviews and update emails. Ezo is completely free. The installer installs Ezo to Program Files and requires administrator approval (UAC), with desktop and Start menu shortcuts and a full uninstaller. Python is embedded — nothing else to install. The installer is not code-signed yet, so Windows SmartScreen may warn on first run; each release lists its SHA-256.
 
 > Ezo is free. It is not antivirus software, and results vary by PC. Back up important files before cleanup.
 
