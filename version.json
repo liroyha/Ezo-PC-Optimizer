@@ -1,12 +1,18 @@
 {
- "version": "125.0.0",
+ "version": "126.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v125.0.0/Ezo-Setup.exe",
- "size_bytes": 30192114,
- "sha256": "615e99a2544f9d35c5c94638b04b7b8d28e05425bf03e594ff6c7733ead84c05",
- "notes_en": "New tool in Tools: who is using the graphics card now — which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage, not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. Fixed a German button that was cut off at 130% text: the text was shortened and now fits whole. On the website, downloading with no account is clear everywhere now — download from GitHub with no account, an account is optional (for reviews and update emails). Two new guides: disk at 100% and connected but no internet. 105 tools, all free.",
- "notes_he": "כלי חדש בכלים: מי תופס את כרטיס המסך עכשיו — איזו אפליקציה מעמיסה על כרטיס המסך ברגע זה לפי מוני Windows, עם האחוז של המנוע העמוס ביותר של כל אפליקציה, לא סכום של כל המנועים. זו רק בדיקה: כלום לא נסגר וכלום לא משתנה, בלי נתיבים מלאים, ואם אי אפשר לקרוא את המונים כתוב לא ידוע. אם כולן מתחת ל-1% כתוב בכנות שאף אפליקציה לא תופסת את כרטיס המסך כרגע. תוקן כפתור בגרמנית שנחתך בטקסט גדול 130%: הטקסט קוצר ועכשיו נכנס שלם. באתר ההורדה בלי חשבון ברורה עכשיו בכל מקום — מורידים מ-GitHub בלי חשבון, וחשבון הוא רשות (לביקורת ולעדכונים). נוספו שני מדריכים חדשים: דיסק ב-100% ומחובר לרשת אבל בלי אינטרנט. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v126.0.0/Ezo-Setup.exe",
+ "size_bytes": 30189806,
+ "sha256": "f70b4799e036950b1781158bdf92b282d1e5594fe422a81738560a95ed28879c",
+ "notes_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
+ "notes_he": "תיקון הפעלה דחוף: מצב רקע ניסה לטעון אייקון בשם 64 ו-Ezo קרסה עם unknown brand 64 לפני הפתיחה. עכשיו המגש משתמש בלוגו האמיתי של Ezo, וערך אייקון לא מוכר מחזיר אייקון בטוח במקום להפיל את האפליקציה. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "126.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
+   "notes_he": "תיקון הפעלה דחוף: מצב רקע ניסה לטעון אייקון בשם 64 ו-Ezo קרסה עם unknown brand 64 לפני הפתיחה. עכשיו המגש משתמש בלוגו האמיתי של Ezo, וערך אייקון לא מוכר מחזיר אייקון בטוח במקום להפיל את האפליקציה. 105 כלים, הכול חינם."
+  },
   {
    "version": "125.0.0",
    "date": "2027-01-02",
@@ -483,8 +489,15 @@
  ],
  "features": [
   {
-   "icon": "gauge",
+   "icon": "scan",
    "new": true,
+   "title_en": "Startup crash fixed",
+   "desc_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
+   "title_he": "קריסת ההפעלה תוקנה",
+   "desc_he": "תיקון הפעלה דחוף: מצב רקע ניסה לטעון אייקון בשם 64 ו-Ezo קרסה עם unknown brand 64 לפני הפתיחה. עכשיו המגש משתמש בלוגו האמיתי של Ezo, וערך אייקון לא מוכר מחזיר אייקון בטוח במקום להפיל את האפליקציה. 105 כלים, הכול חינם."
+  },
+  {
+   "icon": "gauge",
    "title_en": "Who is using the graphics card now",
    "desc_en": "New free tool: see which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage — not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. 105 tools in total, all free.",
    "title_he": "מי תופס את כרטיס המסך עכשיו",
