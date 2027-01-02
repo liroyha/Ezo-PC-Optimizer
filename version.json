@@ -1,12 +1,18 @@
 {
- "version": "137.0.0",
+ "version": "138.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v137.0.0/Ezo-Setup.exe",
- "size_bytes": 30229756,
- "sha256": "c69f36d5271c9a4e2a3ab05476b8eb88dff62bfa76fa2606cf8272c6302a16a7",
- "notes_en": "Game Booster is stronger: CPU cores unparked with no CPU idle sleep, game power plan, RAM freed, reversible temporary off for accessibility keys (Sticky Keys), Cortana, background apps, telemetry and error reporting, clean game desktop with icons hidden during play, optional Windows-key lock, and a process list with memory so you choose what to freeze. Your clipboard is preserved, never cleared. Everything restores when the game exits. Per-game profiles for CS2, Fortnite, Roblox and Hogwarts Legacy: predicted FPS range from your hardware and resolution (honest estimate, not a promise), current vs optimal settings (3D resolution, view distance, shadows, anti-aliasing, effects), and a safe backup of the game config before any change. No injection, no game-file changes. 105 tools, all free.",
- "notes_he": "Game Booster חזק יותר: כל ליבות המעבד פעילות בלי חניית ליבות ובלי שינה של המעבד, תוכנית חשמל למשחק, פינוי זיכרון, כיבוי זמני והפיך של מקשי נגישות (Sticky Keys), Cortana, אפליקציות רקע, טלמטריה ודיווח שגיאות, שולחן עבודה נקי בלי אייקונים בזמן המשחק, נעילת מקש Windows ברשות, ורשימת תהליכים עם זיכרון לבחירת הקפאה. הלוח נשמר ולא נמחק. הכול משוחזר ביציאה מהמשחק. פרופיל לכל משחק — CS2, Fortnite, Roblox ו-Hogwarts Legacy: טווח FPS משוער לפי החומרה והרזולוציה (הערכה כנה, לא הבטחה), הגדרות נוכחי מול מיטבי (רזולוציית 3D, מרחק צפייה, צללים, החלקת קצוות ואפקטים), וגיבוי בטוח של הגדרת המשחק לפני כל שינוי. בלי הזרקה ובלי שינוי קבצי משחק. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v138.0.0/Ezo-Setup.exe",
+ "size_bytes": 30231323,
+ "sha256": "2193e31a90cc7dbeec5244b9cb6a2b642841cc45bcefa0c803ed346bacf75cfc",
+ "notes_en": "Urgent installer fix: setup always installs to the Ezo folder in Program Files with no folder choice and no folder error dialog. 105 tools, all free.",
+ "notes_he": "תיקון מתקין דחוף: ההתקנה תמיד לתיקיית Ezo ב-Program Files בלי בחירת תיקייה ובלי חלון שגיאה על תיקייה. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "138.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Urgent installer fix: setup always installs to the Ezo folder in Program Files with no folder choice and no folder error dialog. 105 tools, all free.",
+   "notes_he": "תיקון מתקין דחוף: ההתקנה תמיד לתיקיית Ezo ב-Program Files בלי בחירת תיקייה ובלי חלון שגיאה על תיקייה. 105 כלים, הכול חינם."
+  },
   {
    "version": "137.0.0",
    "date": "2027-01-02",
