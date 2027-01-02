@@ -1,12 +1,18 @@
 {
- "version": "129.0.0",
+ "version": "130.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v129.0.0/Ezo-Setup.exe",
- "size_bytes": 30209514,
- "sha256": "2178f0649a8ed527c894ac01287dbb90a607bc00f3872d63356d362bb967db53",
- "notes_en": "Installer fixed when Ezo is already open: if Ezo is running in a window or in the background tray, setup closes it gently before updating or uninstalling, and asks in Hebrew before a force close. No more English locked-file error like _bz2.pyd, and your account and settings are kept. 105 tools, all free.",
- "notes_he": "המתקין תוקן כשהאפליקציה כבר פתוחה: אם Ezo רצה בחלון או ברקע ליד השעון, ההתקנה סוגרת אותה בעדינות לפני עדכון או הסרה, ומבקשת אישור בעברית לפני סגירה חזקה. כבר לא מופיעה שגיאה באנגלית על קובץ נעול כמו _bz2.pyd, והחשבון וההגדרות נשמרים. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v130.0.0/Ezo-Setup.exe",
+ "size_bytes": 30219760,
+ "sha256": "6e74c7abc94968b94f5dbcbe865ae5f93bfa98e615e91c80ffed75083a0eb55b",
+ "notes_en": "Accessibility button in the app on every main screen and the sign-in screen (Ctrl+Shift+A): text size 100/115/130%, high contrast, reduced motion, strong keyboard focus and reset, in Hebrew and English, synced with Settings. Website accessibility audit fixes: clearer focus and link identification, larger touch targets, better contrast, labelled navigation and tables, error announcements, forced-colors and reduced-motion support. Installer folder fix: the default C:\\Program Files\\Ezo always works, a safe empty custom folder is allowed, and a blocked folder now explains in Hebrew first. 105 tools, all free.",
+ "notes_he": "כפתור נגישות באפליקציה בכל מסך ראשי וגם במסך הכניסה (Ctrl+Shift+A): גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה, מסגרת מיקוד חזקה ואיפוס, בעברית ובאנגלית, מסונכרן עם ההגדרות. תיקוני נגישות באתר: מיקוד וקישורים ברורים יותר, אזורי לחיצה גדולים יותר, ניגודיות טובה יותר, ניווט וטבלאות עם תוויות, הודעות שגיאה לקורא מסך, ותמיכה בצבעים כפויים והפחתת תנועה. תיקון תיקיית התקנה: ברירת המחדל C:\\Program Files\\Ezo תמיד עובדת, תיקייה ריקה ובטוחה אחרת מותרת, ותיקייה חסומה מוסברת עכשיו בעברית קודם. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "130.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Accessibility button in the app on every main screen and the sign-in screen (Ctrl+Shift+A): text size 100/115/130%, high contrast, reduced motion, strong keyboard focus and reset, in Hebrew and English, synced with Settings. Website accessibility audit fixes: clearer focus and link identification, larger touch targets, better contrast, labelled navigation and tables, error announcements, forced-colors and reduced-motion support. Installer folder fix: the default C:\\Program Files\\Ezo always works, a safe empty custom folder is allowed, and a blocked folder now explains in Hebrew first. 105 tools, all free.",
+   "notes_he": "כפתור נגישות באפליקציה בכל מסך ראשי וגם במסך הכניסה (Ctrl+Shift+A): גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה, מסגרת מיקוד חזקה ואיפוס, בעברית ובאנגלית, מסונכרן עם ההגדרות. תיקוני נגישות באתר: מיקוד וקישורים ברורים יותר, אזורי לחיצה גדולים יותר, ניגודיות טובה יותר, ניווט וטבלאות עם תוויות, הודעות שגיאה לקורא מסך, ותמיכה בצבעים כפויים והפחתת תנועה. תיקון תיקיית התקנה: ברירת המחדל C:\\Program Files\\Ezo תמיד עובדת, תיקייה ריקה ובטוחה אחרת מותרת, ותיקייה חסומה מוסברת עכשיו בעברית קודם. 105 כלים, הכול חינם."
+  },
   {
    "version": "129.0.0",
    "date": "2027-01-02",
@@ -509,20 +515,14 @@
   {
    "icon": "shield",
    "new": true,
-   "title_en": "Update while Ezo is open",
-   "desc_en": "Installer fixed when Ezo is already open: if Ezo is running in a window or in the background tray, setup closes it gently before updating or uninstalling, and asks in Hebrew before a force close. No more English locked-file error like _bz2.pyd, and your account and settings are kept. 105 tools, all free.",
-   "title_he": "עדכון כשהאפליקציה פתוחה",
-   "desc_he": "המתקין תוקן כשהאפליקציה כבר פתוחה: אם Ezo רצה בחלון או ברקע ליד השעון, ההתקנה סוגרת אותה בעדינות לפני עדכון או הסרה, ומבקשת אישור בעברית לפני סגירה חזקה. כבר לא מופיעה שגיאה באנגלית על קובץ נעול כמו _bz2.pyd, והחשבון וההגדרות נשמרים. 105 כלים, הכול חינם."
-  },
-  {
-   "icon": "shield",
-   "title_en": "Liquid-glass accessibility + copyright checked",
-   "desc_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
-   "title_he": "נגישות בזכוכית נוזלית + זכויות יוצרים נבדקו",
-   "desc_he": "הנגישות והעוגיות עוצבו מחדש בזכוכית נוזלית כמו שאר Ezo: פאנל נגישות יפה עם מתגים ברורים, כפתורי עוגיות כן/לא שווים, ובטלפון הם לא חופפים ולא מסתירים קישורים. זכויות יוצרים ורישיונות נבדקו בכל האפליקציה והאתר: הוסרו תמונות AI לא בשימוש, טקסטי הרישיונות המלאים מגיעים עכשיו עם האפליקציה, ועמוד הרישיונות מפרט כל רכיב, בעל זכויות, סימני מסחר וקשר לדיווח. שמות כמו Windows ו-Steam משמשים רק לזיהוי, בלי אישור או חסות. 105 כלים, הכול חינם."
+   "title_en": "Accessibility in the app + installer folder fixed",
+   "desc_en": "Accessibility button in the app on every main screen and the sign-in screen (Ctrl+Shift+A): text size 100/115/130%, high contrast, reduced motion, strong keyboard focus and reset, in Hebrew and English, synced with Settings. Website accessibility audit fixes: clearer focus and link identification, larger touch targets, better contrast, labelled navigation and tables, error announcements, forced-colors and reduced-motion support. Installer folder fix: the default C:\\Program Files\\Ezo always works, a safe empty custom folder is allowed, and a blocked folder now explains in Hebrew first. 105 tools, all free.",
+   "title_he": "נגישות באפליקציה + תיקיית ההתקנה תוקנה",
+   "desc_he": "כפתור נגישות באפליקציה בכל מסך ראשי וגם במסך הכניסה (Ctrl+Shift+A): גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה, מסגרת מיקוד חזקה ואיפוס, בעברית ובאנגלית, מסונכרן עם ההגדרות. תיקוני נגישות באתר: מיקוד וקישורים ברורים יותר, אזורי לחיצה גדולים יותר, ניגודיות טובה יותר, ניווט וטבלאות עם תוויות, הודעות שגיאה לקורא מסך, ותמיכה בצבעים כפויים והפחתת תנועה. תיקון תיקיית התקנה: ברירת המחדל C:\\Program Files\\Ezo תמיד עובדת, תיקייה ריקה ובטוחה אחרת מותרת, ותיקייה חסומה מוסברת עכשיו בעברית קודם. 105 כלים, הכול חינם."
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "Startup crash fixed",
    "desc_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
    "title_he": "קריסת ההפעלה תוקנה",
@@ -530,6 +530,7 @@
   },
   {
    "icon": "gauge",
+   "new": false,
    "title_en": "Who is using the graphics card now",
    "desc_en": "New free tool: see which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage — not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. 105 tools in total, all free.",
    "title_he": "מי תופס את כרטיס המסך עכשיו",
@@ -537,6 +538,7 @@
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "Scrollbar inside the frame — really fixed",
    "desc_en": "The square track touched the frame's rounded corner and the progress log added a second nested scrollbar. Now every scroll area sits in a frame with a clear gap, track and handle inset from the ends, and the log has no bar of its own.",
    "title_he": "הגלגלת בתוך המסגרת — תוקן באמת",
@@ -544,6 +546,7 @@
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "Agents kept going — everything checked again",
    "desc_en": "A user agent checked button by button, a hacker agent checked security, and network numbers were checked for accuracy. Response time under load now counts only samples taken while the download really ran. Manual DNS saves the previous state first and verifies by reading back. Sign-in errors always show, tables are not cut at the edge, and downloading from GitHub with no account is stated plainly, with an account optional. 104 tools, all free.",
    "title_he": "הסוכנים המשיכו — הכול נבדק שוב",
@@ -551,6 +554,7 @@
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "Scrollbar and buttons fixed",
    "desc_en": "The scrollbar in What is freezing my PC now sits inside the frame with room around the cards, and every scroll area in the app is checked automatically. Buttons have a clear black border and a fully opaque background — selected, hover, focus and pressed are clear in dark and light, with no half-transparent wash over the text. The freeze check also adds up every instance of the same app, so a browser with many small processes is measured as one heavy app. 104 tools, all free.",
    "title_he": "הגלגלת והכפתורים תוקנו",
@@ -558,6 +562,7 @@
   },
   {
    "icon": "wifi",
+   "new": false,
    "title_en": "How good is my internet",
    "desc_en": "A new check in Tools measures download and upload with several connections at once, response time, median and almost-slowest (p95), stability, loss, and response time while the network is busy — with a plain grade. A 400 plan stays about 400; the point is seeing your real numbers, not a promise. 104 tools in total.",
    "title_he": "איכות האינטרנט שלי",
@@ -565,6 +570,7 @@
   },
   {
    "icon": "wifi",
+   "new": false,
    "title_en": "Why is the internet not working",
    "desc_en": "New free tool: a layer-by-layer check in plain words — network connection, address from the router, the router at home, website names, and the internet itself. The first broken layer is named with one simple thing to try first. Check only: nothing is changed, restarted or closed, no addresses shown, and anything that cannot be checked says unknown. All free.",
    "title_he": "למה האינטרנט לא עובד",
@@ -572,6 +578,7 @@
   },
   {
    "icon": "wifi",
+   "new": false,
    "title_en": "Internet to the maximum, verified",
    "desc_en": "The one-click maximum now also turns on TCP ECN and timestamps, BBR2 congestion control if Windows supports it, global RSS/RSC, and advanced adapter settings at the driver maximum — power saving off, biggest buffers and RSS queues, flow control, automatic speed. Windows network throttling turns off and the QoS reserve is released. MTU and IPv6 are checked and reported, never changed. The main settings are read back after applying, the previous state is saved so you can restore it, and an optional Fast response for games button sends small packets immediately. Honest limit: a 400 plan stays about 400. Game Booster closes only heavy background apps listed in the confirmation, sets game priority, strong GPU, fullscreen-optimization off per game, Game Mode, GPU scheduling, windowed-game optimizations and game network priority — load measured before and after, no invented FPS, no injection. All free.",
    "title_he": "אינטרנט למקסימום, מאומת",
@@ -579,6 +586,7 @@
   },
   {
    "icon": "rocket",
+   "new": false,
    "title_en": "Starts by itself in the background",
    "desc_en": "Turn it on in Settings and Ezo opens by itself in the background at every PC startup, by the clock with no window stealing focus. It applies only light safe reversible performance improvements, never deletes files or closes apps. Turn the switch off and automatic startup is removed.",
    "title_he": "נפתחת לבד ברקע",
@@ -586,6 +594,7 @@
   },
   {
    "icon": "shield",
+   "new": false,
    "title_en": "Who is using your camera or microphone now",
    "desc_en": "New free tool: see which app is using your camera or microphone right now, and when the last use was if Windows recorded it — no full file paths, nothing closed, and anything Windows did not record says unknown. All free.",
    "title_he": "מי משתמש במצלמה או במיקרופון עכשיו",
@@ -593,6 +602,7 @@
   },
   {
    "icon": "wifi",
+   "new": false,
    "title_en": "Which apps are online now",
    "desc_en": "New free tool: see which apps are connected to the internet right now and how many open connections each one has — no server addresses, nothing closed, and anything Windows does not reveal without administrator rights says unknown. All free.",
    "title_he": "אילו אפליקציות מחוברות עכשיו",
@@ -600,6 +610,7 @@
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "What is freezing my PC?",
    "desc_en": "One big Check button on the Tools page and dashboard really measures what is sticking your PC: heavy apps on CPU, memory and disk, nearly-full memory, a nearly-full, busy or unhealthy disk, too many startup apps, pending Windows updates and restart, temperature only with a real sensor, driver-problem devices, and crashes Windows recorded. Plain words, a severity per finding, unmeasured says unknown — no invented numbers. All free.",
    "title_he": "מה תוקע את המחשב?",
@@ -607,6 +618,7 @@
   },
   {
    "icon": "gamepad",
+   "new": false,
    "title_en": "Game Booster — real games only",
    "desc_en": "Game Booster lists real games it finds on your PC, not random apps or programs that are not games. Pick a game, choose Quiet, Balanced or Max performance, and press Boost only. Boost creates a readable EZO.txt profile in the game folder after you confirm the exact path; the file alone does not improve performance. Online and anti-cheat games show a clear ban warning — no ban-free promise. Restore puts your settings back, and Ezo does not promise a specific FPS number.",
    "title_he": "Game Booster — רק משחקים אמיתיים",
@@ -614,6 +626,7 @@
   },
   {
    "icon": "trash",
+   "new": false,
    "title_en": "Installed apps — bulk uninstall review",
    "desc_en": "Every installed app in one list. Mark the ones you no longer use, review the full list first, and only then uninstall — nothing is removed until you confirm the review. Free, like everything in Ezo.",
    "title_he": "אפליקציות מותקנות — הסרה קבוצתית עם בדיקה",
@@ -621,6 +634,7 @@
   },
   {
    "icon": "refresh",
+   "new": false,
    "title_en": "Software updates via winget",
    "desc_en": "Ezo checks winget for newer versions of your installed programs and shows what can be updated before anything runs. You pick what updates — no silent installs, and no paid tier.",
    "title_he": "עדכוני תוכנות דרך winget",
@@ -628,6 +642,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "Crash history in plain words",
    "desc_en": "What crashed, when, and how often — the crash history Windows already recorded, explained in plain words instead of error codes. Check only, nothing is changed.",
    "title_he": "היסטוריית קריסות בשפה פשוטה",
@@ -635,6 +650,7 @@
   },
   {
    "icon": "shield",
+   "new": false,
    "title_en": "Defender quick scan",
    "desc_en": "Start a Microsoft Defender quick scan from inside Ezo and see the result in plain words. Ezo is not antivirus software and never turns Defender off — it just saves you digging through settings.",
    "title_he": "סריקה מהירה של Defender",
@@ -642,6 +658,7 @@
   },
   {
    "icon": "sliders",
+   "new": false,
    "title_en": "Privacy switches",
    "desc_en": "Windows privacy settings as plain switches, each one explaining what it changes before you flip it. Nothing changes until you choose, and every switch here is free.",
    "title_he": "מתגי פרטיות",
@@ -649,6 +666,7 @@
   },
   {
    "icon": "gauge",
+   "new": false,
    "title_en": "Dashboard",
    "desc_en": "CPU, RAM and disk in real time, a health score out of 100, live charts and your hardware at a glance. Start here to see what is actually slow.",
    "title_he": "דשבורד",
@@ -656,6 +674,7 @@
   },
   {
    "icon": "scan",
+   "new": false,
    "title_en": "Smart scan",
    "desc_en": "One scan checks the usual causes of a slow PC — a full disk, heavy startup, old drivers, pending updates — and puts a fix button next to each finding.",
    "title_he": "סריקה חכמה",
@@ -663,6 +682,7 @@
   },
   {
    "icon": "trash",
+   "new": false,
    "title_en": "Deep clean",
    "desc_en": "Temp files, old downloads, recycle bin and big folders, with sizes shown first. Clear checkboxes, a live size counter, and nothing deletes until you confirm.",
    "title_he": "ניקוי עמוק",
@@ -670,6 +690,7 @@
   },
   {
    "icon": "trash",
+   "new": false,
    "title_en": "Caches",
    "desc_en": "Browser, app and Windows caches listed with their sizes, so you can clear the big ones and keep the rest. Apps may rebuild their cache afterwards — that is normal.",
    "title_he": "מטמונים",
@@ -677,6 +698,7 @@
   },
   {
    "icon": "gamepad",
+   "new": false,
    "title_en": "Gaming mode",
    "desc_en": "Pick the background apps to close before you play, then bring everything back when you finish. Your picks are remembered. No FPS promises — just fewer things competing with your game.",
    "title_he": "מצב גיימינג",
@@ -684,6 +706,7 @@
   },
   {
    "icon": "rocket",
+   "new": false,
    "title_en": "Startup and processes",
    "desc_en": "Everything that starts with Windows, with on/off switches and its impact shown. Plus who uses the most memory right now — mark several, see the total, close with one confirmation.",
    "title_he": "הפעלה ותהליכים",
@@ -691,6 +714,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "RAM",
    "desc_en": "See how much memory is used, by what, and what is filling it up over time. Close the apps you choose — Ezo does not pretend a button can create more RAM.",
    "title_he": "זיכרון RAM",
@@ -698,6 +722,7 @@
   },
   {
    "icon": "disk",
+   "new": false,
    "title_en": "Disk and SSD",
    "desc_en": "Free space, SMART health where the drive reports it, and a visual map of what takes room, so the 40 GB folder stops hiding. Works for SSD and hard drives.",
    "title_he": "דיסק ו-SSD",
@@ -705,6 +730,7 @@
   },
   {
    "icon": "wrench",
+   "new": false,
    "title_en": "Drivers",
    "desc_en": "Every driver on the PC, searchable, with its age shown. Ezo checks Windows Update for newer drivers and never installs one behind your back.",
    "title_he": "דרייברים",
@@ -712,6 +738,7 @@
   },
   {
    "icon": "refresh",
+   "new": false,
    "title_en": "Updates",
    "desc_en": "Windows and security updates through Windows Update itself, with history. Ezo shows what is waiting and installs only when you say so.",
    "title_he": "עדכונים",
@@ -719,6 +746,7 @@
   },
   {
    "icon": "wifi",
+   "new": false,
    "title_en": "Network and DNS",
    "desc_en": "Ping and connection details, DNS switching to public resolvers (back to automatic in one click), and a DNS cache flush. Faster DNS can help pages start loading; it does not change your internet speed.",
    "title_he": "רשת ו-DNS",
@@ -726,6 +754,7 @@
   },
   {
    "icon": "sliders",
+   "new": false,
    "title_en": "Services and tasks",
    "desc_en": "Windows services and scheduled tasks in plain words, with safe on/off switches. Critical ones are protected: Ezo refuses to stop what Windows needs.",
    "title_he": "שירותים ומשימות",
@@ -733,6 +762,7 @@
   },
   {
    "icon": "sliders",
+   "new": false,
    "title_en": "Power and battery",
    "desc_en": "Power plan, sleep and screen settings in one place, with your previous settings saved so you can switch back. On laptops, battery information is shown where Windows reports it.",
    "title_he": "חשמל וסוללה",
@@ -740,6 +770,7 @@
   },
   {
    "icon": "disk",
+   "new": false,
    "title_en": "Duplicate files",
    "desc_en": "Finds groups of duplicate files and shows how much space the extra copies take. You choose which copy stays — nothing is deleted on its own.",
    "title_he": "קבצים כפולים",
@@ -747,6 +778,7 @@
   },
   {
    "icon": "gauge",
+   "new": false,
    "title_en": "Temperatures",
    "desc_en": "CPU and GPU temperatures where your hardware exposes sensors, shown plainly next to the load. If a sensor is not available, Ezo says so instead of guessing.",
    "title_he": "טמפרטורות",
@@ -754,6 +786,7 @@
   },
   {
    "icon": "sliders",
+   "new": false,
    "title_en": "Profiles",
    "desc_en": "Save your choices — gaming, work, quiet, or your own mix — as a profile and apply it in one click. Switching back restores the previous settings.",
    "title_he": "פרופילים",
@@ -761,6 +794,7 @@
   },
   {
    "icon": "shield",
+   "new": false,
    "title_en": "Your account in the app",
    "desc_en": "Log in with your ezo.42web.io website account, or a local account offline. Your account survives updates and reinstalls.",
    "title_he": "החשבון שלך באפליקציה",
@@ -768,6 +802,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "My RAM sticks",
    "desc_en": "How many RAM sticks are in your PC, the size and speed of each one, and how many slots are free to add more memory — in plain words. Check only, nothing is changed.",
    "title_he": "כרטיסי הזיכרון שלי",
@@ -775,6 +810,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "Live progress",
    "desc_en": "Smart scan and fixes show in real time what is being checked, what was found, what is being fixed and when it is done — with a progress bar and live log, so you can see it really works.",
    "title_he": "התקדמות חיה",
@@ -782,6 +818,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "What's connected (USB)",
    "desc_en": "Every USB device connected right now — mouse, keyboard, headset, controller — in plain words, and any device Windows says has a problem is marked first with a simple tip. Check only, nothing is changed.",
    "title_he": "מה מחובר למחשב (USB)",
@@ -789,6 +826,7 @@
   },
   {
    "icon": "chart",
+   "new": false,
    "title_en": "My graphics card",
    "desc_en": "Your graphics card name, how much video memory it has, the driver version and date, and a simple tip if the driver is over a year old. Check only, nothing is changed.",
    "title_he": "כרטיס המסך שלי",
@@ -796,6 +834,7 @@
   },
   {
    "icon": "gauge",
+   "new": false,
    "title_en": "My processor",
    "desc_en": "Your processor name, how many physical cores and threads it has, its maximum speed and cache size — in plain words: more cores means more things at the same time. Check only, nothing is changed.",
    "title_he": "המעבד שלי",
@@ -803,6 +842,7 @@
   },
   {
    "icon": "gauge",
+   "new": false,
    "title_en": "How long your PC takes to turn on",
    "desc_en": "The last turn-on and the average of the recent ones, exactly as Windows recorded them — in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed.",
    "title_he": "כמה זמן לוקח למחשב להידלק",
