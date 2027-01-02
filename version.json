@@ -1,12 +1,18 @@
 {
- "version": "134.0.0",
+ "version": "135.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v134.0.0/Ezo-Setup.exe",
- "size_bytes": 30227723,
- "sha256": "b9879333665c9ba02a6373afc39489b2915a8eb6e19e074dd79d79cca39d5c44",
- "notes_en": "EzoBot is now a simple text screen in the app and on the site: no cards and no ready-made questions, and answers type out in real time word by word with a blinking cursor. A Stop button shows the full answer at once, and with reduced motion in accessibility the answer appears instantly with no typing. EzoBot stays completely free, and answers only about Ezo. 105 tools, all free.",
- "notes_he": "EzoBot עכשיו מסך טקסט פשוט באפליקציה ובאתר: בלי כרטיסים ובלי שאלות מוכנות, והתשובות מוקלדות בזמן אמת מילה אחרי מילה עם סמן מהבהב. כפתור עצור מציג את כל התשובה מיד, ועם הפחתת תנועה בנגישות התשובה מופיעה מיד בלי הקלדה. EzoBot נשאר חינמי לגמרי, עונה רק על Ezo. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v135.0.0/Ezo-Setup.exe",
+ "size_bytes": 30220415,
+ "sha256": "06775aec5687f69b9a608b67009f0b857cd70a6a74fb57d08ed40fce3ee76afb",
+ "notes_en": "Game Booster is stronger and adapts to your PC: by graphics card, RAM, CPU cores, screen refresh and battery/plugged-in it chooses the strongest reversible improvements — Game Mode, high-performance power, GPU scheduling, strong GPU for the game, fullscreen optimization off, Game Bar background recording off, less transparency and animation, approved heavy background closing, memory freeing, CPU and network priority. New FPS before/after comparison from the numbers you see in the Steam or Win+G counter in the same place in the game, with the real gain or drop in percent. Honestly: no FPS number can be promised — the result depends on the game and hardware, and shadows/reflections in the game are the next step if it did not improve. 105 tools, all free.",
+ "notes_he": "Game Booster חזק ומותאם למחשב שלך: לפי כרטיס המסך, הזיכרון, ליבות המעבד, קצב המסך וסוללה/חשמל הוא בוחר את השיפורים ההפיכים החזקים ביותר — מצב משחק, חשמל ביצועים, תזמון GPU, כרטיס חזק למשחק, ביטול מסך מלא, כיבוי הקלטת רקע של Game Bar, פחות שקיפות ואנימציות, סגירת רקע כבד באישור, פינוי זיכרון, עדיפות מעבד ורשת. נוספה השוואת FPS לפני/אחרי מהמספרים שאתה רואה במונה של Steam או Win+G באותו מקום במשחק, עם שיפור או ירידה אמיתיים באחוזים. בכנות: אי אפשר להבטיח מספר FPS — התוצאה תלויה במשחק ובחומרה, וצללים/השתקפויות במשחק הם הצעד הבא אם לא השתפר. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "135.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Game Booster is stronger and adapts to your PC: by graphics card, RAM, CPU cores, screen refresh and battery/plugged-in it chooses the strongest reversible improvements — Game Mode, high-performance power, GPU scheduling, strong GPU for the game, fullscreen optimization off, Game Bar background recording off, less transparency and animation, approved heavy background closing, memory freeing, CPU and network priority. New FPS before/after comparison from the numbers you see in the Steam or Win+G counter in the same place in the game, with the real gain or drop in percent. Honestly: no FPS number can be promised — the result depends on the game and hardware, and shadows/reflections in the game are the next step if it did not improve. 105 tools, all free.",
+   "notes_he": "Game Booster חזק ומותאם למחשב שלך: לפי כרטיס המסך, הזיכרון, ליבות המעבד, קצב המסך וסוללה/חשמל הוא בוחר את השיפורים ההפיכים החזקים ביותר — מצב משחק, חשמל ביצועים, תזמון GPU, כרטיס חזק למשחק, ביטול מסך מלא, כיבוי הקלטת רקע של Game Bar, פחות שקיפות ואנימציות, סגירת רקע כבד באישור, פינוי זיכרון, עדיפות מעבד ורשת. נוספה השוואת FPS לפני/אחרי מהמספרים שאתה רואה במונה של Steam או Win+G באותו מקום במשחק, עם שיפור או ירידה אמיתיים באחוזים. בכנות: אי אפשר להבטיח מספר FPS — התוצאה תלויה במשחק ובחומרה, וצללים/השתקפויות במשחק הם הצעד הבא אם לא השתפר. 105 כלים, הכול חינם."
+  },
   {
    "version": "134.0.0",
    "date": "2027-01-02",
@@ -76,8 +82,16 @@
  ],
  "features": [
   {
-   "icon": "shield",
+   "icon": "gauge",
    "new": true,
+   "title_en": "Game Booster adapts to your PC",
+   "desc_en": "Game Booster is stronger and adapts to your PC: by graphics card, RAM, CPU cores, screen refresh and battery/plugged-in it chooses the strongest reversible improvements — Game Mode, high-performance power, GPU scheduling, strong GPU for the game, fullscreen optimization off, Game Bar background recording off, less transparency and animation, approved heavy background closing, memory freeing, CPU and network priority. New FPS before/after comparison from the numbers you see in the Steam or Win+G counter in the same place in the game, with the real gain or drop in percent. Honestly: no FPS number can be promised — the result depends on the game and hardware, and shadows/reflections in the game are the next step if it did not improve. 105 tools, all free.",
+   "title_he": "Game Booster מותאם למחשב שלך",
+   "desc_he": "Game Booster חזק ומותאם למחשב שלך: לפי כרטיס המסך, הזיכרון, ליבות המעבד, קצב המסך וסוללה/חשמל הוא בוחר את השיפורים ההפיכים החזקים ביותר — מצב משחק, חשמל ביצועים, תזמון GPU, כרטיס חזק למשחק, ביטול מסך מלא, כיבוי הקלטת רקע של Game Bar, פחות שקיפות ואנימציות, סגירת רקע כבד באישור, פינוי זיכרון, עדיפות מעבד ורשת. נוספה השוואת FPS לפני/אחרי מהמספרים שאתה רואה במונה של Steam או Win+G באותו מקום במשחק, עם שיפור או ירידה אמיתיים באחוזים. בכנות: אי אפשר להבטיח מספר FPS — התוצאה תלויה במשחק ובחומרה, וצללים/השתקפויות במשחק הם הצעד הבא אם לא השתפר. 105 כלים, הכול חינם."
+  },
+  {
+   "icon": "shield",
+   "new": false,
    "title_en": "EzoBot help assistant, free",
    "desc_en": "EzoBot in the app and on the site answers about Ezo in Hebrew and English, never reveals code or passwords, can email the developer about a bug from the site, and in the app opens pages and accessibility and runs a scan or optimize only after your confirmation. Installer: no folder choice, always C:\\Program Files\\Ezo, existing installs repaired in place. 105 tools, all free.",
    "title_he": "EzoBot עוזר עזרה, חינם",
@@ -402,14 +416,6 @@
    "desc_en": "Your processor name, how many physical cores and threads it has, its maximum speed and cache size — in plain words: more cores means more things at the same time. Check only, nothing is changed.",
    "title_he": "המעבד שלי",
    "desc_he": "שם המעבד, כמה ליבות פיזיות ותהליכונים יש לו, המהירות המרבית וגודל המטמון — בשפה פשוטה: יותר ליבות אומר יותר דברים באותו זמן. רק בדיקה, כלום לא משתנה."
-  },
-  {
-   "icon": "gauge",
-   "new": false,
-   "title_en": "How long your PC takes to turn on",
-   "desc_en": "The last turn-on and the average of the recent ones, exactly as Windows recorded them — in plain words: fast, normal or slow, and what to check if it is slow. Check only, nothing is changed.",
-   "title_he": "כמה זמן לוקח למחשב להידלק",
-   "desc_he": "ההדלקה האחרונה והממוצע של האחרונות, בדיוק כמו ש-Windows רשם — בשפה פשוטה: מהיר, רגיל או איטי, ומה לבדוק אם איטי. רק בדיקה, כלום לא משתנה."
   }
  ],
  "tools": [
