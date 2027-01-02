@@ -1,12 +1,18 @@
 {
- "version": "127.0.0",
+ "version": "128.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v127.0.0/Ezo-Setup.exe",
- "size_bytes": 30179591,
- "sha256": "8001a58e2e3277166422d7608248f7715b75a6cf75231ee0fd17ebc06be7ad76",
- "notes_en": "Accessibility button on every page of the website: text size 100/115/130%, high contrast, reduced motion and underlined links, saved in your browser only when you change them. Cookies are real now: Yes allows the page to ask GitHub for the newest version, No means necessary cookies only and that request is not made. No advertising, no analytics. 105 tools, all free.",
- "notes_he": "כפתור נגישות בכל עמוד באתר: גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה וקו מתחת לקישורים, נשמר בדפדפן רק כשמשנים. העוגיות אמיתיות עכשיו: כן מאפשר לעמוד לבקש מ-GitHub את הגרסה החדשה, ולא אומר רק עוגיות הכרחיות והבקשה לא נעשית. בלי פרסום ובלי אנליטיקה. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v128.0.0/Ezo-Setup.exe",
+ "size_bytes": 30204746,
+ "sha256": "17d4dbed6ff23ee79784b808f5d25943520358c3f91db1a5a1537c0d25df02ba",
+ "notes_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
+ "notes_he": "הנגישות והעוגיות עוצבו מחדש בזכוכית נוזלית כמו שאר Ezo: פאנל נגישות יפה עם מתגים ברורים, כפתורי עוגיות כן/לא שווים, ובטלפון הם לא חופפים ולא מסתירים קישורים. זכויות יוצרים ורישיונות נבדקו בכל האפליקציה והאתר: הוסרו תמונות AI לא בשימוש, טקסטי הרישיונות המלאים מגיעים עכשיו עם האפליקציה, ועמוד הרישיונות מפרט כל רכיב, בעל זכויות, סימני מסחר וקשר לדיווח. שמות כמו Windows ו-Steam משמשים רק לזיהוי, בלי אישור או חסות. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "128.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
+   "notes_he": "הנגישות והעוגיות עוצבו מחדש בזכוכית נוזלית כמו שאר Ezo: פאנל נגישות יפה עם מתגים ברורים, כפתורי עוגיות כן/לא שווים, ובטלפון הם לא חופפים ולא מסתירים קישורים. זכויות יוצרים ורישיונות נבדקו בכל האפליקציה והאתר: הוסרו תמונות AI לא בשימוש, טקסטי הרישיונות המלאים מגיעים עכשיו עם האפליקציה, ועמוד הרישיונות מפרט כל רכיב, בעל זכויות, סימני מסחר וקשר לדיווח. שמות כמו Windows ו-Steam משמשים רק לזיהוי, בלי אישור או חסות. 105 כלים, הכול חינם."
+  },
   {
    "version": "127.0.0",
    "date": "2027-01-02",
@@ -497,10 +503,10 @@
   {
    "icon": "shield",
    "new": true,
-   "title_en": "Accessibility button + real cookies",
-   "desc_en": "Accessibility button on every page of the website: text size 100/115/130%, high contrast, reduced motion and underlined links, saved in your browser only when you change them. Cookies are real now: Yes allows the page to ask GitHub for the newest version, No means necessary cookies only and that request is not made. No advertising, no analytics. 105 tools, all free.",
-   "title_he": "כפתור נגישות + עוגיות אמיתיות",
-   "desc_he": "כפתור נגישות בכל עמוד באתר: גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה וקו מתחת לקישורים, נשמר בדפדפן רק כשמשנים. העוגיות אמיתיות עכשיו: כן מאפשר לעמוד לבקש מ-GitHub את הגרסה החדשה, ולא אומר רק עוגיות הכרחיות והבקשה לא נעשית. בלי פרסום ובלי אנליטיקה. 105 כלים, הכול חינם."
+   "title_en": "Liquid-glass accessibility + copyright checked",
+   "desc_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
+   "title_he": "נגישות בזכוכית נוזלית + זכויות יוצרים נבדקו",
+   "desc_he": "הנגישות והעוגיות עוצבו מחדש בזכוכית נוזלית כמו שאר Ezo: פאנל נגישות יפה עם מתגים ברורים, כפתורי עוגיות כן/לא שווים, ובטלפון הם לא חופפים ולא מסתירים קישורים. זכויות יוצרים ורישיונות נבדקו בכל האפליקציה והאתר: הוסרו תמונות AI לא בשימוש, טקסטי הרישיונות המלאים מגיעים עכשיו עם האפליקציה, ועמוד הרישיונות מפרט כל רכיב, בעל זכויות, סימני מסחר וקשר לדיווח. שמות כמו Windows ו-Steam משמשים רק לזיהוי, בלי אישור או חסות. 105 כלים, הכול חינם."
   },
   {
    "icon": "scan",
