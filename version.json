@@ -1,12 +1,18 @@
 {
- "version": "124.0.0",
- "released_at": "2027-01-01",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v124.0.0/Ezo-Setup.exe",
- "size_bytes": 30191522,
- "sha256": "f69dc688590d8fc3fadb5a747104dcd5bc2eca7c1ca4e34069319745da733a0a",
- "notes_en": "Cookies fixed: only Yes or No, two equal buttons, no advertising and no tracking. Choosing No adds no optional cookies; the choice is saved and can be changed from Cookies in the footer. Ruthless user agents checked every button and tool: high-contrast light mode, login fields, navigation at 130% text, tools search and Ctrl+K tools, accent contrast, freeze close-apps, network/profile/performance restore safety, backup validation, complete cleanup confirmation, and false-clean probes were fixed. 104 tools, all free.",
- "notes_he": "העוגיות תוקנו: רק כן או לא, שני כפתורים שווים, בלי פרסום ובלי מעקב. בחירה בלא לא מוסיפה עוגיות לא הכרחיות; הבחירה נשמרת ואפשר לשנות אותה מ״עוגיות״ בתחתית האתר. סוכני משתמשים בדקו בלי רחמים כל כפתור וכלי: ניגודיות גבוהה במצב בהיר, שדות כניסה, תפריט בטקסט 130%, חיפוש כלים וכלים ב־Ctrl+K, ניגודיות צבע, סגירת אפליקציות בתקיעה, שחזור רשת/פרופיל/ביצועים בטוח, אימות גיבויים, אישור ניקוי מלא ובדיקות שלא אומרות נקי כשלא ידוע תוקנו. 104 כלים, הכול חינם.",
+ "version": "125.0.0",
+ "released_at": "2027-01-02",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v125.0.0/Ezo-Setup.exe",
+ "size_bytes": 30192114,
+ "sha256": "615e99a2544f9d35c5c94638b04b7b8d28e05425bf03e594ff6c7733ead84c05",
+ "notes_en": "New tool in Tools: who is using the graphics card now — which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage, not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. Fixed a German button that was cut off at 130% text: the text was shortened and now fits whole. On the website, downloading with no account is clear everywhere now — download from GitHub with no account, an account is optional (for reviews and update emails). Two new guides: disk at 100% and connected but no internet. 105 tools, all free.",
+ "notes_he": "כלי חדש בכלים: מי תופס את כרטיס המסך עכשיו — איזו אפליקציה מעמיסה על כרטיס המסך ברגע זה לפי מוני Windows, עם האחוז של המנוע העמוס ביותר של כל אפליקציה, לא סכום של כל המנועים. זו רק בדיקה: כלום לא נסגר וכלום לא משתנה, בלי נתיבים מלאים, ואם אי אפשר לקרוא את המונים כתוב לא ידוע. אם כולן מתחת ל-1% כתוב בכנות שאף אפליקציה לא תופסת את כרטיס המסך כרגע. תוקן כפתור בגרמנית שנחתך בטקסט גדול 130%: הטקסט קוצר ועכשיו נכנס שלם. באתר ההורדה בלי חשבון ברורה עכשיו בכל מקום — מורידים מ-GitHub בלי חשבון, וחשבון הוא רשות (לביקורת ולעדכונים). נוספו שני מדריכים חדשים: דיסק ב-100% ומחובר לרשת אבל בלי אינטרנט. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "125.0.0",
+   "date": "2027-01-02",
+   "notes_en": "New tool in Tools: who is using the graphics card now — which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage, not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. Fixed a German button that was cut off at 130% text: the text was shortened and now fits whole. On the website, downloading with no account is clear everywhere now — download from GitHub with no account, an account is optional (for reviews and update emails). Two new guides: disk at 100% and connected but no internet. 105 tools, all free.",
+   "notes_he": "כלי חדש בכלים: מי תופס את כרטיס המסך עכשיו — איזו אפליקציה מעמיסה על כרטיס המסך ברגע זה לפי מוני Windows, עם האחוז של המנוע העמוס ביותר של כל אפליקציה, לא סכום של כל המנועים. זו רק בדיקה: כלום לא נסגר וכלום לא משתנה, בלי נתיבים מלאים, ואם אי אפשר לקרוא את המונים כתוב לא ידוע. אם כולן מתחת ל-1% כתוב בכנות שאף אפליקציה לא תופסת את כרטיס המסך כרגע. תוקן כפתור בגרמנית שנחתך בטקסט גדול 130%: הטקסט קוצר ועכשיו נכנס שלם. באתר ההורדה בלי חשבון ברורה עכשיו בכל מקום — מורידים מ-GitHub בלי חשבון, וחשבון הוא רשות (לביקורת ולעדכונים). נוספו שני מדריכים חדשים: דיסק ב-100% ומחובר לרשת אבל בלי אינטרנט. 105 כלים, הכול חינם."
+  },
   {
    "version": "124.0.0",
    "date": "2027-01-01",
@@ -477,8 +483,15 @@
  ],
  "features": [
   {
-   "icon": "scan",
+   "icon": "gauge",
    "new": true,
+   "title_en": "Who is using the graphics card now",
+   "desc_en": "New free tool: see which app is loading the graphics card right now, from the Windows counters, with each app's busiest engine percentage — not a sum of all its engines. Check only: nothing is closed and nothing is changed, no full file paths, and if the counters cannot be read it says unknown. If every app is under 1%, it says plainly that no app is using the graphics card right now. 105 tools in total, all free.",
+   "title_he": "מי תופס את כרטיס המסך עכשיו",
+   "desc_he": "כלי חינמי חדש: רואים איזו אפליקציה מעמיסה על כרטיס המסך ברגע זה, לפי מוני Windows, עם האחוז של המנוע העמוס ביותר של כל אפליקציה — לא סכום של כל המנועים. זו רק בדיקה: כלום לא נסגר וכלום לא משתנה, בלי נתיבים מלאים, ואם אי אפשר לקרוא את המונים כתוב לא ידוע. אם כולן מתחת ל-1% כתוב בכנות שאף אפליקציה לא תופסת את כרטיס המסך כרגע. 105 כלים בסך הכול, הכול חינם."
+  },
+  {
+   "icon": "scan",
    "title_en": "Scrollbar inside the frame — really fixed",
    "desc_en": "The square track touched the frame's rounded corner and the progress log added a second nested scrollbar. Now every scroll area sits in a frame with a clear gap, track and handle inset from the ends, and the log has no bar of its own.",
    "title_he": "הגלגלת בתוך המסגרת — תוקן באמת",
@@ -487,9 +500,9 @@
   {
    "icon": "scan",
    "title_en": "Agents kept going — everything checked again",
-   "desc_en": "A user agent checked button by button, a hacker agent checked security, and network numbers were checked for accuracy. Response time under load now counts only samples taken while the download really ran. Manual DNS saves the previous state first and verifies by reading back. Sign-in errors always show, tables are not cut at the edge, and the download button says plainly that a free account is needed. 104 tools, all free.",
+   "desc_en": "A user agent checked button by button, a hacker agent checked security, and network numbers were checked for accuracy. Response time under load now counts only samples taken while the download really ran. Manual DNS saves the previous state first and verifies by reading back. Sign-in errors always show, tables are not cut at the edge, and downloading from GitHub with no account is stated plainly, with an account optional. 104 tools, all free.",
    "title_he": "הסוכנים המשיכו — הכול נבדק שוב",
-   "desc_he": "סוכן משתמש בדק כפתור־כפתור, סוכן האקר בדק אבטחה, ומספרי הרשת נבדקו לדיוק. זמן תגובה בעומס סופר רק דגימות מהזמן שההורדה באמת רצה. החלפת DNS ידנית שומרת את המצב הקודם ומאומתת בקריאה חוזרת. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, וכפתור ההורדה אומר בפשטות שצריך חשבון חינם. 104 כלים, הכול חינם."
+   "desc_he": "סוכן משתמש בדק כפתור־כפתור, סוכן האקר בדק אבטחה, ומספרי הרשת נבדקו לדיוק. זמן תגובה בעומס סופר רק דגימות מהזמן שההורדה באמת רצה. החלפת DNS ידנית שומרת את המצב הקודם ומאומתת בקריאה חוזרת. שגיאות כניסה תמיד נראות, טבלאות לא נחתכות בקצה, וההורדה מ-GitHub בלי חשבון כתובה בפשטות, וחשבון הוא רשות. 104 כלים, הכול חינם."
   },
   {
    "icon": "scan",
