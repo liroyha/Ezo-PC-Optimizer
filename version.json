@@ -1,14 +1,20 @@
 {
- "version": "130.0.0",
+ "version": "131.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v130.0.0/Ezo-Setup.exe",
- "size_bytes": 30219760,
- "sha256": "6e74c7abc94968b94f5dbcbe865ae5f93bfa98e615e91c80ffed75083a0eb55b",
- "notes_en": "Accessibility button in the app on every main screen and the sign-in screen (Ctrl+Shift+A): text size 100/115/130%, high contrast, reduced motion, strong keyboard focus and reset, in Hebrew and English, synced with Settings. Website accessibility audit fixes: clearer focus and link identification, larger touch targets, better contrast, labelled navigation and tables, error announcements, forced-colors and reduced-motion support. Installer folder fix: the default C:\\Program Files\\Ezo always works, a safe empty custom folder is allowed, and a blocked folder now explains in Hebrew first. 105 tools, all free.",
- "notes_he": "כפתור נגישות באפליקציה בכל מסך ראשי וגם במסך הכניסה (Ctrl+Shift+A): גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה, מסגרת מיקוד חזקה ואיפוס, בעברית ובאנגלית, מסונכרן עם ההגדרות. תיקוני נגישות באתר: מיקוד וקישורים ברורים יותר, אזורי לחיצה גדולים יותר, ניגודיות טובה יותר, ניווט וטבלאות עם תוויות, הודעות שגיאה לקורא מסך, ותמיכה בצבעים כפויים והפחתת תנועה. תיקון תיקיית התקנה: ברירת המחדל C:\\Program Files\\Ezo תמיד עובדת, תיקייה ריקה ובטוחה אחרת מותרת, ותיקייה חסומה מוסברת עכשיו בעברית קודם. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v131.0.0/Ezo-Setup.exe",
+ "size_bytes": 30213360,
+ "sha256": "25589d060d933e48334763e862d3e59c556419ae724ae749c550429052f0a740",
+ "notes_en": "Easier to find Ezo PC Optimizer: exact brand heading, official GitHub/itch.io/TikTok/YouTube links in structured data, accessibility page in sitemap, refreshed guides, and creator FAQ: programmer Liroy Haim Cohen. Search engines decide ranking; no position promised. 105 tools, all free.",
+ "notes_he": "קל יותר למצוא את Ezo PC Optimizer: שם מדויק בכותרת, קישורים רשמיים ל-GitHub/itch.io/TikTok/YouTube בנתונים מובנים, עמוד נגישות במפת האתר, מדריכים מעודכנים ושאלה מי יצר את Ezo: המתכנת לירוי חיים כהן. מנועי החיפוש מחליטים על הדירוג; אין הבטחת מיקום. 105 כלים, הכול חינם.",
  "changelog": [
   {
-   "version": "130.0.0",
+   "version": "131.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Easier to find Ezo PC Optimizer: exact brand heading, official links in structured data, accessibility in sitemap, creator FAQ. Search engines decide ranking. 105 tools, all free.",
+   "notes_he": "קל יותר למצוא את Ezo PC Optimizer: שם מדויק בכותרת, קישורים רשמיים בנתונים מובנים, נגישות במפת האתר ושאלה מי יצר את Ezo. מנועי החיפוש מחליטים על הדירוג. 105 כלים, הכול חינם."
+  },
+  {
+   "version": "131.0.0",
    "date": "2027-01-02",
    "notes_en": "Accessibility button in the app on every main screen and the sign-in screen (Ctrl+Shift+A): text size 100/115/130%, high contrast, reduced motion, strong keyboard focus and reset, in Hebrew and English, synced with Settings. Website accessibility audit fixes: clearer focus and link identification, larger touch targets, better contrast, labelled navigation and tables, error announcements, forced-colors and reduced-motion support. Installer folder fix: the default C:\\Program Files\\Ezo always works, a safe empty custom folder is allowed, and a blocked folder now explains in Hebrew first. 105 tools, all free.",
    "notes_he": "כפתור נגישות באפליקציה בכל מסך ראשי וגם במסך הכניסה (Ctrl+Shift+A): גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה, מסגרת מיקוד חזקה ואיפוס, בעברית ובאנגלית, מסונכרן עם ההגדרות. תיקוני נגישות באתר: מיקוד וקישורים ברורים יותר, אזורי לחיצה גדולים יותר, ניגודיות טובה יותר, ניווט וטבלאות עם תוויות, הודעות שגיאה לקורא מסך, ותמיכה בצבעים כפויים והפחתת תנועה. תיקון תיקיית התקנה: ברירת המחדל C:\\Program Files\\Ezo תמיד עובדת, תיקייה ריקה ובטוחה אחרת מותרת, ותיקייה חסומה מוסברת עכשיו בעברית קודם. 105 כלים, הכול חינם."
