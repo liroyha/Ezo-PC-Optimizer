@@ -1,12 +1,18 @@
 {
- "version": "133.0.0",
+ "version": "134.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v133.0.0/Ezo-Setup.exe",
- "size_bytes": 30215662,
- "sha256": "ee31ae78e91e833706414f5ecf7fa787a26e46f652712af8a0ebd2cf592fb0be",
- "notes_en": "New EzoBot in the app and on the site: a completely free assistant that answers about Ezo — tools, install, problems, guides, and what is and is not possible — in Hebrew and English, without revealing code, passwords or internal settings. On the site it is a bottom-right button in the site colors and can email the developer about a bug when you ask. In the app it opens pages and accessibility, checks updates, and runs a scan or optimize only after your confirmation. The installer has no folder-choice page: Ezo always installs to C:\\Program Files\\Ezo, and an existing install is repaired and updated in place, keeping account and settings. The site no longer shows the app screenshot and spacing is tighter on every page. 105 tools, all free.",
- "notes_he": "EzoBot חדש באפליקציה ובאתר: עוזר חינמי לגמרי שעונה על Ezo — כלים, התקנה, בעיות, מדריכים ומה אפשר ומה לא — בעברית ובאנגלית, בלי לגלות קוד, סיסמאות או הגדרות פנימיות. באתר הוא כפתור למטה מימין בצבעי האתר, ואפשר לבקש ממנו לשלוח מייל למפתח על באג. באפליקציה הוא פותח עמודים ונגישות, בודק עדכון, ומפעיל סריקה או אופטימיזציה רק אחרי אישור שלך. המתקין בלי בחירת תיקייה: Ezo מתקינה תמיד ב-C:\\Program Files\\Ezo, והתקנה קיימת מתוקנת ומתעדכנת במקומה עם שמירת חשבון והגדרות. באתר הוסר צילום האפליקציה והרווחים צומצמו בכל העמודים. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v134.0.0/Ezo-Setup.exe",
+ "size_bytes": 30227723,
+ "sha256": "b9879333665c9ba02a6373afc39489b2915a8eb6e19e074dd79d79cca39d5c44",
+ "notes_en": "EzoBot is now a simple text screen in the app and on the site: no cards and no ready-made questions, and answers type out in real time word by word with a blinking cursor. A Stop button shows the full answer at once, and with reduced motion in accessibility the answer appears instantly with no typing. EzoBot stays completely free, and answers only about Ezo. 105 tools, all free.",
+ "notes_he": "EzoBot עכשיו מסך טקסט פשוט באפליקציה ובאתר: בלי כרטיסים ובלי שאלות מוכנות, והתשובות מוקלדות בזמן אמת מילה אחרי מילה עם סמן מהבהב. כפתור עצור מציג את כל התשובה מיד, ועם הפחתת תנועה בנגישות התשובה מופיעה מיד בלי הקלדה. EzoBot נשאר חינמי לגמרי, עונה רק על Ezo. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "134.0.0",
+   "date": "2027-01-02",
+   "notes_en": "EzoBot is now a simple text screen in the app and on the site: no cards and no ready-made questions, and answers type out in real time word by word with a blinking cursor. A Stop button shows the full answer at once, and with reduced motion in accessibility the answer appears instantly with no typing. EzoBot stays completely free, and answers only about Ezo. 105 tools, all free.",
+   "notes_he": "EzoBot עכשיו מסך טקסט פשוט באפליקציה ובאתר: בלי כרטיסים ובלי שאלות מוכנות, והתשובות מוקלדות בזמן אמת מילה אחרי מילה עם סמן מהבהב. כפתור עצור מציג את כל התשובה מיד, ועם הפחתת תנועה בנגישות התשובה מופיעה מיד בלי הקלדה. EzoBot נשאר חינמי לגמרי, עונה רק על Ezo. 105 כלים, הכול חינם."
+  },
   {
    "version": "133.0.0",
    "date": "2027-01-02",
