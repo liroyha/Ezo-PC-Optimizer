@@ -1,12 +1,18 @@
 {
- "version": "139.0.0",
+ "version": "140.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v139.0.0/Ezo-Setup.exe",
- "size_bytes": 30239975,
- "sha256": "888296b934e8dd3e03ea8ff6fd698e92e26a8f5d32504a38599a23d0f28fd0e0",
- "notes_en": "Simple sign-in: one username and password, or Google / GitHub in the browser — no Website/Local tabs. Installer fix: setup and uninstall no longer open a PowerShell or black console window; every step runs hidden. 105 tools, all free.",
- "notes_he": "כניסה פשוטה: שם משתמש וסיסמה אחד, או Google / GitHub בדפדפן — בלי טאבים של אתר/מקומי. תיקון מתקין: ההתקנה וההסרה כבר לא פותחות חלון PowerShell או חלון שחור; כל השלבים רצים מוסתרים. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v140.0.0/Ezo-Setup.exe",
+ "size_bytes": 30238257,
+ "sha256": "66b98971da1ecc3c29aa12ef4f7401f7781ecfb37fb53e448a328603cacac8ac",
+ "notes_en": "EzoBot now understands requests like 'Improve my PC' in English and Hebrew. In the app it offers the smart scan or Optimize now, and nothing changes without your confirmation. On the site it links to the slow-PC guide and the free download. 105 tools, all free.",
+ "notes_he": "EzoBot מבין עכשיו בקשות כמו 'תשפר לי את המחשב' בעברית ובאנגלית. באפליקציה הוא מציע סריקה חכמה או אופטימיזציה עכשיו, ושום שינוי לא קורה בלי אישור שלך. באתר הוא מפנה למדריך המחשב האיטי ולהורדה החינמית. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "140.0.0",
+   "date": "2027-01-02",
+   "notes_en": "EzoBot now understands requests like 'Improve my PC' in English and Hebrew. In the app it offers the smart scan or Optimize now, and nothing changes without your confirmation. On the site it links to the slow-PC guide and the free download. 105 tools, all free.",
+   "notes_he": "EzoBot מבין עכשיו בקשות כמו 'תשפר לי את המחשב' בעברית ובאנגלית. באפליקציה הוא מציע סריקה חכמה או אופטימיזציה עכשיו, ושום שינוי לא קורה בלי אישור שלך. באתר הוא מפנה למדריך המחשב האיטי ולהורדה החינמית. 105 כלים, הכול חינם."
+  },
   {
    "version": "139.0.0",
    "date": "2027-01-02",
