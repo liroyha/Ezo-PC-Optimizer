@@ -2,14 +2,14 @@
 
 Official releases, downloads and update notes for **Ezo**, a completely free Windows PC optimization app — **no ads, no upsells, no tracking**.
 
-**Current version: 130.0.0 — 105 free tools.**
+**Current version: 132.0.0 — 105 free tools.**
 
 **Website: [https://ezo.42web.io](https://ezo.42web.io)**
 
 **[Download the latest release](https://github.com/liroyha/Ezo-PC-Optimizer/releases/latest)**
 
 ## What is Ezo?
-Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 105 free tools in the current release (130.0.0):
+Ezo helps you keep your Windows PC fast and clean, in plain words anyone understands — 105 free tools in the current release (132.0.0):
 
 - **Live dashboard** — CPU, RAM, every disk and health score with exact numbers
 - **Smart scan with live progress** — see each check, each finding and each fix as it happens
