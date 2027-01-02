@@ -1,12 +1,18 @@
 {
- "version": "128.0.0",
+ "version": "129.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v128.0.0/Ezo-Setup.exe",
- "size_bytes": 30204746,
- "sha256": "17d4dbed6ff23ee79784b808f5d25943520358c3f91db1a5a1537c0d25df02ba",
- "notes_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
- "notes_he": "הנגישות והעוגיות עוצבו מחדש בזכוכית נוזלית כמו שאר Ezo: פאנל נגישות יפה עם מתגים ברורים, כפתורי עוגיות כן/לא שווים, ובטלפון הם לא חופפים ולא מסתירים קישורים. זכויות יוצרים ורישיונות נבדקו בכל האפליקציה והאתר: הוסרו תמונות AI לא בשימוש, טקסטי הרישיונות המלאים מגיעים עכשיו עם האפליקציה, ועמוד הרישיונות מפרט כל רכיב, בעל זכויות, סימני מסחר וקשר לדיווח. שמות כמו Windows ו-Steam משמשים רק לזיהוי, בלי אישור או חסות. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v129.0.0/Ezo-Setup.exe",
+ "size_bytes": 30209514,
+ "sha256": "2178f0649a8ed527c894ac01287dbb90a607bc00f3872d63356d362bb967db53",
+ "notes_en": "Installer fixed when Ezo is already open: if Ezo is running in a window or in the background tray, setup closes it gently before updating or uninstalling, and asks in Hebrew before a force close. No more English locked-file error like _bz2.pyd, and your account and settings are kept. 105 tools, all free.",
+ "notes_he": "המתקין תוקן כשהאפליקציה כבר פתוחה: אם Ezo רצה בחלון או ברקע ליד השעון, ההתקנה סוגרת אותה בעדינות לפני עדכון או הסרה, ומבקשת אישור בעברית לפני סגירה חזקה. כבר לא מופיעה שגיאה באנגלית על קובץ נעול כמו _bz2.pyd, והחשבון וההגדרות נשמרים. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "129.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Installer fixed when Ezo is already open: if Ezo is running in a window or in the background tray, setup closes it gently before updating or uninstalling, and asks in Hebrew before a force close. No more English locked-file error like _bz2.pyd, and your account and settings are kept. 105 tools, all free.",
+   "notes_he": "המתקין תוקן כשהאפליקציה כבר פתוחה: אם Ezo רצה בחלון או ברקע ליד השעון, ההתקנה סוגרת אותה בעדינות לפני עדכון או הסרה, ומבקשת אישור בעברית לפני סגירה חזקה. כבר לא מופיעה שגיאה באנגלית על קובץ נעול כמו _bz2.pyd, והחשבון וההגדרות נשמרים. 105 כלים, הכול חינם."
+  },
   {
    "version": "128.0.0",
    "date": "2027-01-02",
@@ -503,6 +509,13 @@
   {
    "icon": "shield",
    "new": true,
+   "title_en": "Update while Ezo is open",
+   "desc_en": "Installer fixed when Ezo is already open: if Ezo is running in a window or in the background tray, setup closes it gently before updating or uninstalling, and asks in Hebrew before a force close. No more English locked-file error like _bz2.pyd, and your account and settings are kept. 105 tools, all free.",
+   "title_he": "עדכון כשהאפליקציה פתוחה",
+   "desc_he": "המתקין תוקן כשהאפליקציה כבר פתוחה: אם Ezo רצה בחלון או ברקע ליד השעון, ההתקנה סוגרת אותה בעדינות לפני עדכון או הסרה, ומבקשת אישור בעברית לפני סגירה חזקה. כבר לא מופיעה שגיאה באנגלית על קובץ נעול כמו _bz2.pyd, והחשבון וההגדרות נשמרים. 105 כלים, הכול חינם."
+  },
+  {
+   "icon": "shield",
    "title_en": "Liquid-glass accessibility + copyright checked",
    "desc_en": "Accessibility and cookies redesigned in liquid glass like the rest of Ezo: a beautiful accessibility panel with clear switches, equal Yes/No cookie buttons, and on phones they never overlap or hide links. Copyright and licenses checked everywhere in the app and website: unused AI images removed, full license texts now ship with the app, and the licenses page lists every component, copyright holder, trademarks and a report contact. Names like Windows and Steam are used only to identify them, with no endorsement. 105 tools, all free.",
    "title_he": "נגישות בזכוכית נוזלית + זכויות יוצרים נבדקו",
