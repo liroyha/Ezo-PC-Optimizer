@@ -1,12 +1,18 @@
 {
- "version": "138.0.0",
+ "version": "139.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v138.0.0/Ezo-Setup.exe",
- "size_bytes": 30231323,
- "sha256": "2193e31a90cc7dbeec5244b9cb6a2b642841cc45bcefa0c803ed346bacf75cfc",
- "notes_en": "Urgent installer fix: setup always installs to the Ezo folder in Program Files with no folder choice and no folder error dialog. 105 tools, all free.",
- "notes_he": "תיקון מתקין דחוף: ההתקנה תמיד לתיקיית Ezo ב-Program Files בלי בחירת תיקייה ובלי חלון שגיאה על תיקייה. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v139.0.0/Ezo-Setup.exe",
+ "size_bytes": 30239975,
+ "sha256": "888296b934e8dd3e03ea8ff6fd698e92e26a8f5d32504a38599a23d0f28fd0e0",
+ "notes_en": "Simple sign-in: one username and password, or Google / GitHub in the browser — no Website/Local tabs. Installer fix: setup and uninstall no longer open a PowerShell or black console window; every step runs hidden. 105 tools, all free.",
+ "notes_he": "כניסה פשוטה: שם משתמש וסיסמה אחד, או Google / GitHub בדפדפן — בלי טאבים של אתר/מקומי. תיקון מתקין: ההתקנה וההסרה כבר לא פותחות חלון PowerShell או חלון שחור; כל השלבים רצים מוסתרים. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "139.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Simple sign-in: one username and password, or Google / GitHub in the browser — no Website/Local tabs. Installer fix: setup and uninstall no longer open a PowerShell or black console window; every step runs hidden. 105 tools, all free.",
+   "notes_he": "כניסה פשוטה: שם משתמש וסיסמה אחד, או Google / GitHub בדפדפן — בלי טאבים של אתר/מקומי. תיקון מתקין: ההתקנה וההסרה כבר לא פותחות חלון PowerShell או חלון שחור; כל השלבים רצים מוסתרים. 105 כלים, הכול חינם."
+  },
   {
    "version": "138.0.0",
    "date": "2027-01-02",
