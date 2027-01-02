@@ -1,12 +1,18 @@
 {
- "version": "126.0.0",
+ "version": "127.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v126.0.0/Ezo-Setup.exe",
- "size_bytes": 30189806,
- "sha256": "f70b4799e036950b1781158bdf92b282d1e5594fe422a81738560a95ed28879c",
- "notes_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
- "notes_he": "תיקון הפעלה דחוף: מצב רקע ניסה לטעון אייקון בשם 64 ו-Ezo קרסה עם unknown brand 64 לפני הפתיחה. עכשיו המגש משתמש בלוגו האמיתי של Ezo, וערך אייקון לא מוכר מחזיר אייקון בטוח במקום להפיל את האפליקציה. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v127.0.0/Ezo-Setup.exe",
+ "size_bytes": 30179591,
+ "sha256": "8001a58e2e3277166422d7608248f7715b75a6cf75231ee0fd17ebc06be7ad76",
+ "notes_en": "Accessibility button on every page of the website: text size 100/115/130%, high contrast, reduced motion and underlined links, saved in your browser only when you change them. Cookies are real now: Yes allows the page to ask GitHub for the newest version, No means necessary cookies only and that request is not made. No advertising, no analytics. 105 tools, all free.",
+ "notes_he": "כפתור נגישות בכל עמוד באתר: גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה וקו מתחת לקישורים, נשמר בדפדפן רק כשמשנים. העוגיות אמיתיות עכשיו: כן מאפשר לעמוד לבקש מ-GitHub את הגרסה החדשה, ולא אומר רק עוגיות הכרחיות והבקשה לא נעשית. בלי פרסום ובלי אנליטיקה. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "127.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Accessibility button on every page of the website: text size 100/115/130%, high contrast, reduced motion and underlined links, saved in your browser only when you change them. Cookies are real now: Yes allows the page to ask GitHub for the newest version, No means necessary cookies only and that request is not made. No advertising, no analytics. 105 tools, all free.",
+   "notes_he": "כפתור נגישות בכל עמוד באתר: גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה וקו מתחת לקישורים, נשמר בדפדפן רק כשמשנים. העוגיות אמיתיות עכשיו: כן מאפשר לעמוד לבקש מ-GitHub את הגרסה החדשה, ולא אומר רק עוגיות הכרחיות והבקשה לא נעשית. בלי פרסום ובלי אנליטיקה. 105 כלים, הכול חינם."
+  },
   {
    "version": "126.0.0",
    "date": "2027-01-02",
@@ -489,8 +495,15 @@
  ],
  "features": [
   {
-   "icon": "scan",
+   "icon": "shield",
    "new": true,
+   "title_en": "Accessibility button + real cookies",
+   "desc_en": "Accessibility button on every page of the website: text size 100/115/130%, high contrast, reduced motion and underlined links, saved in your browser only when you change them. Cookies are real now: Yes allows the page to ask GitHub for the newest version, No means necessary cookies only and that request is not made. No advertising, no analytics. 105 tools, all free.",
+   "title_he": "כפתור נגישות + עוגיות אמיתיות",
+   "desc_he": "כפתור נגישות בכל עמוד באתר: גודל טקסט 100/115/130%, ניגודיות גבוהה, הפחתת תנועה וקו מתחת לקישורים, נשמר בדפדפן רק כשמשנים. העוגיות אמיתיות עכשיו: כן מאפשר לעמוד לבקש מ-GitHub את הגרסה החדשה, ולא אומר רק עוגיות הכרחיות והבקשה לא נעשית. בלי פרסום ובלי אנליטיקה. 105 כלים, הכול חינם."
+  },
+  {
+   "icon": "scan",
    "title_en": "Startup crash fixed",
    "desc_en": "Urgent startup fix: background mode tried to load an icon named 64 and Ezo crashed with unknown brand 64 before opening. The tray now uses the real Ezo logo, and unknown icon values return a safe fallback instead of crashing. 105 tools, all free.",
    "title_he": "קריסת ההפעלה תוקנה",
@@ -726,13 +739,6 @@
    "desc_en": "Save your choices — gaming, work, quiet, or your own mix — as a profile and apply it in one click. Switching back restores the previous settings.",
    "title_he": "פרופילים",
    "desc_he": "שמור את הבחירות שלך — גיימינג, עבודה, שקט, או שילוב משלך — כפרופיל והחל בלחיצה אחת. חזרה לפרופיל קודם משחזרת את ההגדרות הקודמות."
-  },
-  {
-   "icon": "chart",
-   "title_en": "Benchmark",
-   "desc_en": "CPU, RAM and disk measured on your PC, scored 0 to 1000. Run it before and after a change and see the real difference, not a promise.",
-   "title_he": "Benchmark",
-   "desc_he": "מעבד, זיכרון ודיסק נמדדים על המחשב שלך, ציון 0 עד 1000. הרץ לפני ואחרי שינוי וראה את ההפרש האמיתי, לא הבטחה."
   },
   {
    "icon": "shield",
