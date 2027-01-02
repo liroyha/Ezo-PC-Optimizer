@@ -1,12 +1,18 @@
 {
- "version": "135.0.0",
+ "version": "136.0.0",
  "released_at": "2027-01-02",
- "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v135.0.0/Ezo-Setup.exe",
- "size_bytes": 30220415,
- "sha256": "06775aec5687f69b9a608b67009f0b857cd70a6a74fb57d08ed40fce3ee76afb",
- "notes_en": "Game Booster is stronger and adapts to your PC: by graphics card, RAM, CPU cores, screen refresh and battery/plugged-in it chooses the strongest reversible improvements — Game Mode, high-performance power, GPU scheduling, strong GPU for the game, fullscreen optimization off, Game Bar background recording off, less transparency and animation, approved heavy background closing, memory freeing, CPU and network priority. New FPS before/after comparison from the numbers you see in the Steam or Win+G counter in the same place in the game, with the real gain or drop in percent. Honestly: no FPS number can be promised — the result depends on the game and hardware, and shadows/reflections in the game are the next step if it did not improve. 105 tools, all free.",
- "notes_he": "Game Booster חזק ומותאם למחשב שלך: לפי כרטיס המסך, הזיכרון, ליבות המעבד, קצב המסך וסוללה/חשמל הוא בוחר את השיפורים ההפיכים החזקים ביותר — מצב משחק, חשמל ביצועים, תזמון GPU, כרטיס חזק למשחק, ביטול מסך מלא, כיבוי הקלטת רקע של Game Bar, פחות שקיפות ואנימציות, סגירת רקע כבד באישור, פינוי זיכרון, עדיפות מעבד ורשת. נוספה השוואת FPS לפני/אחרי מהמספרים שאתה רואה במונה של Steam או Win+G באותו מקום במשחק, עם שיפור או ירידה אמיתיים באחוזים. בכנות: אי אפשר להבטיח מספר FPS — התוצאה תלויה במשחק ובחומרה, וצללים/השתקפויות במשחק הם הצעד הבא אם לא השתפר. 105 כלים, הכול חינם.",
+ "download_url": "https://github.com/liroyha/Ezo-PC-Optimizer/releases/download/v136.0.0/Ezo-Setup.exe",
+ "size_bytes": 30224815,
+ "sha256": "b1473e4e916999b9d38ed0f839b5e845ca07c7ef3abfca2834f39369cf107d6e",
+ "notes_en": "Game Booster like the big boosters, the Ezo way: auto-boost — when a known game launches, Ezo detects it and boosts by itself, and when the game closes everything is restored by itself. Heavy background apps are frozen instead of closed and return exactly as they were on exit, non-critical services pause temporarily and restart, memory is freed, the game gets CPU priority and every core except Windows core 0 on many-core PCs, high-performance power and network priority. If Ezo closed mid-session, the session is restored on next launch so no app stays frozen. No injection, no in-game FPS overlay and no promised FPS number — measure before/after with the Steam or Win+G counter. 105 tools, all free.",
+ "notes_he": "Game Booster כמו הבוסטרים הגדולים, בדרך של Ezo: בוסט אוטומטי — כשמשחק מוכר נפתח, Ezo מזהה אותו ומפעילה בוסט לבד, וכשהמשחק נסגר הכול משוחזר לבד. אפליקציות רקע כבדות מוקפאות במקום להיסגר וחוזרות בדיוק כמו שהיו ביציאה, שירותים לא קריטיים מופסקים זמנית ומופעלים מחדש, זיכרון מתפנה, המשחק מקבל עדיפות מעבד ואת כל הליבות חוץ מליבה 0 של Windows במחשב עם הרבה ליבות, תוכנית חשמל ביצועים ועדיפות רשת. אם Ezo נסגרה באמצע, הסשן משוחזר בפתיחה הבאה כדי ששום אפליקציה לא תישאר קפואה. בלי הזרקה, בלי שכבת FPS בתוך המשחק ובלי הבטחת מספר FPS — מודדים לפני/אחרי במונה של Steam או Win+G. 105 כלים, הכול חינם.",
  "changelog": [
+  {
+   "version": "136.0.0",
+   "date": "2027-01-02",
+   "notes_en": "Game Booster like the big boosters, the Ezo way: auto-boost — when a known game launches, Ezo detects it and boosts by itself, and when the game closes everything is restored by itself. Heavy background apps are frozen instead of closed and return exactly as they were on exit, non-critical services pause temporarily and restart, memory is freed, the game gets CPU priority and every core except Windows core 0 on many-core PCs, high-performance power and network priority. If Ezo closed mid-session, the session is restored on next launch so no app stays frozen. No injection, no in-game FPS overlay and no promised FPS number — measure before/after with the Steam or Win+G counter. 105 tools, all free.",
+   "notes_he": "Game Booster כמו הבוסטרים הגדולים, בדרך של Ezo: בוסט אוטומטי — כשמשחק מוכר נפתח, Ezo מזהה אותו ומפעילה בוסט לבד, וכשהמשחק נסגר הכול משוחזר לבד. אפליקציות רקע כבדות מוקפאות במקום להיסגר וחוזרות בדיוק כמו שהיו ביציאה, שירותים לא קריטיים מופסקים זמנית ומופעלים מחדש, זיכרון מתפנה, המשחק מקבל עדיפות מעבד ואת כל הליבות חוץ מליבה 0 של Windows במחשב עם הרבה ליבות, תוכנית חשמל ביצועים ועדיפות רשת. אם Ezo נסגרה באמצע, הסשן משוחזר בפתיחה הבאה כדי ששום אפליקציה לא תישאר קפואה. בלי הזרקה, בלי שכבת FPS בתוך המשחק ובלי הבטחת מספר FPS — מודדים לפני/אחרי במונה של Steam או Win+G. 105 כלים, הכול חינם."
+  },
   {
    "version": "135.0.0",
    "date": "2027-01-02",
